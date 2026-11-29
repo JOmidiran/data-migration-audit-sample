@@ -1,0 +1,2 @@
+currency,rate_to_lcy,as_at,source
+EUR,0.8650,2026-10-31,Example cut-off rate for the sample; in a real project finance supplies it

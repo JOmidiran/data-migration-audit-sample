@@ -1,0 +1,8 @@
+code,description,due_rule
+7 DAYS,Net 7 days,Invoice date + 7 days
+14 DAYS,Net 14 days,Invoice date + 14 days
+30 DAYS,Net 30 days,Invoice date + 30 days
+60 DAYS,Net 60 days,Invoice date + 60 days
+COD,Cash on delivery,Invoice date
+EOM,End of month,Last day of invoice month
+30 EOM,30 days end of month,Last day of the month after the invoice month

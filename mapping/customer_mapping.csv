@@ -1,0 +1,17 @@
+legacy_field,target_field,max_length,rule
+ACCT_REF,No.,20,Trim and upper-case. The legacy reference is kept as the customer number so open items still match.
+CUST_NAME,Name,100,Trim and collapse double spaces. Mandatory.
+ADDR1,Address,100,Trim and collapse double spaces.
+ADDR2,Address 2,50,Trim and collapse double spaces.
+TOWN,City,30,Trim and collapse double spaces.
+POSTCODE,Post Code,20,"Format per country: GB outward code, space, inward code; FR and DE five digits with any lost leading zero restored; IE Eircode with a space. Invalid values load as provided and placeholders (TBC, N/A) load blank; both go on the clean-up list."
+COUNTRY,Country/Region Code,,ISO 3166 two-letter code via mapping/country_map.csv. Mandatory.
+TEL,Phone No.,30,"International format (+44..., +33...). Unusable numbers load blank and go on the clean-up list."
+EMAIL,E-Mail,80,Trim and lower-case. Invalid addresses load blank and go on the clean-up list.
+VAT_NO,VAT Registration No.,20,"Remove spaces and dots, add the country prefix when only digits were stored, clear placeholders such as N/A or TBC. GB numbers are tested against the HMRC check digit."
+TERMS,Payment Terms Code,,Map via mapping/payment_terms_map.csv to the agreed target codes (mapping/target_payment_terms.csv).
+CREDIT_LIM,Credit Limit (LCY),,"Numeric. The legacy system holds the limit in the account currency; the target holds it in local currency, so foreign-currency limits are converted at the cut-off rate in mapping/exchange_rates.csv. Blank loads as 0. Negative values are held for a decision."
+CURRENCY,Currency Code,,GBP is the local currency and loads blank. Other currencies load as ISO code. Blank is set from the country.
+STATUS,Blocked,,"Via mapping/status_map.csv. Agreed with credit control: active loads unblocked, on hold blocks new shipments, closed blocks everything."
+CREATED,(not migrated),,Kept in the legacy archive.
+LAST_TXN,(not migrated),,Used only for the dormancy rule.

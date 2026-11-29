@@ -1,0 +1,583 @@
+ACCT_REF,CUST_NAME,ADDR1,ADDR2,TOWN,POSTCODE,COUNTRY,TEL,EMAIL,VAT_NO,TERMS,CREDIT_LIM,CURRENCY,CREATED,LAST_TXN,STATUS
+AIN001,Ainsty Textiles,Unit 6,Riverside Industrial Estate,Wakefield,WF1 7DX,GB,(01632) 960256,info fox@ainstytextiles.example,GB339542342,NET30,1000.00,GBP,21/06/2022,26-12-22,C
+AIN002,Ainsty Plumbing Supplies LLP,128 Albion Street,,Newcastle upon Tyne,NE8 9BN,GB,0191 498 0989,purchasing@ainstyplumbingsupplies.example,GB280347854,30 DAYS,1000.00,EUR,13/01/2014,25/12/2018,C
+AIN003,Ainsty & Copperbeck Logistics Ltd,Unit 5,Canal Side Trading Estate,Newcastle upon Tyne,ne20 2fn,GB,0191 498 0435,finance@ainstycopperbecklogist.example,GB689984436,30D,25000.00,GBP,12/07/2010,13/10/2026,H
+AIN004,Ainsty & Ilkley Textiles Ltd,Unit 3,Ring Road Business Park,Wakefield,WF16 7RY,GB,01632 960396,purchasing@ainstyilkleytextiles.example.,,Net 30,25000,GBP,31/03/2010,23/01/2026,A
+AIN005,Ainsty & Holbeck Catering Supplies Ltd.,38 Foundry Lane,,Bradford,BD11 8UF,GB,01632960510,accounts@ainstyholbeckcaterings.example,,TBA,50000,GBP,16/04/2019,16/12/2025,A
+AIN006,Ainsty Electrical Group Ltd,156 Foundry Lane,,Bristol,BS19 3YN,GB,0117 496 0197,,GB854009338,30EOM,5000,GBP,18/05/2009,28/03/2020,C
+AIN007,Ainsty Engineering & Co,Unit 32,Moor Lane Works,Derby,DE117ZR,GB,01632 960837,lucy.khan@ainstyengineering.example,GB486426024,30 DAYS,25000,GBP,31/10/2012,21/07/2018,C
+AIN008,Ainsty Catering Supplies Limited,56 Commercial Road,,Leeds,LS17 4QA,GB,01134960331,purchasing@ainstycateringsupplies.example,none,14 DAYS,10000.00,GBP,22/04/2019,08/09/2026,A
+AIR001,Aire Valley Joinery Ltd,39 Wellington Street,,Bradford,BD2 6NE,GB,+44 1632 960906, finance@airevalleyjoinery.example,,NET30,50000,GBP,17/12/2013,30/03/2026,A
+AIR002,Aire Valley Hydraulics Ltd,71 Hope Street,,Birmingham,B1 4RY,UK,0121 496 0047,dan.dixon@airevalleyhydraulics.example,TBC,30 DAYS,15000.00,GBP,20/11/2020,27/08/2026,A
+AIR003,Aire Valley & Meanwood Electrical Ltd,18 Foundry Lane,,Newcastle upon Tyne,NE10 7UA,GB,0191 498 0209,purchasing@airevalleymeanwoodelec.example ,,30 DAYS,2500,GBP,13/01/2019,30/11/2024,A
+AIR004,Aire Valley & Oakhurst Signs LLP,Unit 34,Canal Side Trading Estate,York,YO7 2PR,UK,01632 960686,info@airevalleyoakhurstsign.example,711576740,30 DAYS,50000.00,GBP,07/11/2014,28/07/2023,C
+AIR005,Aire Valley Electrical Group Ltd,39 Wellington Street,,Leeds,LS14 1BJ,GB,0113 496 0020,finance@airevalleyelectrical.example,GB230066997,30EOM,5000,GBP,03/08/2015,07/06/2026,A
+AIR006,Aire Valley Catering Supplies LLP,Unit 6,Moor Lane Works,London,SE18 3SG,GB,020 7946 0506,purchasing@airevalleycateringsupp.example,,COD,50000,GBP,03-04-20,14/09/2026,A
+AIR007,Aire Valley Timber Ltd,18 Wellington Street,,Birmingham,b19 8rd,GB,0121 496 0951,sam.hall@airevalleytimber.example,GB183311286,NET30,50000.00,GBP,05/12/2020,01/08/2026,A
+AIR008,Aire Valley Signs Ltd,229 Mill Lane,,Glasgow,G13 4PR,UK,0141 496 0478,finance@airevalleysigns.example,GB961551908,30 DAYS,5000.00,GBP,19-07-21,08/05/2025,A
+AIR009,Aire Valley Fasteners Ltd.,164 Station Road,,Leeds,LS16 3PD,GB,0113 496 0365,,GB095078049,60 DAYS,50000.00,GBP,15/03/2013,13/10/2025,A
+AIR010,Aire Valley Packaging Group Ltd,161 Park Row,,Leeds,LS17 1QJ,UK,0113 496 0499,sam.lopez@airevalleypackaging.example,GB410415019,30 DAYS,5000.00,GBP,2015-09-22,01/10/2026,A
+ALP001,Alpen Elektro GmbH,Industriestraße 67,,Dresden,01067,DE,030 23125 069,info@alpenelektro.example,DE461111837,30 DAYS,15000,EUR,17/07/2023,18/06/2025,A
+ALP002,Alpen Logistik GmbH,Hafenstraße 44,,Dresden,01067,Germany,030 23125 628,,DE966264900,30 DAYS,50000,EUR,15/01/2008,06/08/2025,A
+ALP002,Alpen Logistik GmbH,Hafenstraße 44,,Dresden,01067,Germany,030 23125 628,,DE966264900,30 DAYS,50000,EUR,15/01/2008,06/08/2025,A
+ALP003,Alpen Verpackung GmbH,Lindenstraße 52,,Frankfurt am Main,60311,DE,030 23125 121,accounts@alpenverpackung.example,DE454166822,30 DAYS,10000.00,EUR,05/12/2019,28/10/2025,A
+ALP004,Alpentechnik GmbH,Lindenstraße 71,,Dresden,1067,DE,030 23125 365,accounts@alpentechnik.example,,14 DAYS,10000,EUR,16/01/2013,2026-08-06,A
+ALP005,Alpenwerk GmbH  ,Gartenweg 22,,Dresden,01067,Germany,030 23125 263,sales@alpenwerk.example,,30 DAYS,5000,EUR,2023-07-18,20/08/2025,A
+ALP006,Alpen Metallbau GmbH,Gartenweg 3,,Frankfurt am Main,60311,Germany,030 23125 988,,,14 DAYS,25000,EUR,05/01/2018,18/10/2026,A
+ASH001,Ashdown Precision Ltd,50 Canal Wharf,,Leeds,LS20 1AH,United Kingdom,0113 496 0703,purchasing@ashdownprecision.example,GB551075364,NET30,5000,GBP,04/01/2011,21/04/2026,A
+ASH002,Ashdown & Cobalt Logistics Ltd.,Unit 10,Ring Road Business Park,Birmingham,B28 2NH,GB,n/a,purchasing@ashdowncobaltlogistics.example,,30 DAYS,1000,GBP,2015-09-30,04/11/2025,A
+ASH003,Ashdown Plumbing Supplies Ltd,Unit 40,Canal Side Trading Estate,London  ,N17 8YE,UK,0,maria.moss@ashdownplumbingsupplie.example,GB78371,14 DAYS,5000.00,GBP,29/12/2024,22/12/2025,A
+ASH004,Ashdown Fasteners Group Ltd,Unit 25,Canal Side Trading Estate,Glasgow,G7 6SW,England,01414960814,sales@ashdownfasteners.example,GB518297326,14D,50000.00,GBP,02/05/2009,14/08/2016,C
+ASH005,Ashdown & Denholme Plumbing Supplies Ltd,209 Hope Street,,Derby,DE4 9YR,England,01134,purchasing@ashdowndenholmeplumbin.example,,30 DAYS,1000,GBP,09/03/2020,20/07/2025,A
+ASH006,Ashdown Timber,Unit 29,Moor Lane Works,Sheffield,S29 4LQ,GB,0114 496 0696,finance@ashdowntimber.example,GB 346 0435 71,30 DAYS,25000.00,EUR,17/11/2016,2025-04-02,H
+ASH007,Ashdown Fasteners,Unit 8,Canal Side Trading Estate,London,SE6 5YL,GB,020 7946 0442,,GB066532367,60 DAYS,2500,GBP,28/07/2019,03/06/2026,H
+ASH008,Ashdown Catering Supplies Ltd,59 Mill Lane,,Birmingham,B21 6RL,UK,+44 121 496 0022,info@ashdowncateringsupplie.example,GB 939 3784 69,EOM,10000,GBP,26/03/2008,15/08/2025,A
+ASH009,Ashdown & Holbeck Hydraulics Group Ltd,107 Commercial Road,,Wakefield,WF8 5LQ,United Kingdom,01632 960661,tom.khan@ashdownholbeckhydrauli.example,GB302213528,30EOM,5000,GBP,02/01/2024,03/08/2026,A
+ASH010,Ashdown Foods Group Ltd,108 Kings Road,,Bristol,BS1 4JF,GB,0117 496 0917,info@ashdownfoods.example,,NET30,15000.00,GBP,08/06/2020,09/08/2025,A
+ASH011,Ashdown & Cobalt Electrical & Co,115 Park Row,,York,YO16 5ES,England,01632 960920,info@ashdowncobaltelectrica.example,GB 607 1680 51,30D,5000,GBP,03/05/2024,12/01/2026,A
+ATE001,Ateliers de la Loire SA,41 rue du Commerce,,Lyon,69004,FR,04 99 00 94 35,purchasing@ateliersdelaloire.example,FR24535757671,60 DAYS,25000.00,EUR,2018-08-01,04/08/2025,A
+ATE002,Ateliers Bretons SAS,3 rue du Commerce,,Grenoble,38000,FR,04 99 00 97 79,info@ateliersbretons.example,,30 DAYS,2500.00,,13/11/2024,07/11/2025,A
+ATE003,Ateliers de l'Ain SARL,37 rue des Lilas,,Bourg-en-Bresse,1000,France,01 99 00 16 61,finance@ateliersdelain.example,FR81573768348,60 DAYS,5000.00,EUR,27-05-17,25/07/2026,A
+ATE004,Ateliers de Bourgogne SA,21 avenue Victor Hugo,,Nantes,44000,FR,03 99 00 59 98,info@ateliersdebourgogne.example,FR42136631330,30 DAYS,1000.00,EUR,17/04/2013,10/08/2025,A
+ATE005,Ateliers Picards SARL,94 avenue Victor Hugo,,Grenoble,38000,FR,02 99 00 70 38,purchasing@atelierspicards.example,FR24830837521,30 DAYS,1000,EUR,19/02/2023,30/01/2026,A
+ATE006,Ateliers du RhÃ´ne SA,92 rue de la République,,Bordeaux,33000,France,01 99 00 79 85,info@ateliersdurhne.example,FR83460891443,30EOM,1000,EUR,25/03/2011,25/02/2026,A
+ATE007,Ateliers de Savoie SAS,116 rue du Commerce,,Paris,75014,France,05 99 00 33 63,,FR67629126070,30 DAYS,5000,EUR,23/08/2018,2025-11-09,A
+ATE008,Ateliers de l'Atlantique SA,42 avenue Victor Hugo,,Grenoble,38000,,02 99 00 42 78,,FR44202600533,60 DAYS,10000,EUR,21/09/2024,01/08/2026,A
+BAR001,Barrow Hydraulics Ltd,53 Quay Road,,Dublin,D04 VX2A,IE,01 555 8411,,IE0882709D,30 DAYS,5000,EUR,26/10/2016,15/03/2026,A
+BEC001,Beckwith Engineering LLP,43 Commercial Road,,Bristol,bs20 9hn,United Kingdom,0117 496 0282,sales@beckwithengineering.example,GB334979123,30D,25000,GBP,09/10/2022,04/01/2026,A
+BEC002,Beckwith Plastics LLP,Unit 6,Ring Road Business Park,Manchester,M19 6UH,UK,0161 496 0881,finance@beckwithplastics.example,,30D,25000.00,GBP,17/11/2018,02/09/2025,A
+BEC003,Beckwith & Garforth Catering Supplies LLP,50 Bridge Street,,Newcastle upon Tyne,NE19 2TN,GB,0191 498 0624,finance@beckwithgarforthcateri.example,GB140174604,30 DAYS,2500.00,GBP,11/09/2009,12/09/2025,A
+BEC004,Beckwith & Ridings Engineering Ltd.,173 Wellington Street,,Birmingham,B20 9DD,United Kingdom,(0121) 496 0504,accounts@beckwithridingsenginee.example,GB776362889,30D,25000.00,GBP,21/09/2010,27/04/2025,A
+BLA001,Blackmoor Builders Merchants Group Ltd,238 Bridge Street,,Leeds,LS10 4NP,United Kingdom,(0113) 496 0096,accounts@blackmoorbuildersmerch.example,,30D,5000,GBP,27/04/2012,2026-04-30,A
+BLA002,Blackmoor Hydraulics & Co, Unit 11,Ring Road Business Park,Wakefield,WF10 4WE,UK,01632 960182,purchasing@blackmoorhydraulics.example,GB032034726,30D,5000,GBP,17/06/2017,08/11/2025,A
+BLA003,Blackmoor & Larkfield Signs Ltd.,Unit 36,Ring Road Business Park,Derby,DE11 9TQ,UK,01632 960073,finance@blackmoorlarkfieldsign.example,GB010279353,30 DAYS,1000,GBP,29/03/2024,29/03/2024,C
+BLA004,Blackmoor Textiles Ltd,237 Canal Wharf,,Bristol,BS18 8ZS,GB,01174960451,maria.hughes@blackmoortextiles.example,,30D,1000,GBP,20/05/2014,03/09/2025,A
+BLA005,Blackmoor Signs Ltd,37 Commercial Road,,Manchester,M4 3HB,UK,0161 496 0641,info@@blackmoorsigns.example,GB147986511,30 DAYS,15000,GBP,16/08/2018,26/04/2025,A
+BLA006,Blackmoor Electrical Ltd,Unit 32,Riverside Industrial Estate,Newcastle upon Tyne,NE7 3YU,UK,0191 498 0036,accounts@blackmoorelectrical.example,GB825852216,30 DAYS,10000.00,GBP,2010-02-12,21/06/2026,A
+BLA007,Blackmoor Engineering & Co,208 Canal Wharf,,London,N6 2FT,England,+44 20 7946 0956,tom.moss@blackmoorengineering.example,GB487521518,As agreed,2500,GBP,15/09/2019,10/10/2025,A
+BLA008,Blackmoor Catering Supplies Ltd,Unit 32,Ring Road Business Park,Hull,HU7 8JS,UK,01632960959,PURCHASING@BLACKMOORCATERINGSUPPL.EXAMPLE,GB 914 0004 83,60 DAYS,5000.00,GBP,20/07/2011,01/06/2026,A
+BOY001,Boyne Electrical Ltd,55 Quay Road,,Limerick,V94 9VPA,IE,01 555 7026,purchasing@boyneelectrical.example,IE7261273W,30D,5000.00,EUR,21/06/2015,28/08/2025,A
+BOY002,Boyne Logistics Ltd,66 Main Street,,Dublin,D02 VDD1,IE,01 555 2544,elena.reid@boynelogistics.example,,30D,50000.00,EUR,17/01/2011,13/01/2025,A
+BRA001,Bramley Plastics Ltd.,67 Mill Lane,,Nottingham,NG8 5UF,United Kingdom,+44 115 496 0194,aisha.lopez@bramleyplastics.example,,30 DAYS,5000.00,GBP,25/10/2010,24/03/2025,C
+BRA002,Bramley Fasteners Limited,14 Mill Lane,,Derby,TBC,GB,01632960436,finance@bramleyfasteners.example,GB162873349,30 DAYS,15000.00,GBP,21/08/2023,07/03/2025,A
+BRA003,Bramley & Marsden Fasteners LLP,14 Park Row,,Glasgow,G26 8UR,UK,0141 496 0139,finance@bramleymarsdenfastener.example,,SPECIAL,5000,GBP,05/04/2020,16-10-26,A
+BRA004,Bramley Plumbing Supplies,Unit 36,Riverside Industrial Estate,London,SE3 4WE,UK,+44 20 7946 0728,dan.shaw@bramleyplumbingsupplie.example,,30 DAYS,5000,GBP,01/10/2009,13/12/2025,A
+BRA005,Bramley Logistics Group Ltd,21 Mill Lane,,Leeds,LS4 8BR,GB,+44 113 496 0583,elena.khan@,GB003423924,14 DAYS,2500.00,GBP,24/11/2018,12/11/2025,A
+BRO001,Brook & Cobalt Signs Limited,70 Commercial Road,,Newcastle upon Tyne,NE6 8LH,UK,0191 498 0639,josh.khan@brookcobaltsigns.example,,30 DAYS,10000.00,GBP,2012-08-11,08/05/2026,A
+BRO002,Brook Packaging Ltd,118 Church Lane,,Bradford,BD1  8HX,GB,(01632) 960193,finance@brookpackaging.example,,30 DAYS,50000.00,GBP,15/11/2023,09/02/2026,A
+BRO003,Brook & Holbeck Catering Supplies Limited,124 Albion Street,,Nottingham,NG12 5LT,United Kingdom,0115 496 0124,,GB877316295,60 DAYS,15000.00,GBP,27/01/2025,17/05/2025,A
+BRO004, Brook & Larkfield Plumbing Supplies & Co,129 Kings Road,,Harrogate,HG17 3PD,GB,01632 960317,accounts@brooklarkfieldplumbing.example,GB835859873,30D,25000,GBP,10/09/2008,2025-08-23,A
+BUR001,Burren Joinery Ltd,71 Mill Street,,Dublin,D04 D7RP,Ireland,01 555 3757,accounts@burrenjoinery.example,IE3075522A,30 DAYS,5000,EUR,02-05-25,16/07/2025,A
+CAL001,Calder & Ridings Electrical Ltd,220 Mill Lane,,Birmingham,B11 6QA,United Kingdom,0121 496 0488,finance@calderridingselectrica.example,,EOM,25000,GBP,30/06/2014,11/05/2026,A
+CAL002,Calder Catering Supplies & Co,Unit 4,Moor Lane Works,York,YO5,UK,01632 960883,sales@caldercateringsupplies.example,GB270267564,30EOM,10000.00,GBP,12/03/2009,10/01/2026,H
+CAL003,Calder Office Supplies LLP,71 Park Row,,Bradford,BD8 3XJ,UK,01632960582,info@calderofficesupplies.example,,30 DAYS,25000.00,GBP,19/02/2011,11/03/2025,A
+CAL004,Calder Plastics LLP,Unit 7,Riverside Industrial Estate,Manchester  ,M24 1PT,GB,0,dan.lopez@calderplastics.example,GB495979948,14 DAYS,25000,GBP,10/08/2008,04/09/2026,A
+CAL005,Calder Hydraulics Ltd,Unit 23,Ring Road Business Park,Bristol,BS16 3SP,GB,(0117) 496 0119,aisha.hughes@calderhydraulics.example,GB608585222,EOM,10000.00,GBP,19/04/2017,14/03/2026,A
+CAL006,Calder Builders Merchants Ltd,Unit 30,Canal Side Trading Estate,Harrogate,HG15 5HG,U.K.,01632 960653,accounts@calderbuildersmerchant.example,,NET30,10000.00,GBP,27/09/2008,21/05/2025,A
+CAR001,Carlton Engineering Group Ltd,198 Commercial Road,,Bristol,BS4 8UN,GB,+44 117 496 0204,purchasing@carltonengineering.example,GB017387763,14 DAYS,25000.00,GBP,21/02/2024,13/03/2025,A
+CAR002,Carlton & Greystone Logistics Ltd,154 Mill Lane  ,,Harrogate,HG13 4QE,GB,+44 1632 960839,sales@carltongreystonelogist.example,GB23884,NET30,25000,GBP,19/05/2011,21/12/2022,C
+CAR003,Carlton Logistics,217 Albion Street,,Glasgow,G13 5DH,United Kingdom,0141 496 0739,finance@carltonlogistics.example,GB902063861,14 DAYS,5000.00,GBP,10/02/2024,09/03/2025,A
+CAR004,Carlton Engineering Ltd.,116 Foundry Lane,,Sheffield,s17 1ee,GB,01144960054,alex.martin@carltonengineering.example,,14 DAYS,5000.00,GBP,14/01/2024,14/01/2024,C
+CAR005,Carlton & Kestrel Joinery Ltd.,Unit 27,Ring Road Business Park,Bristol,BS11 2HR,GB,0117 496 0392,sales@carltonkestreljoinery.example,,30 DAYS,1000.00,GBP,25/01/2010,26/08/2026,A
+CAR006,Carlton & Meanwood Engineering LLP,Unit 15,Moor Lane Works,York,YO14 8XL,UK,01632 960710,purchasing@carltonmeanwoodenginee.example,GB721370957,30 DAYS,5000,GBP,20/07/2011,30/12/2025,C
+CAR007,Carlton Builders Merchants Group Ltd,127 Wellington Street,,Nottingham,NG19 4UN,GB,0115 496 0082,finance@carltonbuildersmerchan.example,GB 928 1111 46,30 DAYS,25000.00,GBP,15/03/2014,22/01/2025,A
+CAR008,Carlton Engineering Group Limited,198 Commercial Road,,Bristol,BS4 8UN,GB,+44 117 496 0204,priya.khan@carltonengineering.example,GB017387763,14 DAYS,25000.00,GBP,2025-06-30,13/03/2025,A
+CAS001,Castleford Packaging Ltd,168 Kings Road,,Wakefield,WF14 6YA,England,01632 960413,finance@castlefordpackaging.example,GB765208620,COD,10000,GBP,2013-02-07,26/07/2026,A
+CAS002,Castleford Office Supplies,204 Victoria Road,,Leeds,LS8 1TE,UK,01134960513,sales@castlefordofficesuppli.example,GB713392840,NET30,1000,GBP,10/11/2009,17/01/2025,A
+CAS003,Castleford & Underwood Print Ltd,143 Hope Street,,Bradford,BD16 7RU,United Kingdom,01632 960025,accounts@castlefordunderwoodpri.example,,30 DAYS,1000,GBP,2017-02-05,01/10/2026,A
+CAS004,Castleford Electrical Ltd,173 Hope Street,,Leeds,LS19 1ZG,United Kingdom,0113 496 0432,accounts.castlefordelectrical.example,GB735443042,30 DAYS,15000,GBP,31/01/2024,27/03/2025,A
+CAS005,Castleford Catering Supplies Limited,Unit 20,Canal Side Trading Estate,Wakefield,WF10,United Kingdom,+44 1632 960916,josh.patel@castlefordcateringsupp.example,GB395802717,14 DAYS,2500,GBP,01/03/2010,14/07/2026,A
+CAS006,Castleford Joinery Ltd.,45 Station Road,,Wakefield,wf18 2qs,United Kingdom,+44 1632 960681,purchasing@castlefordjoinery.example,,30 DAYS,1000,GBP,26/03/2011,08/05/2025,H
+CAS007,Castleford Precision Limited,Unit 2,Ring Road Business Park,Bradford,BD9  4ZX,United Kingdom,01632 960498,purchasing@castlefordprecision.example,GB370740658,30 DAYS,1000.00,GBP,08/02/2014,16/04/2025,A
+COB001,Cobalt Coatings,116 Commercial Road,,London,N13 4QJ,GB,020 7946 0561,info@cobaltcoatings.example,GB 866 9499 43,30 DAYS,50000.00,GBP,01/08/2011,11/07/2026,A
+COB002,Cobalt & Northfield Fasteners Ltd,Unit 20,Canal Side Trading Estate,Wakefield,WF3 1EP,GB,+44 1632 960903,aisha.shaw@cobaltnorthfieldfasten.example,GB 783 2201 44,NET30,15000.00,GBP,09/12/2017,22/12/2024,A
+COB003,Cobalt Electrical Ltd,228 Wellington Street,,Leeds,LS9  1PR,UK,01134960284,sam.khan@cobaltelectrical.example,GB205862960,30 DAYS,50000,GBP,14/09/2013,22/05/2026,A
+COB004,Cobalt & Northfield Timber Limited, Unit 18,Riverside Industrial Estate,Bristol,BS14 7GJ,GB,+44 117 496 0235,info@cobaltnorthfieldtimber.example,GB21550,30 DAYS,25000,GBP,04/04/2015,28/10/2026,A
+COB005,Cobalt Textiles Group Ltd,118 Canal Wharf,,London,N12 1ZH,England,020 7946 0529,josh.walker@cobalttextiles.example,GB952148324,TBA,5000.00,EUR,15/07/2009,2026-07-04,A
+COB006,Cobalt & Sandal Logistics & Co,179 Foundry Lane,,London,N14 3LJ,UK,020 7946 0706,finance@cobaltsandallogistics.example,,30 DAYS,-25000.00,GBP,20/03/2011,16/12/2020,C
+COB007,Cobalt Engineering Ltd,Unit 17,Ring Road Business Park,Harrogate,HG5 2QZ,GB,01632 960337,accounts@cobaltengineering.example,GB246420772,EOM,5000,GBP,2021-10-07,09/10/2026,A
+COB008,Cobalt Signs Group Ltd,60 Commercial Road,,Derby,DE5 5JP,UK,01632 960992, accounts@cobaltsigns.example,GB627977975,7 DAYS,15000,GBP,09-04-20,12/10/2025,A
+COB009,Cobalt & Fernside Builders Merchants Ltd,Unit 32,Moor Lane Works,Birmingham,B17 4YH,GB,+44 121 496 0084,tom.patel@cobaltfernsidebuilders.example,,30 DAYS,2500.00,GBP,27/02/2016,22/02/2021,C
+COB010,Cobalt Packaging LLP,57 Park Row,,York,YO10 5TX,GB,01632 960216,info@cobaltpackaging.example,311129608,30D,1000,GBP,12/12/2009,30/12/2019,C
+COB011,Cobalt Print Ltd,6 Victoria Road,,Sheffield,S30,GB,01144960832,sales@cobaltprint.example,GB432328768,60 DAYS,25000.00,GBP,23/01/2018,30/12/2025,A
+COB012,The Cobalt Coatings,116 Commercial Road,,London,N13  4QJ,GB,020 7946 0561,elena.shaw@cobaltcoatings.example,GB 866 9499 43,30 DAYS,50000.00,GBP,07/07/2016,11/07/2026,A
+COP001,Copperbeck & Hartley Print Ltd.,163 Commercial Road,,Bristol,BS65XB,,+44 117 496 0745,sales@copperbeckhartleyprint.example,GB286954303,14D,5000,GBP,18/11/2017,23-08-26,A
+COP002,Copperbeck Packaging LLP,Unit 32,Canal Side Trading Estate,Sheffield,S11 8XU,England,(0114) 496 0182,finance@copperbeckpackaging.example,-,30D,5000,GBP,12/03/2011,31-10-14,C
+COP003,Copperbeck Signs Limited,172 Hope Street,,London,N2 7LD,United Kingdom,020 7946 0163,accounts@copperbecksigns.example,GB985257572,30D,5000,GBP,22/05/2021,15/03/2025,A
+COP004,Copperbeck Office Supplies Limited,230 Foundry Lane,,Birmingham,B26 1YP,UK,01214960329,INFO@COPPERBECKOFFICESUPPLI.EXAMPLE,GB640306575,COD,1000,GBP,27/09/2010,10/02/2025,A
+COP005,Copperbeck & Brook Hydraulics & Co,Unit 12,Ring Road Business Park,Leeds,LS7 5NP,UK,0113 496 0789, accounts@copperbeckbrookhydraul.example,GB497150522,NET30,50000,GBP,2011-08-23,18/03/2026,A
+COP006,Copperbeck & Ainsty Fasteners Ltd,168 Hope Street,,Hull,HU11 2ZP,UK,(01632) 960235,sales@copperbeckainstyfasten.example,GB311443015,NET30,5000,GBP,19/07/2008,19/02/2026,A
+COP007,Copperbeck Joinery Group Ltd,Unit 2,Ring Road Business Park,Hull,HU18 3DA,UK,01632 960574,omar.reid@copperbeckjoinery.example,GB423481173,COD,5000.00,GBP,20/03/2025,20/03/2025,C
+COP008,Copperbeck Hydraulics,225 Canal Wharf,,Hull,HU20 9RQ,England,+44 1632 960897,dan.reid@copperbeckhydraulics.example,,30 DAYS,-5000,GBP,16/06/2012,24/05/2025,A
+COP009,Copperbeck Office Supplies Group Ltd,Unit 18,Canal Side Trading Estate,Nottingham,NG14 3JY,GB,0115 496 0313,info@copperbeckofficesuppli.example,GB519606143,14 DAYS,15000.00,GBP,16/02/2016,01-05-26,A
+COP010,Copperbeck Print,Unit 20,Moor Lane Works,Harrogate,HG16 2AD,GB,01632960014, finance@copperbeckprint.example,GB946875954,60 DAYS,25000.00,GBP,11/03/2017,24/07/2026,A
+COR001,Corrib Plastics Ltd,7 Main Street,,Limerick,V94 H86Y,Eire,01 555 1308,josh.walker@corribplastics.example,IE9166124H,30 DAYS,1000,EUR,08/07/2012,28/09/2025,A
+DEN001,Denholme Plastics Ltd.,90 Mill Lane,,Harrogate,HG17 1DT,GB,01632 960432,finance@denholmeplastics.example,GB131163318,14D,2500,GBP,22/05/2016,12-12-24,A
+DEN002,Denholme & Rowan Foods Ltd,Unit 21,Moor Lane Works,Newcastle upon Tyne,NE20 5RG,United Kingdom,0191 498 0815,purchasing@denholmerowanfoods.example,GB756321237,30 DAYS,25000,GBP,2021-03-22,05/10/2025,A
+DEN003,Denholme Builders Merchants & Co,Unit 2,Moor Lane Works,Derby,DE15  3QP,GB,01632 960522,tom.moss@denholmebuildersmercha.example,GB097366522,14D,10000,GBP,16/08/2024,18/07/2025,A
+DEN004,Denholme Engineering LLP,126 Commercial Road,,Manchester,M17 5QG,UK,0,omar.walker@denholmeengineering.example,GB901954248,30 DAYS,1000.00,GBP,08/03/2017,2026-09-16,A
+DEN005,Denholme Logistics Limited,38 Park Row,,Wakefield,WF19 6SZ,GB,01632960267,accounts@denholmelogistics.example,GB198307627,30D,,GBP,05/08/2014,19/01/2025,A
+DEN006,Denholme Fabrications LLP,117 Foundry Lane,,Sheffield,S11 8WN,UK,0114 496 0619,,GB447132069,30D,25000.00,GBP,19/01/2011,14/06/2026,C
+DEN007,Denholme Foods Ltd,106 Foundry Lane,,Hull,HU14 2GE,GB,01632 960703,purchasing@denholmefoods.example,GB664568888,NET30,50000,GBP,20/08/2019,30/07/2026,H
+DEN008,Denholme & Millbank Plastics & Co,56 Church Lane,,Leeds,LS17 6JT,GB,0113 496 0683,dan.dixon@denholmemillbankplasti.example,GB235878819,30D,5000,GBP,05/02/2017,20/11/2025,C
+DEN009,DENHOLME LOGISTICS LIMITED,38 Park Row,,Wakefield,WF19 6SZ,GB,01632960267,TOM.MOSS@DENHOLMELOGISTICS.EXAMPLE,GB198307627,30D,50000,GBP,02/06/2019,19/01/2025,A
+DIS001,Distribution de la Garonne SARL,42 boulevard Pasteur,,Lille,59000,France,03 99 00 70 76,,FR67108483055,60 DAYS,1000.00,EUR,18/05/2019,23/05/2026,A
+DIS002,Distribution de Bourgogne SARL,42 rue du Commerce,,Laon,2000,France,03 99 00 57 54,info@distributiondebourgogn.example,FR74429557685,60 DAYS,50000,EUR,28/10/2010,07/07/2025,A
+DIS003,Distribution de l'Atlantique SARL,94 rue de la République,,Lille,59000,FR,01 99 00 28 11,purchasing@distributiondelatlanti.example,FR91503923407,60 DAYS,25000,EUR,23/09/2020,11/01/2026,A
+DIS004,Distribution de la Loire SARL,102 avenue Victor Hugo,,Lille,59000,France,03 99 00 35 81,info@distributiondelaloire.example,FR28276044652,30EOM,5000,EUR,19/04/2019,28/09/2026,A
+EAS001,Eastburn  Builders Merchants,206 Commercial Road,,Leeds,LS1 6RW,GB,+44 113 496 0513,sales@eastburnbuildersmercha.example,,30 DAYS,25000.00,GBP,16/08/2021,13/09/2025,A
+EAS002,Eastburn Timber Ltd,128 Albion Street,,Sheffield,S13 6WD,GB,0114 496 0073,sales@eastburntimber.example,GB066680152,30D,25000,GBP,2008-10-31,29/04/2025,A
+EAS003,,18 Bridge Street,,Leeds,LS14 2WP,GB,(0113) 496 0367,finance@eastburncateringsuppli.example,399276388,30D,5000,GBP,13/10/2025,05/07/2026,A
+EAS004,Eastburn & Pickering Signs Ltd,221 Albion Street,,Newcastle upon Tyne,NE16 6GY,GB,+44 191 498 0154,purchasing@eastburnpickeringsigns.example,GB107935856,60 DAYS,50000,GBP,22/03/2020,15/08/2026,C
+EAS005,Eastburn Precision,47 Canal Wharf  ,,Bristol,BS1 7RP,GB,+44 117 496 0064,omar.reid@eastburnprecision.example,GB654934410,NET30,1000.00,GBP,25/04/2021,06/10/2022,C
+EAS006,Eastburn & Ravensworth Print Group Ltd,129 Victoria Road,,London,N12 6WL,GB,(020) 7946 0924,purchasing@eastburnravensworthpri.example,GB058969603,30 DAYS,2500,GBP,16/05/2012,24/01/2025,A
+EAS007,Eastburn Electrical Ltd,206 Victoria Road,,Leeds,LS10 5PJ,United Kingdom,+44 113 496 0032,lucy.shaw@eastburnelectrical.example.,GB417219464,EOM,50000,GBP,17/10/2009,05/09/2026,A
+EAS008,Eastburn Foods Ltd,211 Wellington Street,,London,N9 2TD,GB,+44 20 7946 0141,alex.lopez@eastburnfoods.example,GB823560833,30D,5000,GBP,17/08/2022,17/02/2023,C
+ELB001,Elb Logistik GmbH,Hauptstraße 27,,Dresden,01067,Deutschland,030 23125 680,info@elblogistik.example,DE836230824,30 DAYS,TBC,EUR,13-06-25,18/12/2025,A
+ELB002,Elb Verpackung GmbH,Lindenstraße 29,,Berlin,10115,DE,030 23125 958,info@elbverpackung.example,DE666193516,30 DAYS,1000.00,EUR,01/12/2008,18/09/2026,A
+ELM001,Elmfield Fasteners Ltd.  ,103 Canal Wharf,,Derby,DE13 2LB,UK,01632960018,info@elmfieldfasteners.example,GB061946655,NET30,15000,GBP,23/07/2015,05/02/2025,A
+ELM002,Elmfield Engineering Ltd,Unit 22,Ring Road Business Park,Hull,HU7 3XP,UK,+44 1632 960210,elena.hall@elmfieldengineering.example,GB771692305,30 DAYS,50000.00,GBP,11/07/2014,31/08/2026,A
+ELM003,Elmfield Hydraulics Ltd,219 Commercial Road,,Harrogate,HG15 7RW,United Kingdom,+44 1632 960584,sam.walker@elmfieldhydraulics.example,087563136,30 DAYS,25000.00,GBP,17/03/2009,25/04/2025,A
+ELM004,Elmfield & Marsden Plastics Ltd.,84 Canal Wharf,,Birmingham,B30 5ZF,GB,01134,omar.dixon@elmfieldmarsdenplastic.example,226404390,30 DAYS,1000.00,GBP,17/02/2017,27/03/2019,C
+ELM005,Elmfield Timber,103 Kings Road,,Harrogate,HG17 2HH,UK,01632960607,sales@elmfieldtimber.example,GB573890501,30 DAYS,5000.00,GBP,2011-04-25,02/11/2025,A
+ELM006,Elmfield & Oakhurst Fabrications Ltd,Unit 19,Moor Lane Works,Manchester,M7 7LH,United Kingdom,0161 496 0274,,GB541384061,NET30,15000.00,GBP,18/05/2024,14/09/2025,A
+ELM007,Elmfield Coatings,183 Mill Lane,,Bradford,BD8 7UU,England,01632 960140,purchasing@elmfieldcoatings.example,-,30EOM,1000.00,GBP,02-11-13,14/02/2025,A
+ELM008, Elmfield Foods,Unit 26,Riverside Industrial Estate,London,SE20 8UQ,England,020 7946 0954,sales@elmfieldfoods.example,GB420954365,30 DAYS,5000.00,GBP,10/05/2017,2026-10-15,A
+EMB001,Emballages de la Garonne SAS,119 boulevard Pasteur,,Toulouse,31000,FR,04 99 00 99 44,purchasing@emballagesdelagaronne.example,,60 DAYS,1000.00,,01/12/2020,22-09-26,A
+EMB002,Emballages de la Loire SA,20 avenue Victor Hugo,,Toulouse,31000,France,01 99 00 57 72,sam.lopez@emballagesdelaloire.example,FR22153978760,60 DAYS,2500.00,EUR,08/06/2013,31/10/2025,A
+EMB003,Emballages de Provence SAS,111 rue des Lilas,,Nantes,44000,France,02 99 00 77 74,info@emballagesdeprovence.example,FR59384041004,60 DAYS,15000,EUR,26/10/2012,29/06/2025,A
+EMB004,Emballages de l'Ain SARL,16 rue de la République,,Lille,59000,FR,02 99 00 34 19,purchasing@emballagesdelain.example,FR92924220508,30 DAYS,25000.00,EUR,17/06/2022,14/08/2023,C
+FER001,Fernside Engineering Ltd,Unit 5,Riverside Industrial Estate,Manchester,M15 2EW,United Kingdom,0161 496 0114,purchasing@@fernsideengineering.example,GB120333137,30D,50000,GBP,20/10/2011,03/12/2025,A
+FER002,Fernside Plumbing Supplies Ltd,10 Commercial Road,,Hull,HU19 3YN,England,(01632) 960140,accounts@fernsideplumbingsuppli.example,GB809529506,30 DAYS,5000,GBP,26/06/2008,24/06/2026,A
+FER003,Fernside & Cobalt Signs Ltd,12 Station Road,,Derby,DE19 3ZD,GB,01632960460,tom.hall@fernsidecobaltsigns.example,GB737967082,30 DAYS,50000,GBP,20/07/2014,27/12/2024,A
+FER004,Fernside & Otley Engineering LLP,Unit 11,Canal Side Trading Estate,Manchester,M25 3HX,UK,0161 496 0082,,GB141562195,30 DAYS,5000,GBP,2012-08-25,11/11/2025,A
+FER005,Fernside Packaging Ltd,Unit 34,Riverside Industrial Estate,Glasgow,G16 5X,GB,0141 496 0318,purchasing@fernsidepackaging.example,GB763677194,30 DAYS,5000.00,GBP,04/01/2008,20/12/2025,A
+FER006,Fernside Catering Supplies Group Ltd,61 Wellington Street,,Bristol,BS15 5YE,UK,0117 496 0991,sales@fernsidecateringsuppli.example,GB855259008,NET30,2500.00,GBP,13/11/2024,07/08/2026,A
+FER007,The Fernside & Otley Engineering LLP,Unit 11,Canal Side Trading Estate,Manchester,M25 3HX,UK,0161 496 0082,tom.hughes@fernsideotleyengineeri.example,GB141562195,30 DAYS,5000,GBP,2019-01-26,11/11/2025,A
+FIN001,Finch Plumbing Supplies Group Ltd,24 Kings Road,,York,YO13 6UE,GB,01632 960688, info@finchplumbingsupplies.example,GB274292935,30D,1000.00,GBP,13/10/2023,04/07/2025,A
+FIN002,Finch Fabrications Ltd,Unit 37,Moor Lane Works,Wakefield,WF18 3WB,GB,01632960155,sales@finchfabrications.example,,14D,5000,GBP,27/06/2018,28/05/2025,A
+FIN003,Finch Plumbing Supplies Ltd,34 Kings Road,,Wakefield,WF9 9QD,GB,01632 960768,,GB316329763,Net 30,10000.00,GBP,05/04/2011,2025-07-03,C
+FIN004, Finch Catering Supplies Ltd,13 Victoria Road,,London,N12 4EZ,UK,02079460894,finance@finchcateringsupplies.example,GB685120243,30 DAYS,50000,GBP,25/03/2017,2025-11-15,A
+FIN005,Finch Plastics & Co,240 Church Lane,,Wakefield,WF4 2TR,GB,(01632) 960292,sales@finchplastics.example,GB499206507,30 DAYS,10000,GBP,24/06/2021,26/02/2026,A
+FIN006,Finch Timber & Co,162 Park Row,,Manchester,M11 2AX,United Kingdom,0161 496 0133,finance@finchtimber.example,GB257758904,60 DAYS,5000,GBP,2009-11-02,20/11/2025,A
+FIN007,Finch Print Ltd,92 Mill Lane,,Leeds,LS152GW,GB,0113 496 0363,accounts@finchprint.example,GB984854655,NET30,2500.00,GBP,26/03/2025,17/03/2026,A
+FIN008,Finch & Marsden Print & Co,197 Bridge Street,,Sheffield,S7 7LR,GB,0114 496 0135,SALES@FINCHMARSDENPRINT.EXAMPLE,GB891585576,60 DAYS,2500.00,GBP,06/10/2009,17/11/2025,A
+FIN009,Finch Engineering Limited,170 Canal Wharf,,Leeds,LS20 2RT,GB,+44 113 496 0345,maria.khan@finchengineering.example,GB624517842,NET30,15000.00,GBP,24/02/2013,07/02/2026,A
+FIN010,Finch Fasteners,Unit 10,Canal Side Trading Estate,London,SE203PH,UK,020 7946 0295,accounts@finchfasteners.example,N/A,30 DAYS,5000,GBP,26/10/2025,30/07/2026,A
+FIN011,Finch & Fernside Signs Ltd,Unit 12,Riverside Industrial Estate,York,YO8 8LA,U.K.,01632 960526,purchasing@finchfernsidesigns.example,GB689996328,14D,5000.00,GBP,05/09/2025,02/03/2026,A
+FON001,Fonderie du Rhône SA,78 rue de la République,,Bourg-en-Bresse,01000,FR,05 99 00 56 68,purchasing@fonderiedurhne.example,FR51095273637,60 DAYS,25000,EUR,09/07/2013,10-01-26,A
+FON002,Fonderie de la Garonne SA,44 boulevard Pasteur,,Grenoble,38000,France,03 99 00 18 30,omar.moss@fonderiedelagaronne.example,FR31398690799,60 DAYS,10000.00,EUR,17/09/2021,20/02/2025,A
+FON003,Fonderie de la Loire SAS,25 rue de la République,,Nantes,44000,FR,02 99 00 43 33,,FR69856217310,30EOM,15000.00,EUR,13/04/2021,13/12/2024,A
+FON004,Fonderie de l'Ain SAS,6 boulevard Pasteur,,Nantes,44000,FR,01 99 00 78 24,info@fonderiedelain.example,FR51970981399,60 DAYS,2500.00,EUR,27/04/2025,23/10/2026,A
+FON005,Fonderie de Provence SAS,67 boulevard Pasteur,,Grenoble,38000,France,02 99 00 51 40,alex.fox@fonderiedeprovence.example,FR31028718842,TBA,2500.00,EUR,14/09/2018,17-05-26,A
+GAR001,Garforth Fabrications Ltd.,Unit 26,Canal Side Trading Estate,Wakefield,WF18 9PN,GB,01632 960346,accounts@garforthfabrications.example,GB830230577,30 DAYS,5000.00,GBP,23/01/2012,28/05/2026,A
+GAR002,Garforth & Larkfield Logistics Group Ltd,Unit 31,Moor Lane Works,Derby,DE13 7UH,United Kingdom,01632 960906,josh.shaw@garforthlarkfieldlogis.example,GB106951474,30 DAYS,15000,GBP,15/09/2022,20/03/2026,A
+GAR003,Garforth Office Supplies Ltd,168 Church Lane,,Nottingham,NG1 5XQ,GB,+44 115 496 0498,n/a,GB42610,30 DAYS,50000,GBP,31/10/2010,21/07/2026,A
+GAR004,Garforth & Saltaire Engineering Ltd.,177 Wellington Street,,Glasgow,G28 4JH,GB,01414960686,purchasing@garforthsaltaireengine.example,GB 636 2704 43,EOM,,GBP,2024-12-21,20/05/2026,A
+GAR005,Garforth Electrical Ltd,Unit 37,Moor Lane Works,York,YO18 3ZT,United Kingdom,01632960457,finance@garforthelectrical.example,,30EOM,5000.00,GBP,2009-06-25,24/08/2025,A
+GAR006,Garforth Plumbing Supplies Ltd.,132 Church Lane,,Derby,DE1 5WS,GB,01632 960190,info@garforthplumbingsuppli.example,GB 469 0442 34,60 DAYS,2500.00,GBP,23/07/2015,12/06/2025,A
+GAR007,Garforth Packaging Ltd,40 Park Row,,Sheffield,S18 2ZA,United Kingdom,+44 114 496 0631,sales@garforthpackaging.example,591228533,NET30,,GBP,30/12/2023,10/05/2026,A
+GAR008,The Garforth Electrical Ltd,Unit 37,Moor Lane Works,York,YO18 3ZT,United Kingdom,01632960457,lucy.moss@garforthelectrical.example,,30EOM,5000.00,GBP,28/07/2022,24/08/2025,A
+GIL001,Gildersome Fabrications Ltd,Unit 7,Canal Side Trading Estate,London,SE3 5XW,United Kingdom,02079460954,omar.shaw@gildersomefabrications.example,GB630859430,30 DAYS,-25000.00,GBP,20/12/2024,14/10/2025,A
+GIL002,Gildersome Plumbing Supplies Ltd,146 Bridge Street,,Newcastle upon Tyne,NE7 3FE,United Kingdom,+44 191 498 0410,maria.martin@gildersomeplumbingsupp.example,GB413342296,14 DAYS,25000,GBP,26/11/2018,10/02/2025,A
+GIL003,Gildersome Packaging Ltd,59 Canal Wharf,,Glasgow,G27 4GZ,United Kingdom,0141 496 0089,,GB276413354,30D,50000,GBP,30/06/2017,21/02/2025,A
+GIL004,Gildersome Foods Ltd,Unit 17,Moor Lane Works,Sheffield,S8  9SB,England,(0114) 496 0165,sales@gildersomefoods.example,GB079027748,30D,5000.00,GBP,02/04/2022,2026-05-11,A
+GRA001,Granite Plastics Ltd.,25 Mill Lane,,Derby,,U.K.,01632960227,purchasing@graniteplastics.example,GB370931551,30 DAYS,5000.00,GBP,11/12/2012,20/10/2025,C
+GRA002,Granite Textiles Ltd,204 Mill Lane,,Manchester,M26 9QJ,GB,0161 496 0461,finance@granitetextiles.example,GB054928548,EOM,15000.00,GBP,08/03/2011,09/03/2026,A
+GRA003,Granite Print Ltd,Unit 24,Moor Lane Works,Glasgow,G5 8TR,UK,+44 141 496 0723,sam.martin@graniteprint.example,GB625780427,30 DAYS,5000,GBP,19/09/2021,13/01/2026,A
+GRA004,Granite & Holbeck Precision Ltd,99 Hope Street,,Harrogate,HG11 7FF,England,01632960989,,595668178,30 DAYS,5000,GBP,14/09/2011,28/12/2025,A
+GRA005,Granite Foods,103 Bridge Street,,London,N24 3PF,GB,02079460545,info@granitefoods.example,,30 DAYS,5000.00,GBP,04/01/2021,08/07/2023,C
+GRA006,Granite Plumbing Supplies Ltd,174 Canal Wharf,,Leeds,LS14 7XU,GB,01134960941,accounts@graniteplumbingsupplie.example,GB 599 8483 48,Net 30,5000,GBP,22/01/2022,TBC,A
+GRA007,Granite Office Supplies Group Ltd,75 Albion Street,,London,N18 3YY,GB,02079460092,n/a,,60 DAYS,5000.00,GBP,11/01/2022,14/09/2022,C
+GRA008,Granite Catering Supplies Ltd,Unit 33,Ring Road Business Park,Manchester,M24 9TR,GB,01614960074,info@granitecateringsupplie.example,GB892257707,NET30,5000.00,GBP,27/06/2020,27/12/2024,A
+GRA009,Granite & Westgate Precision Limited,38 Albion Street,,Glasgow,G19 6XX,GB,+44 141 496 0917,purchasing@granitewestgateprecisi.example,GB592416625,CASH,50000.00,GBP,15/09/2025,15/09/2025,C
+GRA010,Granite & Halton Logistics Ltd,Unit 12,Canal Side Trading Estate,Leeds,LS7 3ZF,GB,01134960523,accounts@granitehaltonlogistics.example,GB38449,14 DAYS,5000.00,GBP,05/07/2015,15/02/2026,A
+GRE001,Greystone Plastics Group Ltd,106 Wellington Street,,London,N8 9EG,UK,020 7946 0346,sam.moss.greystoneplastics.example,,30 DAYS,5000.00,GBP,29/08/2014,09/05/2025,A
+GRE002,Greystone Signs Ltd,Unit 5,Ring Road Business Park,Manchester,M30 2FT,United Kingdom,0161 496 0211,,GB519417734,NET30,5000.00,GBP,2015-08-29,29/01/2025,A
+GRE003,Greystone Coatings Group Ltd,229 Bridge Street,,London,N3 4ZY,GB,020 7946 0413,,GB 515 1599 47,30 DAYS,15000,GBP,20/04/2009,20-04-26,A
+GRE004,Greystone Coatings Ltd,30  Albion Street,,Leeds,LS7 3DL,United Kingdom,0113 496 0128,finance@greystonecoatings.example,,30D,25000,GBP,10/09/2024,13/08/2026,A
+GRE005,Greystone & Copperbeck Timber Ltd.,Unit 10,Riverside Industrial Estate,Manchester,M21 2JT,GB,+44 161 496 0950,priya.walker@greystonecopperbecktim.example,GB576677606,30 DAYS,1000,GBP,21/03/2019,01/12/2025,A
+GRE006,Greystone Fasteners LLP,224 Wellington Street,,London,N17 9SX,GB,020 7946 0576,lucy.lopez@greystonefasteners.example,,30 DAYS,1000,GBP,05/10/2017,2025-08-14,A
+HAL001,Halton Logistics Group Ltd,Unit 37,Moor Lane Works,London,N24 5FU,GB,02079460399,sales@haltonlogistics.example,,30 DAYS,10000.00,GBP,27/03/2008,17/06/2026,A
+HAL002,Halton & Yeadon Precision Limited,212 Commercial Road,,Glasgow,G18 1LH,Great Britian,0141 496 0179,sales@haltonyeadonprecision.example,GB418401966,30EOM,5000.00,GBP,18/05/2008,07/09/2026,A
+HAL002,Halton & Yeadon Precision Limited,212 Commercial Road,,Glasgow,G18 1LH,Great Britian,0141 496 0179,sales@haltonyeadonprecision.example,GB418401966,30EOM,5000.00,GBP,18/05/2008,07/09/2026,A
+HAL003,Halton & Kirkgate Electrical Ltd,167 Wellington Street,,Wakefield,WF4 1EP,GB,+44 1632 960585,tom.walker@haltonkirkgateelectric.example,GB194289618,30 DAYS,5000.00,GBP,29-03-17,05/03/2025,A
+HAL004,Halton Fasteners Group Ltd,18 Bridge Street,,Hull,HU4 4SA,,01632960065,info@haltonfasteners.example,GB169582419,30 DAYS,1000.00,GBP,07/10/2010,13/02/2026,A
+HAL005, Halton Signs Group Ltd,63 Wellington Street,,Hull,HU18 2LL,GB,01632 960167,purchasing@haltonsigns.example,GB117109008,30 DAYS,1000.00,GBP,12/10/2009,24/02/2025,A
+HAL006,Halton & Pennine Fabrications Group Ltd  ,174 Hope Street,,Birmingham,B29 4PU,GB,0,accounts@haltonpenninefabricati.example,GB 898 6206 66,NET30,5000.00,GBP,06/10/2018,01/06/2026,A
+HAL007,Halton & Holbeck Packaging Ltd.,234 Station Road,,London,SE3 2TP,UK,020 7946 0060,dan.khan@haltonholbeckpackaging.example,GB681280366,30EOM,2500,GBP,12/11/2017,03/12/2025,A
+HAL008,Halton Timber Ltd,72 Wellington Street,,Manchester,M18 7RD,GB,0161 496 0533,finance@haltontimber.example,GB364839123,30 DAYS,25000,GBP,2021-06-21,29/04/2025,C
+HAL009,Halton Textiles,Unit 22,Moor Lane Works,York,YO16 7SJ,UK,01632 960402,purchasing@haltontextiles.example,,30 DAYS,5000.00,GBP,08/03/2011,06/12/2025,A
+HAL010,Halton Print Ltd,165 Kings Road,,Wakefield,WF11 9AX,GB,01632 960676,josh.reid@haltonprint.example,,30 DAYS,TBC,GBP,08/10/2022,11/12/2025,A
+HAL011,Halton Catering Supplies Ltd,76 Wellington Street,,Bradford,BD134QW,GB,+44 1632 960508,alex.patel@haltoncateringsupplies.example,GB282697513,30 DAYS,10000.00,GBP,2020-02-16,23/12/2021,C
+HAL012,Halton Plastics,169 Albion Street,,Harrogate,HG8  6TJ,United Kingdom,+44 1632 960379,sales@haltonplastics.example,,30 DAYS,5000.00,GBP,12/02/2008,04/02/2021,C
+HAL013,Halton Precision Limited,165 Station Road,,Sheffield,S10  7DQ,GB,+44 114 496 0577,tom.walker@haltonprecision.example,N/A,30 DAYS,50000,GBP,06/09/2013,18/12/2025,A
+HAL014,Halton Packaging Ltd.,199 Bridge Street,,Glasgow,G29 1SQ,GB,0141 496 0818,sales@haltonpackaging.example,676546295,30 DAYS,50000,GBP,29/11/2024,05/06/2025,A
+HAL015,Halton Plumbing Supplies Ltd.,Unit 25,Ring Road Business Park,Nottingham,NG15  5PB,United Kingdom,01154960959,alex.reid@haltonplumbingsupplies.example,GB120333137,30 DAYS,10000.00,GBP,29/08/2009,19/07/2026,H
+HAN001,Hansa Verpackung GmbH,Industriestraße 4,,Dresden,01067,Germany,030 23125 563,,DE251494434,30 DAYS,5000.00,EUR,31/05/2018,2026-02-23,A
+HAN002,Hansa Elektro GmbH,Hauptstraße 1,,München,80331,Germany,030 23125 126,josh.dixon@hansaelektro.example,DE266782648,14 DAYS,5000.00,EUR,02/03/2008,09/12/2025,A
+HAN003,Hansawerk GmbH,Gartenweg 85,,Hamburg,20095,Germany,030 23125 529,accounts@hansawerk.example,DE552758571,30 DAYS,-5000,EUR,03/12/2014,24-04-18,C
+HAN004,Hansa Logistik GmbH,Lindenstraße 18,,Frankfurt am Main,60311,Germany,030 23125 918,finance@hansalogistik.example,DE678746630,30 DAYS,5000.00,EUR,27/12/2014,15/01/2025,A
+HAR001,Harz Verpackung GmbH,Lindenstraße 21,,Berlin,10115,DE,030 23125 081,accounts@harzverpackung.example,DE089069695,14 DAYS,1000.00,EUR,08/11/2013,29/08/2025,A
+HAR002,Harz Metallbau GmbH,Hauptstraße 58,,Dresden,1067,Germany,030 23125 385,sales@harzmetallbau.example,DE481073653,30 DAYS,5000.00,EUR,2023-04-10,24/03/2026,A
+HAR003,Harrow Builders Merchants LLP,167 Kings Road,,Birmingham,B11 5YJ,United Kingdom,0121 496 0728,sales@harrowbuildersmerchant.example,,30 DAYS,5000.00,GBP,31/08/2021,09/08/2026,C
+HAR004,Harrow Packaging Ltd,43 Hope Street,,Birmingham,B13 9YN,GB,0121 496 0545,finance@harrowpackaging.example ,,14 DAYS,10000.00,GBP,10-09-08,20/05/2026,A
+HAR005,Harztechnik GmbH,Hafenstraße 73,,Frankfurt am Main,60311,DE,030 23125 378,purchasing@harztechnik.example,DE275000636,14 DAYS,50000,,2016-09-09,28/10/2025,H
+HAR006,Hartley & Ravensworth Foods Group Ltd,1 Foundry Lane,,Sheffield,S25 3WL,GB,0114 496 0020,finance@hartleyravensworthfood.example,GB303537976,30D,10000.00,GBP,17/02/2011,10/09/2025,A
+HAR007,Harzwerk GmbH,Industriestraße 36,,Frankfurt am Main,60311,DE,030 23125 746,,DE403256067,30 DAYS,10000.00,EUR,12/12/2013,09/02/2025,A
+HAR008,Hartley & Blackmoor Timber Ltd.,42 Wellington Street,,Nottingham,NG2 7UQ,England,0,accounts@hartleyblackmoortimber.example,GB194980120,NET30,5000,GBP,06/09/2020,09/12/2025,A
+HAR009,Harrow Office Supplies,116 Commercial Road,,Hull,HU15 7WW,UK,01632 960084,sales@harrowofficesupplies.example,GB956888738,14 DAYS,5000,GBP,10-01-24,05/05/2026,C
+HAR010,Harrow & Linden Electrical Ltd.,Unit 18,Ring Road Business Park,Leeds,LS19 9XJ,United Kingdom,+44 113 496 0012,sales@harrowlindenelectrical.example,GB475972102,30D,,GBP,26/08/2023,21/01/2026,A
+HAR011,Hartley Engineering LLP,Unit 40,Riverside Industrial Estate,Manchester,M24 9TD,UK,01614960387,purchasing@hartleyengineering.example,GB261923166,14D,25000.00,GBP,2010-05-03,02/09/2025,A
+HAR012,Hartley Joinery & Co,220 Foundry Lane,,Leeds,LS19 7AA,England,0113 496 0195,info@hartleyjoinery.example,474919013,30D,1000,GBP,11/06/2008,14/08/2026,C
+HAR013,Harrow & Ravensworth Print Ltd,178 Victoria Road,,York,YO1 4PY,UK,TBC,accounts@harrowravensworthprint.example,none,CASH,2500,GBP,21/10/2015,2025-07-29,A
+HAR014, Hartley & Carlton Fabrications Group Ltd,Unit 24,Riverside Industrial Estate,Nottingham,NG15 9YW,United Kingdom,TBC,purchasing@hartleycarltonfabricat.example,,30 DAYS,10000.00,GBP,2022-10-17,07/07/2026,A
+HAR015,Harrow & Thornbury Textiles Group Ltd,126 Foundry Lane,,Newcastle upon Tyne,NE7 6EW,GB,0191 498 0772,elena.patel@harrowthornburytextile.example,GB832564918,30 DAYS,50000,GBP,12/06/2025,24/04/2026,A
+HAR016,Hartley Packaging Ltd,81 Kings Road,,Birmingham,B27 8XR,UK,01214960985,finance.hartleypackaging.example,,14 DAYS,50000.00,GBP,30/11/2008,2025-01-25,A
+HAR017,Hartley & Underwood Precision & Co,Unit 19,Riverside Industrial Estate,Leeds,LS2 6AR,GB,01134960293,elena.khan@hartleyunderwoodprecis.example,,14 DAYS,1000,GBP,30/04/2015,28/04/2026,A
+HAR018,The Hartley & Blackmoor Timber Ltd.,42 Wellington Street,,Nottingham,NG2 7UQ,England,0,aisha.shaw@hartleyblackmoortimber.example,GB194980120,NET30,5000,GBP,25/04/2022,09/12/2025,A
+HAW001,Hawksworth & Larkfield Fasteners Ltd,170 Church Lane,,Manchester,M23 6ZH,UK,n/a,sales@hawksworthlarkfieldfas.example,,30 DAYS,5000,GBP,09/05/2024,30/11/2025,A
+HAW002,Hawksworth Packaging Group Ltd,133 Commercial Road,,Birmingham,B23 8GT,GB,0121 496 0953,purchasing@hawksworthpackaging.example,GB41956,30 DAYS,15000,GBP,29/05/2016,19/09/2026,A
+HAW003,Hawksworth Foods Group Ltd,92 Park Row,,London,N22  8NF,GB,+44 20 7946 0396,info@hawksworthfoods.example,GB557771109,NET30,1000,GBP,2021-02-15,08/08/2025,A
+HAW004,Hawksworth & Beckwith Timber Ltd,Unit  6,Canal Side Trading Estate,Wakefield,WF20 9WR,England,01632 960419,finance@hawksworthbeckwithtimb.example,,30 DAYS,15000,GBP,10/02/2025,07/12/2025,A
+HAW005,Hawksworth Logistics Ltd,137 Bridge Street,,Birmingham,B12 9QS,GB,01134,dan.fox@hawksworthlogistics.example,GB184245555,30 DAYS,15000.00,GBP,31/01/2014,02/08/2026,A
+HAW006,Hawksworth & Millbank Fabrications LLP,76 Kings Road,,Sheffield,S11 3JW,UK,0114 496 0694,maria.hall@hawksworthmillbankfabr.example,,14 DAYS,15000,GBP,2023-05-24,15/01/2025,C
+HAW007,Hawksworth & Greystone Print Ltd,11 Foundry Lane,,Derby,DE10 7UF,UK,01134,sam.lopez@hawksworthgreystonepri.example,GB864801609,30 DAYS,25000.00,GBP,20/04/2025,2025-06-25,A
+HAW008,Hawksworth Plumbing Supplies Group Ltd,168 Mill Lane,,Birmingham,B1 2HD,GB,(0121) 496 0844,alex.moss@hawksworthplumbingsupp.example,GB380099247,NET30,,GBP,14/05/2012,09/03/2025,A
+HAW009,Hawksworth Textiles Ltd,156 Church Lane,,Wakefield,WF1 6HS,GB,01632 960898,sales@hawksworthtextiles.example,,7 DAYS,50000.00,GBP,05/07/2010,07/10/2017,C
+HAW010,Hawksworth & Holbeck Fabrications & Co,194 Canal Wharf,,Sheffield,S15,UK,0114 496 0846,finance@hawksworthholbeckfabri.example,GB863104641,NET30,10000.00,GBP,15/03/2018,08/10/2026,A
+HOL001,Holbeck Plastics Limited,Unit 15  ,Canal Side Trading Estate,Manchester,M1 9GL,UK,0161 496 0775,purchasing@holbeckplastics.example,GB676570204,14 DAYS,25000.00,GBP,27/10/2016,24/07/2026,A
+HOL002,Holbeck Joinery Ltd.,82 Hope Street,,York,YO11 7AQ,GB,01632 960108,,GB039960638,30 DAYS,5000,GBP,27/07/2017,19/12/2024,C
+HOL003,Holbeck Precision & Co,Unit 40,Riverside Industrial Estate,Birmingham,B11 9RN,U.K.,+44 121 496 0473,INFO@HOLBECKPRECISION.EXAMPLE,GB 070 3277 87,30D,15000,GBP,19/04/2011,09/07/2025,A
+HOL004,Holbeck & Thornbury Foods Limited,160 Kings Road,,Hull,HU7 2FU,GB,01632 960818,,GB196882205,60 DAYS,50000,GBP,2019-01-02,28/08/2025,A
+HOL005,Holbeck Catering Supplies Group Ltd,232 Victoria Road,,Sheffield,S21 4RQ,GB,01144960545,purchasing@holbeckcateringsupplie.example,GB691760802,30 DAYS,10000,GBP,27/01/2025,2025-02-10,A
+HOL006,,153 Park Row,,York,YO2 7LL,GB,01632 960598,info@holbeckwestgatebuilder.example,GB183408362,30D,2500.00,GBP,12/09/2023,01/12/2024,A
+HOL007,Holbeck Print Ltd.,186 Kings Road,,Nottingham,NG17  3FJ,GB,01134,finance@holbeckprint.example,GB466000966,30 DAYS,15000,GBP,25/04/2018,03/08/2025,A
+HOL008,Holbeck & Garforth Textiles Ltd.,98 Hope Street,,London,n24 3zr,GB,(020) 7946 0664,purchasing@holbeckgarforthtextile.example,877808072,30D,15000,GBP,08/04/2014,14-07-26,C
+HOL008,Holbeck & Garforth Textiles Ltd.,98 Hope Street,,London,n24 3zr,GB,(020) 7946 0664,purchasing@holbeckgarforthtextile.example,877808072,30D,15000,GBP,08/04/2014,14-07-26,C
+HOL009,Holbeck Engineering Ltd,224 Kings Road,,Leeds,LS2 8EY,GB,0113 496 0773,accounts@holbeckengineering.example,GB009059877,30D,10000.00,EUR,02/08/2018,17/08/2025,A
+ILK001,Ilkley Packaging Limited,151 Canal Wharf,,Hull,HU7 6ND,GB,01632 960016,finance@ilkleypackaging.example ,GB222930879,14 DAYS,5000.00,GBP,18/07/2025,20/08/2025,A
+ILK002,Ilkley Engineering Ltd,19 Commercial Road  ,,York,YO3 7NR,UK,01632 960707,finance@ilkleyengineering.example,GB894446478,60 DAYS,50000.00,GBP,21/02/2017,23-09-25,A
+ILK003,Ilkley & Saltaire Foods Group Ltd,Unit 29,Moor Lane Works,Manchester,M18 9JE,UK,01614960490,accounts@ilkleysaltairefoods.example,GB314537669,30 DAYS,5000,GBP,06/03/2014,30/08/2025,A
+ILK004,Ilkley & Brook Logistics Ltd,192 Foundry Lane,,Glasgow,G52GD,GB,(0141) 496 0973,omar.dixon@ilkleybrooklogistics.example,GB629661903,30 DAYS,1000,GBP,16/11/2022,08/10/2025,C
+ILK005, Ilkley & Hawksworth Timber Group Ltd,88 Commercial Road,,Nottingham,NG13 4SS,GB,(0115) 496 0250,finance@ilkleyhawksworthtimber.example,GB154696043,30 DAYS,10000.00,GBP,01/02/2017,29/04/2025,A
+ILK006,Ilkley Coatings LLP,36 Commercial Road,,York,YO19 5ED,GB,01632 960937,sales@ilkleycoatings.example,GB701820770,Net 30,25000.00,GBP,24/05/2009,08/10/2026,A
+ILK007,Ilkley Foods Ltd,Unit 20,Ring Road Business Park,Sheffield,S10 4FW,GB,+44 114 496 0759,,GB450691842,60 DAYS,1000.00,GBP,04/08/2019,04/06/2025,A
+ILK008,Ilkley Fasteners Ltd,121 Kings Road,,Leeds,LS7 7HB,GB,01134960282,,GB913091254,NET30,10000.00,GBP,10/10/2024,24/03/2025,A
+IMP001,Imprimerie Bretons SA,60 rue des Lilas,,Bourg-en-Bresse,01000,FR,01 99 00 11 87,finance@imprimeriebretons.example,FR71381914840,60 DAYS,,EUR,2008-11-16,25/03/2026,A
+IMP002,Imprimerie de Savoie SAS,106 rue des Artisans,,Lille,59000,FR,01 99 00 89 39,info@imprimeriedesavoie.example,FR85601307105,30EOM,15000.00,EUR,28-01-14,17-01-26,A
+IMP003,Imprimerie de Bourgogne SA,114 rue du Commerce,,Lyon,69008,FR,01 99 00 17 45,finance@imprimeriedebourgogne.example,FR86827943708,60 DAYS,15000.00,,21/03/2010,17/11/2025,A
+IMP004,Imprimerie Lyonnais SA,73 rue des Lilas,,Laon,02000,France,02 99 00 76 98,,FR52754609551,30EOM,5000.00,EUR,01-08-25,14/01/2026,A
+IMP005,Imprimerie de Provence SAS,24 rue des Lilas,,Bourg-en-Bresse,1000,France,05 99 00 98 22,purchasing@imprimeriedeprovence.example,FR96621842355,60 DAYS,25000.00,EUR,21/09/2011,17/07/2025,A
+IMP006,Imprimerie de la Loire SAS,25 rue de la République,,Paris,75005,France,05 99 00 13 85,,FR57017019189,30EOM,10000,EUR,19/06/2017,20/05/2025,A
+IMP007,Imprimerie de la Garonne SAS,104 rue du Commerce,,Lille,59000,FR,04 99 00 58 78,,FR88594998899,30 DAYS,5000,EUR,29/08/2012,04/09/2025,A
+IMP008,Imprimerie du Rhône SAS,30 rue des Artisans,,Bourg-en-Bresse,1000,France,02 99 00 19 72,accounts@imprimeriedurhne.example,FR45804099105,60 DAYS,50000.00,EUR,17/09/2023,09/08/2026,A
+ISA001,Isar Logistik GmbH,Industriestraße 83,,Frankfurt am Main,60311,Germany,030 23125 316,accounts@isarlogistik.example,DE840522854,30 DAYS,10000.00,EUR,08/06/2024,10/06/2026,A
+ISA002,Isarwerk GmbH,Gartenweg 45,,Hamburg,20095,Germany,030 23125 548,sales@isarwerk.example,,14 DAYS,5000.00,EUR,14/04/2023,07/03/2025,C
+ISA003,Isartechnik GmbH,Gartenweg 25,,Köln,50667,DE,030 23125 279,,DE485582003,30 DAYS,1000,EUR,05/09/2022,27/10/2026,A
+ISA003,Underwood Office Supplies Ltd,Unit 30,Canal Side Trading Estate,Bradford,BD11 5AJ,United Kingdom,01632 960051,maria.walker@underwoodofficesupplie.example,GB589843795,EOM,2500.00,GBP,2010-11-09,01/01/2026,A
+KES001,Kestrel Coatings & Co,43 Commercial Road,,Leeds,LS5 4PU,UK,0113 496 0844,purchasing@kestrelcoatings.example,319548338,30 DAYS,5000,GBP,28/03/2022,04-02-26,C
+KES002,Kestrel & Beckwith Joinery Ltd,173 Hope Street,,Leeds,LS16 9QR,GB,0113 496 0507,sam.walker@kestrelbeckwithjoinery.example,GB897709942,30 DAYS,5000,GBP,08/10/2018,2025-05-10,A
+KES003,Kestrel & Pickering Print Ltd.,Unit 36,Ring Road Business Park,Birmingham,TBC,England,01214960354,sales@kestrelpickeringprint.example,none,30D,15000,GBP,2022-07-30,30/12/2024,A
+KES004,Kestrel Builders Merchants Ltd.,Unit 28,Ring Road Business Park,London,SE15 9BQ,UK,02079460577,chris.shaw@kestrelbuildersmerchan.example,GB631897022,30D,25000,GBP,13/09/2017,08/08/2026,A
+KES005,Kestrel Catering Supplies LLP,185 Mill Lane,,London,N28 5JF,GB,02079460166,info@kestrelcateringsupplie.example,GB928451409,30 DAYS,25000.00,GBP,17/12/2011,17/03/2025,A
+KES006,Kestrel Packaging Limited,Unit 25,Riverside Industrial Estate,Newcastle upon Tyne,NE3 3XG,GB,0191 498 0026,info@kestrelpackaging.example,GB270810183,30D,5000,GBP,14/01/2015,05/03/2026,A
+KES007,Kestrel Joinery LLP,47 Wellington Street,,Leeds,LS20 9QJ,GB,0113 496 0291,purchasing@kestreljoinery.example,GB823386719,30D,5000,GBP,20/01/2021,26/03/2025,A
+KES008,Kestrel & Holbeck Plastics Ltd,Unit 38,Canal Side Trading Estate,London,se17 4sl,GB,(020) 7946 0372,sales@kestrelholbeckplastics.example,GB330988342,30 DAYS,25000.00,GBP,28/05/2019,2026-08-08,A
+KES009,Kestrel Hydraulics & Co,70 Victoria Road,,Manchester,M10 2WS,GB,0161 496 0328,sales@kestrelhydraulics.example,GB368910815,30D,5000.00,GBP,20/07/2016,29/03/2025,A
+KIR001,Kirkgate Textiles Group Ltd,Unit 39,Riverside Industrial Estate,Birmingham,B23  4UU,GB,0121 496 0143,tom.lopez@kirkgatetextiles.example,GB475738404,14D,5000.00,GBP,26/12/2014,04/12/2025,A
+KIR002,Kirkgate Plumbing Supplies Ltd,163 Albion Street,,Sheffield,S7 3JH,UK,TBC,maria.shaw@kirkgateplumbingsuppli.example,,7 DAYS,15000,GBP,12/03/2024,27/01/2026,A
+KIR003,Kirkgate & Pennine Coatings Ltd,Unit 4,Riverside Industrial Estate,Wakefield,WF8 4YE,GB,+44 1632 960086,chris.dixon@kirkgatepenninecoating.example,,14 DAYS,15000,GBP,28/06/2013,09/10/2025,A
+KIR004,Kirkgate & Ashdown Textiles Ltd,54 Foundry Lane,,Bristol,BS16 8LT,UK,0117 496 0119,info@kirkgateashdowntextile.example,GB820961632,30D,50000.00,GBP,09/11/2020,06/04/2025,A
+KIR005,Kirkgate Timber,Unit 26,Ring Road Business Park,Sheffield,S13 6LA,GB,0114 496 0190,maria.lopez@kirkgatetimber.example,GB517148746,14 DAYS,2500.00,GBP,09/12/2015,27/03/2026,A
+KIR006,,145 Wellington Street,,Glasgow,G26 9YY,England,01414960787,priya.hughes@kirkgatecoatings.example,GB779494260,Net 30,5000,GBP,07/06/2010,15/09/2025,A
+KIR007,Kirkgate Joinery & Co,Unit 21,Moor Lane Works,London,SE15 1EB,United Kingdom,020 7946 0190,maria.patel@kirkgatejoinery.example,GB548353034,30 DAYS,10000.00,GBP,13/09/2016,28/05/2026,A
+KIR008,Kirkgate Print Group Ltd,Unit 11,Moor Lane Works,Bristol,BS10 9GR,England,01174960496,accounts@kirkgateprint.example,GB101779874,30 DAYS,15000,GBP,12/09/2014,01/02/2025,A
+KIR008,Underwood Coatings Limited,153 Church Lane,,Bradford,BD17 5RU,GB,01632 960902,purchasing@underwoodcoatings.example,GB593879761,30D,5000.00,GBP,03/03/2016,16/04/2016,A
+KIR009,Kirkgate Electrical & Co,96 Wellington Street,,Sheffield,S6 1ZG,United Kingdom,+44 114 496 0019,purchasing@kirkgateelectrical.example,GB803721066,90 DAYS,5000,GBP,20/06/2008,15/12/2024,A
+KIR010,Kirkgate Builders Merchants Ltd.,198 Kings Road,,Hull,HU10 6AX,GB,(01632) 960385,omar.shaw@kirkgatebuildersmercha.example,GB215689934,As agreed,25000.00,GBP,13/01/2018,08/12/2025,A
+KIR011,Kirkgate & Ainsty Engineering Group Ltd,Unit 9,Riverside Industrial Estate,Leeds,LS11 4UE,UK,0113 496 0778,accounts@kirkgateainstyengineer.example,GB017387763,30 DAYS,5000.00,GBP,20/09/2025,09/08/2026,A
+LAR001,Larkfield & Saltaire Precision Group Ltd,231 Commercial Road,,Nottingham,NG15 7TG,United Kingdom,0115 496 0540,elena.walker@larkfieldsaltairepreci.example,N/A,14 DAYS,5000.00,GBP,08/12/2024,02/02/2025,C
+LAR002,Larkfield Print LLP,112 Wellington Street,,Birmingham,B13 5ST,GB,0121 496 0142,sales@larkfieldprint.example,GB 403 4489 66,As agreed,5000,GBP,26/01/2013,28/01/2026,A
+LAR003,Larkfield & Harrow Catering Supplies Group Ltd,48 Church Lane,,Hull,HU20 5UG,GB,01632 960584,aisha.moss@larkfieldharrowcaterin.example,GB459215044,14 DAYS,1000,EUR,2024-04-03,09/04/2025,H
+LAR004,Larkfield & Thornbury Logistics Group Ltd,165 Park Row,,Glasgow,G30  8LT,United Kingdom,+44 141 496 0959,finance@larkfieldthornburylogi.example,GB794389858,EOM,5000.00,GBP,04/01/2014,23/02/2025,A
+LAR005,Larkfield Plastics Ltd,Unit 23,Riverside Industrial Estate,Bradford,BD18 3JS,GB,01632 960479,purchasing.larkfieldplastics.example,GB645227245,30 DAYS,1000.00,GBP,24/03/2018,05/05/2026,A
+LAR006,Larkfield Fabrications Group Ltd,60 Victoria Road,,Leeds,LS7 4YW,UK,+44 113 496 0448, sales@larkfieldfabrications.example,,30 DAYS,50000.00,GBP,2011-02-15,2025-12-20,A
+LAR007,Larkfield Office Supplies & Co,47 Foundry Lane,,Wakefield,WF1 7WZ,GB,(01632) 960344,purchasing@larkfieldofficesupplie.example,GB500645975,30D,10000,GBP,07/09/2019,20/11/2025,A
+LAR008,Larkfield & Oakhurst Hydraulics Ltd,Unit 2,Canal Side Trading Estate,Sheffield,S27 1LR,GB,0114 496 0042,sales@larkfieldoakhursthydra.example,,NET30,25000,GBP,2025-04-23,19/07/2025,A
+LAR009,Larkfield Logistics LLP,Unit 11,Ring Road Business Park,Harrogate,HG2 8WT,GB,01632960840,info@larkfieldlogistics.example,GB41628,30 DAYS,1000,GBP,17/06/2023,26/02/2026,A
+LAR010,Larkfield Coatings Ltd.,78 Wellington Street,,Glasgow,G2 1TB,UK,0141 496 0539,finance@larkfieldcoatings.example,N/A,30 DAYS,10000,GBP,09/07/2018,30/10/2026,A
+LAR011,Larkfield & Pickering Engineering Ltd,Unit 30,Canal Side Trading Estate,Harrogate,HG14 2ZL,GB,01632 960890,,GB591355329,30 DAYS,25000.00,GBP,15/08/2012,23/04/2026,A
+LAR012,Larkfield Precision Limited,106 Commercial Road,,Nottingham,NG17 1WL,GB,(0115) 496 0833,sales@larkfieldprecision.example,GB171075284,CASH,5000,GBP,06/01/2022,14/09/2026,A
+LAR013,Larkfield Builders Merchants Limited,Unit 11,Canal Side Trading Estate,Leeds,LS6 2BH,GB,+44 113 496 0042,accounts@larkfieldbuildersmerch.example,GB983920974,30 DAYS,15000,GBP,29/07/2008,29/05/2026,A
+LAR014,Larkfield Plumbing Supplies Limited,Unit 28,Riverside Industrial Estate,Leeds,LS18 7ZA,GB,+44 113 496 0032,accounts@larkfieldplumbingsuppl.example,GB420914185,30 DAYS,25000,GBP,22/10/2021,05/08/2026,A
+LAR015,Larkfield Packaging Ltd,160 Commercial Road,,Derby,DE3 8GD,UK,01632 960585,sales@larkfieldpackaging.example,,30EOM,,GBP,2019-05-10,27/02/2025,A
+LAR016,Larkfield Fasteners Limited,Unit 34,Ring Road Business Park,Birmingham,B13 9QF,GB,0121 496 0023,,,30 DAYS,5000,GBP,25/01/2008,14/07/2025,A
+LAR017,The Larkfield Fasteners Limited,Unit  34,Ring Road Business Park,Birmingham,B13 9QF,GB,0121 496 0023,tom.patel@larkfieldfasteners.example,,30 DAYS,5000,GBP,04/05/2012,14/07/2025,A
+LAR018,The Larkfield & Oakhurst Hydraulics Ltd,Unit 2,Canal Side Trading Estate,"Stocksbridge, Sheffield, South Yorkshire",s27 1lr,GB,0114 496 0042,chris.khan@larkfieldoakhursthydra.example,,NET30,25000,GBP,2025-04-30,19/07/2025,A
+LEC001,Électricité du Rhône SA,112 rue du Commerce,,Toulouse,31000,France,02 99 00 91 76,dan.patel@lectricitdurhne.example,FR55595004891,30 DAYS,10000,EUR,2025-06-22,02-03-26,A
+LEC002,Électricité de l'Ain SA,116 rue des Lilas,,Nice,06000,FR,01 99 00 73 12,info@lectricitdelain.example,FR87758991703,30 DAYS,TBC,EUR,05/06/2019,24/02/2026,A
+LEC003,Électricité Picards SA,4 rue des Lilas,,Paris,75012,FR,01 99 00 97 87,maria.patel@lectricitpicards.example.,FR60413510965,60 DAYS,25000.00,EUR,27/06/2008,13/05/2022,C
+LEC004,Électricité de Savoie SARL,90 boulevard Pasteur,,Toulouse,31000,FR,05 99 00 91 10,sales@lectricitdesavoie.example,FR20718056369,60 DAYS,15000,EUR,08/05/2019,01/03/2026,A
+LEC005,Électricité de la Loire SAS,30 boulevard Pasteur,,Lille,59000,France,05 99 00 17 17,purchasing@lectricitdelaloire.example,,60 DAYS,50000.00,EUR,26/11/2019,18/09/2025,A
+LEC006,Électricité Bretons SAS,18 boulevard Pasteur,,Toulouse,31000,France,05 99 00 78 31,info@lectricitbretons.example,FR31682120815,60 DAYS,10000,EUR,02/01/2011,23/03/2026,A
+LEC007,Électricité du Nord SAS,28 rue du Commerce,,Bordeaux,33000,FR,03 99 00 87 94,sam.hall@lectricitdunord.example,,60 DAYS,,EUR,06/01/2018,25/06/2026,A
+LEE001,Lee Valley Textiles Ltd,31 Main Street,, Galway,H91 2708,Ireland,01 555 8279,josh.dixon@leevalleytextiles.example,IE1429571F,30 DAYS,5000.00,EUR,04/01/2024,17/04/2025,C
+LEE002,Lee Valley Fasteners Ltd,25 Main Street,,Cork,T12 TWT9,IE,01 555 2447,finance@leevalleyfasteners.example,IE2383557W,30D,10000.00,EUR,21/08/2016,TBC,A
+LEE003,Lee Valley Plastics Ltd,3 Main Street,,Dublin,D02 TXA2,IE,01 555 5539,,IE3902297W,30D,5000,EUR,24/02/2010,27/07/2025,A
+LEE004,Lee Valley Precision Ltd,55 Mill Street,,Dublin,D04 T795,IE,01 555 3301,maria.reid@leevalleyprecision.example,IE6736734A,30 DAYS,10000.00,,14/02/2020,11/02/2025,A
+LIN001,Linden Packaging Limited,75 Victoria Road,,Newcastle upon Tyne,NE178XY,GB,01914980885,accounts@lindenpackaging.example,,14 DAYS,5000.00,GBP,07/10/2015,08/07/2026,A
+LIN002,Linden  Hydraulics Ltd,31 Albion Street,,Nottingham,NG3 1UF,England,0115 496 0672,purchasing@lindenhydraulics.example,GB365008858,30D,25000,GBP,19/01/2021,2024-12-16,A
+LIN003,Linden & Meanwood Timber LLP,30 Wellington Street,,London,SE14 9UX,GB,01134,aisha.lopez@lindenmeanwoodtimber.example,GB733157249,30 DAYS,TBC,GBP,2021-06-28,09/12/2024,A
+LIN004,Linden Fabrications Ltd.,Unit 5,Canal Side Trading Estate, London,SE4 4ZJ,United Kingdom,020 7946 0672,accounts@lindenfabrications.example,,30D,25000,GBP,19/03/2023,08/10/2025,A
+LIN005,Linden Builders Merchants Ltd.,Unit 6,Moor Lane Works,Bradford,BD7 2ND,GB,01632 960766,accounts@lindenbuildersmerchant.example,GB340958249,EOM,2500.00,GBP,27/06/2013,07/10/2025,A
+LIN006,Linden & Underwood Electrical Ltd.,13 Foundry Lane,,Wakefield  ,WF4 2PW,GB,0,finance@lindenunderwoodelectri.example,GB 466 2459 25,30 DAYS,15000,GBP,24/11/2010,27/02/2025,A
+LIN007,Linden Electrical LLP,210 Canal Wharf,,Manchester,M6 5HP,GB,01614960384,purchasing@lindenelectrical.example,GB357362244,NET30,25000.00,GBP,11/06/2020,26/01/2026,A
+LIN008,Linden & Sandal Joinery LLP,Unit 4,Canal Side Trading Estate,Wakefield,WF16 3EX,GB,01632 960369,info@lindensandaljoinery.example,TBC,30D,25000,GBP,09/06/2021,05/06/2025,A
+LIN009,The Linden Electrical LLP,210 Canal Wharf,,Manchester,m6 5hp,GB,01614960384,chris.hughes@lindenelectrical.example,GB357362244,NET30,TBC,GBP,13/06/2022,26/01/2026,A
+MAI001,Main Logistik GmbH,Industriestraße 81,,Hamburg,20095,Germany,030 23125 026,info@mainlogistik.example,DE029062280,30 DAYS,50000,EUR,18/12/2012,12/03/2026,A
+MAI002,Mainwerk GmbH,Gartenweg 51,,Frankfurt  am Main,60311,Germany,030 23125 540,info@mainwerk.example,,30 DAYS,1000,EUR,27/05/2011,16/12/2019,C
+MAR001,Marsden & Cobalt Plumbing Supplies Ltd,7 Albion Street,,Leeds,ls14 3qs,GB,0113 496 0237,info@marsdencobaltplumbings.example,-,30 DAYS,10000,GBP,16/05/2022,30/11/2025,A
+MAR002,Marsden Foods Ltd.,Unit 40,Riverside Industrial Estate,Newcastle upon Tyne,NE17 5LA,UK,0191 498 0336,purchasing@marsdenfoods.example,GB869486551,Net 30,15000.00,GBP,29/03/2015,08/07/2026,A
+MAR003,Marsden Coatings Ltd.,Unit 18,Riverside Industrial Estate,London,N15 3UQ,GB,01134,sales@marsdencoatings.example,,30 DAYS,,GBP,09/04/2009,19/07/2026,A
+MAR004,Marsden Plumbing Supplies Ltd,35 Foundry Lane,,Sheffield,S12 8EA,England,0114 496 0461,accounts@marsdenplumbingsupplie.example,GB869409280,30 DAYS,5000,GBP,20/04/2017,18/09/2026,A
+MAR005,Marsden & Millbank Fasteners Ltd,210 Kings Road,,Newcastle upon Tyne,NE17 7EZ,GB,01914980193,info@marsdenmillbankfastene.example,GB372177153,30 DAYS,25000.00,GBP,06/06/2011,2025-02-22,A
+MAR006,Marsden & Granite Foods Ltd.,150 Foundry Lane,,Derby,de1 6sr,GB,+44 1632 960344,info@marsdengranitefoods.example,,EOM,15000,EUR,05/10/2010,29/06/2026,A
+MAR007,Marsden & Skelton Textiles & Co,Unit 8,Riverside Industrial Estate,Sheffield,S14 7YN,GB,TBC,finance@marsdenskeltontextiles.example,GB630404191,30 DAYS,-50000.00,GBP,2016-03-17,16/01/2022,C
+MAR008,Marsden Logistics Ltd  ,Unit 17,Moor Lane Works,Bristol,BS20 7ZH,GB,0117 496 0791,josh.lopez@marsdenlogistics.example,GB758849951,30 DAYS,15000.00,GBP,13/09/2018,25/07/2026,A
+MAR009,Marsden Engineering Limited,Unit 9,Riverside Industrial Estate,Birmingham,B21 7GA,UK,0121 496 0764,sam.khan@,,NET30,1000,GBP,08/09/2018,09/04/2025,A
+MAR010,Marsden Catering Supplies & Co,Unit 6,Canal Side Trading Estate,York,YO14 5TY,UK,01632960681,omar.shaw@marsdencateringsupplie.example,,COD,10000.00,GBP,06/11/2010,22/07/2025,A
+MAR011,Marsden & Carlton Catering Supplies & Co,Unit 25,Moor Lane Works,Harrogate,HG14 3LX,U.K.,01632 960243,accounts@marsdencarltoncatering.example,GB828936776,14D,10000.00,GBP,11/02/2008,31/08/2026,A
+MEA001,Meanwood Electrical Ltd,Unit 7,Ring Road Business Park,York,YO10 4TD,GB,01632 960080,info@meanwoodelectrical.example,GB585433713,14 DAYS,,GBP,18/12/2011,30/01/2025,C
+MEA002,Meanwood & Castleford Engineering LLP,105 Kings Road,,York,YO5 6ZF,GB,+44 1632 960762,info@meanwoodcastlefordengi.example,GB104886562,30 DAYS,10000,GBP,26/09/2010,06/06/2013,C
+MEA003,Meanwood Office Supplies Ltd.,9 Bridge Street,,Bradford,BD19 7LH,England,(01632) 960765,purchasing@meanwoodofficesupplies.example,GB435169055,30 DAYS,2500.00,GBP,18/03/2018,21/08/2026,A
+MEA004,Meanwood & Rowan Electrical & Co,Unit 34,Moor Lane Works,Bristol,BS6 2RR,GB,01174960291,sales@meanwoodrowanelectrica.example,GB543355352,30 DAYS,25000,GBP,10/03/2010,2025-04-19,A
+MEA005,Meanwood Precision LLP,Unit 37,Ring Road Business Park,Leeds,LS19 1QH,GB,0113 496 0615,info@meanwoodprecision.example,GB497171413,CASH,1000,GBP,20/04/2012,07/04/2026,A
+MEA006,Meanwood Fabrications Ltd.,17 Kings Road,,Nottingham,NG13 3DE,England,0115 496 0916,lucy.walker@meanwoodfabrications.example,GB617837906,Net 30,5000,GBP,22/09/2025,2026-01-11,A
+MEA007,Meanwood & Halton Builders Merchants Ltd,2 Albion Street,,Hull,HU18 1HA,GB,01632 960991,purchasing@meanwoodhaltonbuilders.example,GB 528 9333 20,30 DAYS,1000.00,GBP,11/03/2008,18/07/2026,A
+MEA008,Meanwood & Millbank Fabrications Limited,127 Victoria Road,,Wakefield,WF15 6SS,U.K.,01632 960092,INFO@MEANWOODMILLBANKFABRIC.EXAMPLE,GB305638564,30 DAYS,15000,GBP,13/08/2021,2025-09-30,H
+MEA009,Meanwood Signs Ltd.,123 Park Row,,Bristol,BS11 3RH,UK,(0117) 496 0721,priya.walker@meanwoodsigns.example,,14 DAYS,50000,GBP,10/09/2021,16/09/2026,A
+MEN001, Menuiserie de l'Ain SA,65 rue de la République,,Toulouse,31000,France,05 99 00 78 27,finance@menuiseriedelain.example,FR49585025168,30 DAYS,25000,EUR,01-01-17,28/10/2025,A
+MEN002,Menuiserie Picards SARL,62 avenue Victor Hugo,,Nantes,44000,FR,03 99 00 26 24,sales@menuiseriepicards.example,FR87986806388,30 DAYS,-5000,EUR,08/06/2022,08/04/2025,A
+MEN003,Menuiserie du Rhône SAS,62 rue des Artisans,,Lyon,69006,FR,04 99 00 31 71,purchasing@menuiseriedurhne.example,FR51646324893,30EOM,2500,EUR,02/05/2021,06/05/2026,A
+MEN004,Menuiserie de Bourgogne SARL,85 rue des Artisans,,Nantes,44000,FR,02 99 00 25 51,accounts@menuiseriedebourgogne.example,FR23467349518,60 DAYS,2500.00,EUR,2025-04-20,2025-04-27,A
+MEN005,Menuiserie de l'Atlantique SARL,108 avenue Victor Hugo,,Nantes,44000,France,02 99 00 43 79,finance@menuiseriedelatlantiqu.example,FR71330268210,30 DAYS,1000.00,EUR,2021-05-18,31/02/2019,A
+MEN006,Menuiserie de la Loire SA,77 rue du Commerce,,Paris,75010,FR,01 99 00 40 66,info@menuiseriedelaloire.example,FR54645319425,30 DAYS,5000,EUR,06/01/2025,06/01/2025,C
+MIL001,Millbank & Sandal Precision Ltd,Unit 9,Ring Road Business Park,London,SE12 9FF,United Kingdom,020 7946 0513,purchasing@millbanksandalprecisio.example,GB269367414,30 DAYS,10000.00,GBP,17/12/2018,10/02/2026,A
+MIL002,Millbank Fasteners Group Ltd,169 Hope Street,,Birmingham,B28 8AQ,GB,0121 496 0223,sales@millbankfasteners.example,GB781008444,30 DAYS,2500,GBP,14/02/2008,18/03/2025,A
+MIL003,Millbank  Textiles Ltd,163 Victoria Road,,York,YO19 8XF,England,TBC,info@millbanktextiles.example,GB636912524,COD,15000.00,GBP,06/11/2023,05/06/2025,A
+MIL004,Millbank Fabrications & Co,191 Wellington Street,,Leeds,LS9 9FP,UK,n/a,accounts@millbankfabrications.example,GB 723 6038 51,30 DAYS,5000.00,GBP,28-09-12,05/09/2026,A
+MIL005,Millbank Logistics LLP,Unit 1,Canal Side Trading Estate,Birmingham,B14 1XX,GB,+44 121 496 0335,tom.hall@millbanklogistics.example,GB 839 2335 14,14D,1000.00,GBP,25/09/2015,2026-04-09,A
+MIL006,Millbank Plastics,Unit 37,Ring Road Business Park,Harrogate,HG1 6YL,UK,01632960952,sales@millbankplastics.example ,GB154696043,30D,10000.00,GBP,15/07/2011,20/03/2025,A
+MTA001,Métallerie de Savoie SAS,45 rue du Commerce,,Laon,2000,FR,04 99 00 61 28,finance@mtalleriedesavoie.example,,30EOM,1000.00,EUR,18/07/2012,21/12/2024,A
+MTA002,MÃ©tallerie Bretons SARL,95 boulevard Pasteur,,Lille,59000,France,02 99 00 65 59,sales@mtalleriebretons.example,FR31224742487,60 DAYS,1000.00,EUR,07/10/2016,18/06/2025,H
+MTA003,Métallerie Lyonnais SA,55 rue du Commerce,,Nantes,44000,FR,01 99 00 65 17,priya.dixon@mtallerielyonnais.example,FR21958923042,30EOM,10000,EUR,27/06/2017,06/08/2025,A
+MTA004,Métallerie du Nord SA,9 rue des Lilas,,Lille,59000,France,01 99 00 88 11,josh.moss@mtalleriedunord.example,,60 DAYS,50000,EUR,13/09/2016,17/05/2025,A
+MTA005,Métallerie de l'Ain SARL,104 rue des Artisans,,Grenoble,38000,France,05 99 00 27 27,sales@mtalleriedelain.example,FR15822867470,60 DAYS,5000.00,EUR,10/01/2022,04/01/2026,C
+MTA006,Métallerie de Bourgogne SA,73 rue des Lilas,,Laon,2000,FR,02 99 00 38 40,sales@mtalleriedebourgogne.example,FR44131131317,60 DAYS,10000,EUR,06/04/2018,2025-02-19,A
+MTA007,MÃ©tallerie de la Loire SA,74 rue du Commerce,,Nice,06000,France,01 99 00 36 61,accounts@mtalleriedelaloire.example,FR90584209532,30 DAYS,50000.00,EUR,04/08/2013,2025-03-10,A
+MTA008,Métallerie de l'Atlantique SA,99 boulevard Pasteur,,Bordeaux,33000,France,03 99 00 23 56,sam.martin@mtalleriedelatlantique.example ,,30 DAYS,2500.00,EUR,25/11/2012,14/08/2016,C
+NOR001,Northfield & Fernside Foods Ltd,142 Bridge Street,,Sheffield,S27  2EX,U.K.,0114 496 0061,aisha.shaw@northfieldfernsidefood.example,,30 DAYS,50000.00,GBP,09/01/2011,02/10/2026,A
+NOR002,Northfield Fasteners Ltd,Unit 13,Riverside Industrial Estate,Nottingham,NG4 1PS,United Kingdom,0115 496 0511,,,COD,2500,GBP,20-03-09,12/08/2026,A
+NOR003,Nord Verpackung GmbH,Gartenweg 56,,Frankfurt am Main,60311,DE,030 23125 101,sam.shaw@nordverpackung.example,DE274482085,30 DAYS,15000.00,EUR,07/04/2025,17/06/2026,A
+NOR004,Northfield Signs LLP,117 Bridge Street,,Leeds,LS19 6WP,UK,01134960327,finance@,GB956544585,30D,5000.00,GBP,26/10/2017,2026-10-23,A
+NOR005,Northfield Plumbing Supplies & Co, Unit 6,Moor Lane Works,Leeds,LS3 2JY,UK,0113 496 0683,finance@northfieldplumbingsupp.example,GB255032781,30 DAYS,5000.00,GBP,12/01/2016,20/05/2026,A
+NOR006,Nordtechnik GmbH,Lindenstraße 71,,Frankfurt am Main,60311,Germany,030 23125 246,finance@nordtechnik.example,DE629419189,30 DAYS,25000,,22-08-24,28/01/2025,A
+NOR007,Northfield Logistics Ltd.,129 Hope Street,,Sheffield,S23 8HU,GB,+44 114 496 0776,,GB926153920,EOM,50000.00,GBP,2012-03-06,03/01/2013,C
+NOR008,Northfield Joinery Ltd,117 Foundry Lane,,Bradford,BD11 7NP,UK,01632960337,,GB80411,30 DAYS,10000.00,GBP,2010-03-12,10/10/2026,A
+NOR009,Northfield Precision,149 Hope Street,,London,SE2 1SX,GB,020 7946 0785,sam.patel@northfieldprecision.example,GB803956421,30D,15000,GBP,22/05/2008,12/08/2025,A
+NOR010,Northfield Coatings Ltd.,109 Commercial Road,,Harrogate,HG10 3BE,UK,+44 1632 960212,,GB759325696,30 DAYS,1000,GBP,16/06/2016,12/05/2025,A
+OAK001,Oakhurst Timber Ltd.,65 Mill Lane,,Nottingham,NG10 2JP,GB,0115 496 0296,elena.hughes@oakhursttimber.example,GB616897495,30D,5000,GBP,24/06/2018,27/10/2025,A
+OAK002,Oakhurst & Ridings Fabrications Ltd,134 Bridge Street,,Newcastle upon Tyne,NE1 9JS,UK,01914980953,sales@oakhurstridingsfabrica.example,GB 773 2701 31,NET30,5000.00,GBP,24/09/2011,2024-12-11,A
+OAK003,Oakhurst & Eastburn Print Ltd,Unit 6,Riverside Industrial Estate,Derby,DE20,GB,01632 960519,aisha.hughes@oakhursteastburnprint.example,GB574288505,30D,2500,GBP,01/04/2016,26/03/2026,A
+OAK003,Oakhurst & Eastburn Print Ltd,Unit 6,Riverside Industrial Estate,Derby,DE20,GB,01632 960519,aisha.hughes@oakhursteastburnprint.example,GB574288505,30D,2500,GBP,01/04/2016,26/03/2026,A
+OAK004,Oakhurst  Catering Supplies Limited,108 Wellington Street,,London,SE17 8YJ,UK,020 7946 0326,purchasing@oakhurstcateringsuppli.example,GB873504320,30 DAYS,15000.00,GBP,13-06-11,24/04/2026,H
+OAK005,Oakhurst & Blackmoor Plastics Ltd,Unit 14,Moor Lane Works,Bradford,BD2 5GD,GB,01632960553,finance@oakhurstblackmoorplast.example,GB720943152,30D,2500,GBP,21/02/2023,27/07/2025,A
+OAK006,Oakhurst Fasteners,Unit 33,Ring Road Business Park,Bradford,BD4 1YX,United Kingdom,01632 960860,elena.hall@oakhurstfasteners.example,GB282428842,30D,25000,GBP,01/01/2024,01-01-24,C
+OAK007,Oakhurst & Ridings Plastics Ltd  ,225 Bridge Street,,Sheffield,S8 2QF,GB,0114 496 0797,aisha.walker@oakhurstridingsplastic.example,GB806626038,14D,2500.00,GBP,21/04/2023,21/03/2026,A
+OAK008,Oakhurst & Whitcliffe Fasteners Ltd,2 Mill Lane,,London,N12 6EP,GB,020 7946 0148,alex.dixon@oakhurstwhitcliffefast.example,GB815551829,30 DAYS,15000.00,GBP,03/05/2015,2025-12-03,A
+OAK009,Oakhurst & Carlton Electrical & Co,136 Albion Street,,Hull,HU13 6UF,GB,01632 960001,elena.moss@oakhurstcarltonelectri.example,GB624768809,90 DAYS,1000.00,GBP,03/03/2020,23/10/2026,A
+OAK010,Oakhurst Packaging Ltd,66 Mill Lane,,Wakefield,WF14 9BA,U.K.,(01632) 960136,purchasing.oakhurstpackaging.example,,NET30,25000,GBP,31/12/2018,2026-06-13,A
+OAK011,Oakhurst Office Supplies Group Ltd,224 Church Lane,,Bristol,BS8 5BU,GB,0117 496 0619,sales@oakhurstofficesupplies.example,813995792,EOM,10000.00,GBP,05-07-16,18/11/2025,A
+OAK012,Oakhurst Hydraulics Ltd,Unit 23,Ring Road Business Park,Glasgow,G7 9PN,GB,0141 496 0176,,GB75147,30D,15000,GBP,12/10/2020,24/02/2026,A
+OAK013,Oakhurst & Harrow Plastics Limited,184 Church Lane,,Sheffield,S21 9DG,UK,01144960570,sales@oakhurstharrowplastics.example,,Net 30,1000,GBP,2008-11-30,31/10/2025,A
+OTL001,Otley & Castleford Plastics & Co,181 Bridge Street,,Glasgow,G11 1AT,GB,0,accounts@otleycastlefordplastic.example,GB936314622,CASH,1000,GBP,17/05/2013,15/01/2025,A
+OTL002,Otley Fasteners Ltd,162 Commercial Road,,London,SE20 1XD,GB,(020) 7946 0368,finance@otleyfasteners.example.,GB083112889,30 DAYS,50000,GBP,05/08/2008,03/05/2025,A
+OTL003,Otley & Hawksworth Coatings Ltd.,Unit 20,Ring Road Business Park,Nottingham,ng6 5es,GB,+44 115 496 0178,info@otleyhawksworthcoating.example,GB092464945,60 DAYS,25000,GBP,06/04/2018,20/02/2025,A
+OTL004,Otley Office Supplies,78 Church Lane,,Leeds,LS1 8LB,United Kingdom,0113 496 0364,maria.khan@otleyofficesupplies.example,none,30EOM,25000.00,GBP,09/02/2020,30/01/2025,A
+OTL005,Otley & Denholme Precision Limited,Unit 14,Moor Lane Works,York,YO18 9TS,GB,01632 960414,sales@otleydenholmeprecision.example,GB 179 3750 25,7 DAYS,5000.00,GBP,13/10/2025,30/07/2026,A
+OTL006,Otley Textiles Ltd.,123 Bridge Street,,Derby,DE3 2NA,United Kingdom,(01632) 960399,purchasing@otleytextiles.example,GB499494760,30D,,GBP,21/07/2010,30/04/2025,H
+OTL007,Otley Fabrications Ltd,77 Commercial Road,,Leeds,LS11 6RG,GB,0113 496 0609,,GB816599586,30D,50000,GBP,11/07/2025,13/01/2026,A
+OTL008,Otley & Aire Valley Coatings Ltd, Unit 26,Moor Lane Works,York,YO6 9FH,GB,01632 960054,accounts@otleyairevalleycoating.example,GB480880034,30 DAYS,5000.00,GBP,27/02/2024,12/03/2026,A
+OTL009,Otley & Saltaire Hydraulics Ltd,230 Station Road,,Leeds,LS15 8NF,GB,+44 113 496 0929, sales@otleysaltairehydraulic.example,,30 DAYS,50000,GBP,2012-10-24,12/01/2026,A
+OTL010,Otley Builders Merchants Ltd,Unit 2,Ring Road Business Park,Harrogate,HG19 6HL,GB,01632960044,sam.hughes@otleybuildersmerchants.example,none,NET30,-25000.00,GBP,07/07/2016,30/06/2025,A
+OTL011,Otley & Underwood Plastics Ltd.,219 Albion Street,,Manchester,M201HS,GB,(0161) 496 0025,finance@otleyunderwoodplastics.example,085104875,14 DAYS,25000.00,GBP,2022-01-10,2026-10-11,A
+OTL012,Otley Catering Supplies,23 Church Lane,,Leeds,LS2 4RG,GB,0113 496 0909,LUCY.DIXON@OTLEYCATERINGSUPPLIES.EXAMPLE,GB897031402,14 DAYS,25000.00,GBP,20/12/2022,04/10/2025,A
+PEN001,Pennine Logistics LLP,120 Albion Street,,Bristol,BS13 5EW,United Kingdom,01174960349,sales@penninelogistics.example,-,60 DAYS,5000.00,GBP,25/03/2014,02-05-25,A
+PEN002,Pennine Hydraulics Ltd.,82 Commercial Road,,York,YO17 3TE,GB,+44 1632 960220,,,30D,50000.00,GBP,02/09/2009,28/02/2026,A
+PEN003,Pennine Builders Merchants,96 Bridge Street,,Birmingham,B5 8JR,England,01214960489,,GB226900181,14D,5000,GBP,14/05/2016,18/07/2025,A
+PEN004,Pennine Foods & Co,194 Wellington Street,,"Kingston upon Hull, East Riding of Yorkshire",G27 1RB,GB,(0141) 496 0071,aisha.reid@penninefoods.example,-,60 DAYS,5000.00,GBP,09/07/2014,2025-07-27,A
+PEN005,Pennine & Sandal Precision Ltd,64 Church Lane,,Birmingham,B20 3AA,UK,01214960209,accounts@penninesandalprecision.example,GB107948549,30 DAYS,15000,GBP,30/12/2018,2025-05-26,A
+PEN006,Pennine Fasteners Ltd.,184 Church Lane,,Leeds,LS10 1HF,GB,01134960940,purchasing@penninefasteners.example,GB58523,30D,15000.00,GBP,02/04/2013,31/08/2025,C
+PEN007,Pennine Packaging Ltd,87 Park Row,,York,YO158XE,UK,01632 960650,purchasing@penninepackaging.example,,7 DAYS,5000.00,GBP,10/11/2018,21/10/2025,A
+PIC001,Pickering Coatings Ltd,71 Foundry Lane,,London,SE6 4RE,GB,020 7946 0595,accounts@pickeringcoatings.example,GB627734325,7 DAYS,2500,GBP,30/09/2013,14/03/2026,A
+PIC002,Pickering & Larkfield Joinery & Co,213 Bridge Street,,Sheffield,S4 6HG,UK,0114 496 0938,sales@pickeringlarkfieldjoin.example,GB525598711,30 DAYS,10000.00,GBP,2017-03-24,2018-10-09,C
+PIC003,Pickering Hydraulics Ltd,146 Albion Street,,Manchester,M1 8TQ,GB,01614960431,,GB804297529,60 DAYS,25000,GBP,05/07/2012,03/07/2025,A
+PIC004,Pickering Packaging Ltd.,Unit 17,Moor Lane Works,Newcastle upon Tyne,NE3 3YR,GB,0191 498 0286,info@pickeringpackaging.example,258323455,30 DAYS,15000,GBP,27/10/2019,30/12/2025,A
+PIC005,Pickering & Bramley Fabrications LLP,Unit 6,Ring Road Business Park,Bradford,BD121LD,GB,01632960373,josh.patel@pickeringbramleyfabric.example,GB224479359,30 DAYS,5000,GBP,02/03/2013,08/10/2026,A
+PIC006,Pickering Office Supplies Ltd,144 Park Row,,Glasgow,G15 4GG,GB,0141 496 0734,accounts@pickeringofficesupplie.example,GB500987742,7 DAYS,50000,GBP,03/08/2017,2026-01-09,A
+PIC007,Pickering & Wharfe Office Supplies Ltd,Unit 22,Riverside Industrial Estate,Manchester,M29 8E,GB,0161 496 0429,sales@pickeringwharfeoffices.example,GB272555449,30 DAYS,5000.00,GBP,11/07/2025,05/06/2026,A
+PIC008,Pickering Joinery,47 Victoria Road,,Manchester,M3 1AP,United Kingdom,01614960789,sales@pickeringjoinery.example,976341786,14 DAYS,,GBP,10/06/2020,28-11-25,A
+PIC009,Pickering Precision Ltd,170 Wellington Street,,Manchester,M4 3TE,GB,0161 496 0367,SALES@PICKERINGPRECISION.EXAMPLE,TBC,60 DAYS,2500.00,GBP,15/11/2017,2025-10-29,A
+PIC010,Pickering & Halton Fasteners Ltd.,97 Park Row,,Newcastle upon Tyne,NE2 4FQ,GB,01914980071,FINANCE@PICKERINGHALTONFASTENE.EXAMPLE,GB351521779,COD,5000,GBP,12/11/2021,30/11/2025,A
+PLA001,Plastiques de la Garonne SARL,81 rue du Commerce,,Bourg-en-Bresse,01000,France,02 99 00 20 95,info@plastiquesdelagaronne.example,,30 DAYS,2500,EUR,2011-02-19,17/10/2026,A
+PLA002,Plastiques de Savoie SAS,60 rue des Artisans,,Laon,02000,FR,02 99 00 78 72,purchasing@plastiquesdesavoie.example,,30EOM,10000.00,EUR,13/03/2010,14/03/2025,A
+PLA003,Plastiques Bretons SAS,28 rue du Commerce,,Nantes,44000,,02 99 00 32 52,accounts@plastiquesbretons.example,FR23990509608,60 DAYS,15000,,23/01/2020,2025-08-30,A
+PLA004,Plastiques du Rhône SA,44 rue du Commerce,,Nice,6000,FR,04 99 00 12 89,sales@plastiquesdurhne.example,FR45160056351,30 DAYS,1000.00,EUR,23/02/2014,11/02/2026,A
+PLA005,Plastiques de la Loire SA,61 avenue Victor Hugo,,Laon,2000,France,02 99 00 64 41,finance@plastiquesdelaloire.example,FR20687502316,30EOM,5000.00,EUR,21/12/2023,2025-06-08,A
+QUI001,Équipements du Nord SAS,10 rue du Commerce,,Grenoble,38000,France,01 99 00 75 56,sales@quipementsdunord.example,,60 DAYS,25000,EUR,01/01/2012,01/08/2016,C
+QUI002,Équipements Lyonnais SA,49 avenue Victor Hugo,,Bordeaux,33000,FR,02 99 00 31 94,accounts@quipementslyonnais.example,FR74560746240,60 DAYS,5000,EUR,22/04/2010,16/05/2015,C
+QUI003,Équipements de l'Atlantique SAS,85 avenue Victor Hugo,,Toulouse,31000,FR,02 99 00 35 57,finance@quipementsdelatlantiqu.example,FR31346069324,60 DAYS,5000,EUR,18/03/2012,15/06/2026,A
+QUI004,Équipements de la Garonne SARL,7 avenue Victor Hugo,,Lyon,69007,FR,01 99 00 72 41,sales@quipementsdelagaronne.example,FR14533685112,60 DAYS,15000.00,EUR,04/07/2021,07/05/2026,A
+QUI005,Équipements de l'Ain SA,53 rue des Artisans,,Laon,2000,FR,02 99 00 38 75,info@quipementsdelain.example,FR36312014575,60 DAYS,1000.00,EUR,18/05/2009,01/10/2026,A
+QUI006,Équipements de Bourgogne SA,51 avenue Victor Hugo,,Nantes,44000,France,02 99 00 50 54,accounts@quipementsdebourgogne.example,FR81872801766,30EOM,25000,EUR,17/11/2025,05/09/2026,A
+RAV001,Ravensworth Engineering Group Ltd,Unit 6,Riverside Industrial Estate,Leeds,LS13 1AH,GB,0113 496 0756,accounts@ravensworthengineering.example,GB 530 5922 62,NET30,5000,GBP,2014-10-29,12/03/2025,A
+RAV002,Ravensworth Joinery Ltd,120 Hope Street,,Harrogate,HG20 5ZD,GB,01632960852,sales@ravensworthjoinery.example,GB659286780,30D,50000.00,GBP,13/08/2023,23-03-26,A
+RAV003,Ravensworth Signs Ltd,110 Hope Street,,London,SE19 5LL,UK,020 7946 0424,info@ravensworthsigns.example,,NET30,5000.00,GBP,24-04-20,06/11/2025,A
+RAV004,Ravensworth Print Ltd  ,3 Wellington Street,,Bristol,BS1 8BB,GB,0117 496 0116,purchasing@ravensworthprint.example,,30D,1000,GBP,21/04/2021,23/07/2025,H
+RAV005,Ravensworth & Otley Fasteners Ltd,68 Wellington Street,,Sheffield,S18 7RY,England,01144960750,sam.martin@ravensworthotleyfasten.example,080049095,30D,10000,GBP,20/06/2011,23/03/2025,A
+RAV006,Ravensworth Precision Ltd,141 Commercial Road,,Sheffield,S16 9QE,UK,01144960916,,GB055302696,60 DAYS,15000.00,GBP,2017-07-19,14/01/2025,A
+RHE001,Rhein Elektro GmbH,Bahnhofstraße 78,,Berlin,10115,Deutschland,030 23125 086,accounts@rheinelektro.example,DE386621073,30 DAYS,15000.00,EUR,24/12/2014,23/02/2025,A
+RHE002,Rhein Verpackung GmbH,Lindenstraße 53,,Frankfurt am Main,60311,DE,030 23125 322,info@rheinverpackung.example,DE907998042,14 DAYS,5000,EUR,16/03/2010,09/01/2026,A
+RID001,Ridings & Millbank Timber & Co,80 Albion Street,,Wakefield,TBC,GB,01632 960146,lucy.walker@ridingsmillbanktimber.example,GB513084673,30D,1000,GBP,12/05/2022,23-04-26,A
+RID002,Ridings & Carlton Plastics Limited,218 Mill Lane,,Wakefield,WF14 2XZ,UK,01632 960123,lucy.shaw@ridingscarltonplastics.example,GB 660 6702 42,14 DAYS,,GBP,19/09/2009,12/04/2026,A
+RID003,Ridings Packaging Ltd,186 Albion Street,,Glasgow,G3 8PA,UK,01414960717,purchasing@ridingspackaging.example,,30D,5000.00,GBP,2025-03-26,22/01/2026,A
+RID004,Ridings & Marsden Office Supplies LLP,50  Station Road,,Glasgow,G29 8AZ,GB,0141 496 0937,info@ridingsmarsdenofficesu.example,GB564691803,30D,2500,GBP,29/08/2021,11/04/2026,C
+RID005,Ridings Catering Supplies Ltd,Unit 13,Moor Lane Works,Leeds,LS11 6PH,UK,0113 496 0215,info@ridingscateringsupplie.example,GB595347205,30D,-5000.00,GBP,21/11/2025,21/11/2025,C
+RID006,Ridings & Rowan Precision & Co,Unit 40,Riverside Industrial Estate,Birmingham,b22 4zs,UK,0121 496 0131,alex.lopez@ridingsrowanprecision.example,GB802393058,COD,5000.00,GBP,24/08/2025,24/08/2025,C
+RID007,Ridings & Northfield Signs Ltd,122 Church Lane,,Leeds,LS17 5ZG,GB,n/a,purchasing@ridingsnorthfieldsigns.example.,,30 DAYS,10000,GBP,01/07/2025,15/04/2026,A
+ROW001,Rowan Joinery Limited,Unit 10,Moor Lane Works,Newcastle upon Tyne,NE14 7XW,GB,0191 498 0299,info@rowanjoinery.example,,30D,1000.00,GBP,04/10/2016,02/04/2026,A
+ROW002,Rowan Coatings,Unit 4,Ring Road Business Park,Sheffield,S4 6AE,UK,0114 496 0246,lucy.lopez@rowancoatings.example,GB649719389,30 DAYS,5000,GBP,24-06-12,06/10/2026,A
+ROW003,Rowan & Thornbury Timber Ltd,33 Albion Street,,Birmingham,B3 1BJ,GB,0121 496 0829,purchasing@rowanthornburytimber.example,GB885378172,30 DAYS,25000,GBP,11/11/2017,25/06/2026,A
+ROW004,Rowan Hydraulics,160 Hope Street,,Derby,DE12 6PT,GB,+44 1632 960154,priya.shaw@rowanhydraulics.example,N/A,14 DAYS,1000,GBP,02/08/2023,15/08/2023,C
+ROW005,Rowan Timber Limited,Unit 1,Riverside Industrial Estate,Harrogate,HG10 4QB,GB,+44 1632 960462,purchasing@rowantimber.example,GB781533128,14 DAYS,25000.00,GBP,27/04/2021,28/10/2021,C
+ROW006,Rowan Catering Supplies Ltd,174 Albion Street,,Newcastle upon Tyne,NE18 3EB,UK,0191 498 0922,sales@rowancateringsupplies.example,GB403978243,60 DAYS,25000.00,GBP,2020-11-19,04/04/2026,A
+ROW007,Rowan Print Ltd,192 Wellington Street,,Glasgow,G7 3GD,GB,+44 141 496 0628,priya.martin@rowanprint.example,GB181845641,14 DAYS,1000.00,GBP,13/03/2014,10/11/2025,A
+ROW008,Rowan & Elmfield Packaging Ltd,158 Church Lane,,Bradford,BD9 1AP,GB,(01632) 960399,info@rowanelmfieldpackaging.example,131233325,30D,2500.00,GBP,03/03/2018,27/07/2026,A
+ROW009,Rowan Fabrications LLP,46 Church Lane,,Hull,HU6 7WT,GB,01632960729,purchasing@rowanfabrications.example,GB025574477,7 DAYS,50000.00,GBP,07/09/2023,2025-12-12,A
+ROW010,Rowan Fasteners Ltd.,235 Wellington Street,,Sheffield,S25 5NP,United Kingdom,01144960401,info@rowanfasteners.example,GB 442 0744 74,30 DAYS,50000.00,GBP,22/07/2025,05/11/2025,A
+ROW011,Rowan Signs,Unit 6,Moor Lane Works,Leeds,LS7 9HY,GB,+44 113 496 0602,n/a,,NET30,1000.00,EUR,26-06-21,12/01/2025,A
+ROW012,Rowan Builders Merchants & Co,128 Commercial Road,,York,YO19 6EL,GB,(01632) 960950,josh.patel@rowanbuildersmerchants.example,GB446114273,30 DAYS,1000.00,GBP,23/05/2019,2026-04-13,C
+ROW013,Rowan & Ridings Joinery Group Ltd, 171 Canal Wharf,,Newcastle upon Tyne,NE2 8ZZ,UK,01134,finance@rowanridingsjoinery.example,GB434111987,CASH,15000.00,GBP,15/05/2010,27/04/2025,A
+ROW014,The Rowan Fasteners Ltd.,235 Wellington Street,,Sheffield,s255np,United Kingdom,01144960401,dan.lopez@rowanfasteners.example,GB 442 0744 74,30 DAYS,50000.00,GBP,20/12/2025,05/11/2025,A
+SAL001,Saltaire Print & Co,Unit 28,Canal Side Trading Estate,London,N4 1XQ,GB,02079460212,lucy.khan@saltaireprint.example,GB 796 3573 74,30 DAYS,1000.00,GBP,07/08/2017,24-04-25,A
+SAL002,Saltaire Catering Supplies Ltd,Unit 12,Riverside Industrial Estate,Leeds,LS17 8ZG,GB,01134960700,,,14D,25000.00,GBP,31-01-25,04/01/2026,A
+SAL003,Saltaire Textiles Group Ltd,189 Hope Street,,Leeds,LS4 7ZW,UK,0113 496 0316,sam.fox@saltairetextiles.example,GB957782755,60 DAYS,25000,GBP,07/07/2024,20/12/2025,A
+SAL004,Saltaire Builders Merchants Ltd,144 Bridge Street,,Harrogate,HG12 8HZ,GB,01632 960475,purchasing@saltairebuildersmercha.example,GB400365305,14 DAYS,10000,GBP,04/02/2014,20/01/2025,A
+SAL005,Saltaire Precision LLP,Unit 10,Riverside Industrial Estate,Derby,DE5 5BX,GB,01632960681, finance@saltaireprecision.example,,30D,15000.00,GBP,13/12/2014,08/05/2025,A
+SAL006,Saltaire & Ainsty Electrical Group Ltd,25 Church Lane,,London,SE12 8DZ,U.K.,02079460411,,,30D,10000,GBP,2018-05-27,31/12/2025,A
+SAL007,Saltaire & Beckwith Joinery & Co,Unit 22,Moor Lane Works,Birmingham,b9 1da,GB,n/a,purchasing@saltairebeckwithjoiner.example,GB933630923,30D,10000.00,GBP,2013-01-15,13/06/2013,C
+SAL008,Saltaire Plumbing Supplies Group Ltd,Unit 28,Riverside Industrial Estate,Hull,HU11 5EB,UK,01632 960655,info@saltaireplumbingsuppli.example,GB337238453,30 DAYS,25000,GBP,22/12/2013,13/05/2026,A
+SAL009,Saltaire Packaging,106 Station Road,,Wakefield,WF12 7UJ,GB,(01632) 960270,purchasing@saltairepackaging.example,981090808,30D,5000.00,GBP,28/12/2011,29/05/2017,C
+SAL010,Saltaire Signs & Co,51 Mill Lane,,London,N26 7PR,GB,020 7946 0829,accounts@saltairesigns.example,GB 026 6985 44,14 DAYS,50000.00,EUR,10/03/2023,10/03/2025,A
+SAL011,Saltaire Office Supplies,Unit 5,Moor Lane Works,Derby,DE7 9HJ,GB,01632 960137,alex.patel@@saltaireofficesupplies.example,,30 DAYS,15000.00,GBP,11/08/2025,04/12/2025,A
+SAL012,Saltaire Coatings,143 Victoria Road,,London,SE19 4UP,GB,020 7946 0205,finance@saltairecoatings.example,GB089216444,14D,5000.00,GBP,09/01/2016,25/07/2025,A
+SAN001,Sandal & Beckwith Plastics LLP,177 Commercial Road,,Bradford,BD15 7HX,GB,(01632) 960601,,GB 021 0314 54,30D,25000.00,GBP,19/10/2010,30/09/2025,A
+SAN002,Sandal & Pickering Joinery Ltd,Unit 20,Moor Lane Works,Bradford,BD18 4WR,UK,01632 960406,accounts@sandalpickeringjoinery.example,GB178223062,14 DAYS,25000.00,GBP,05/09/2008,2025-05-16,A
+SAN003,Sandal Textiles Ltd,204 Albion Street,,Wakefield,WF15 4SE,GB,01632 960923,purchasing@sandaltextiles.example,037836061,45D,50000.00,GBP,16/11/2010,03/09/2025,A
+SAN004,Sandal & Pennine Fasteners Ltd,Unit 22,Ring Road Business Park,Glasgow,G24 5NG,GB,0141 496 0993,accounts@sandalpenninefasteners.example,,30 DAYS,1000.00,GBP,21-09-25,23/04/2026,A
+SHA001,Shannon Precision Ltd,51 Mill Street,,Cork,T12 TN0P,Eire,01 555 9532,finance@shannonprecision.example,IE8577217F,30 DAYS,1000.00,EUR,21/05/2010,00/00/0000,C
+SHA002,Shannon Fasteners Ltd,20 Quay Road,,Cork,T12 8907,Ireland,01 555 7570,aisha.hughes martin@shannonfasteners.example,IE3440410D,30D,1000.00,EUR,11-03-18,15/05/2025,A
+SKE001,Skelton Plumbing Supplies,Unit 36,Canal Side Trading Estate,Nottingham,NG13HZ,GB,01154960690,info@skeltonplumbingsupplie.example,GB908480316,30D,15000,GBP,21/08/2020,26/09/2025,A
+SKE002,Skelton Foods & Co,194 Victoria Road,,London,TBC,United Kingdom,020 7946 0934,alex.reid@skeltonfoods.example,,30D,50000,GBP,20/08/2022,26/07/2026,A
+SKE003, Skelton Plastics LLP,Unit 15,Riverside Industrial Estate,Manchester,M5 2QF,England,(0161) 496 0191,purchasing@skeltonplastics.example,GB227911462,14 DAYS,2500.00,GBP,14/06/2009,20/09/2025,A
+SKE004,Skelton Electrical Ltd,173 Park Row,,Wakefield,WF20 1HF,GB,01632 960106,omar.lopez@skeltonelectrical.example,,30 DAYS,,GBP,18/08/2023,21/08/2026,A
+SKE005,Skelton & Kirkgate Hydraulics Limited  ,24 Wellington Street,,Harrogate,HG12 1HH,UK,(01632) 960041,sales@skeltonkirkgatehydraul.example,806730047,30D,5000,GBP,12/11/2019,17/10/2026,A
+SKE006,Skelton Signs Ltd.,8 Church Lane,,London,N21 7RH,GB,020 7946 0947, accounts@skeltonsigns.example,,30 DAYS,5000,GBP,27/04/2017,26/10/2025,A
+SKE007,Skelton Engineering,4 Commercial Road,,Hull,HU19 7FB,GB,01632960571,maria.walker@skeltonengineering.example,GB210890781,NET30,2500.00,GBP,12/09/2018,11/08/2026,A
+SKE008,Skelton Logistics & Co,45 Station Road,,Newcastle upon Tyne,NE16 3SH,United Kingdom,0191 498 0669,purchasing@skeltonlogistics.example,,30 DAYS,10000.00,GBP,18/04/2019,07/02/2025,A
+SLA001,Slaney Catering Supplies Ltd,63 Main Street,,Galway,H91 00K5,Ireland,01 555 3995,,IE7190828C,30 DAYS,2500,EUR,03/08/2010,20/05/2025,A
+SPR001,Spree Elektro GmbH,Industriestraße 86,,Köln,50667,DE,030 23125 477,sales@spreeelektro.example,DE806011927,14 DAYS,5000.00,EUR,11/08/2010,10/12/2024,A
+SPR002,Spree Logistik GmbH,Lindenstraße 57,,München,80331,Germany,030 23125 161,finance@spreelogistik.example,DE596793021,30 DAYS,2500.00,EUR,08/05/2020,27/05/2025,A
+SPR003,Spreetechnik GmbH,Industriestraße 27,,Hamburg,20095,Germany,030 23125 529,priya.hughes@spreetechnik.example,DE302414774,30 DAYS,5000,EUR,29/03/2008,,A
+SPR004,Spree Verpackung GmbH,Lindenstraße 75,,Dresden,01067,DE,030 23125 510,,DE509438193,14 DAYS,10000.00,EUR,11/10/2018,13-09-20,C
+SUI001,Suir Logistics Ltd,25 Main Street,,Dublin,D04 9VFF,IE,01 555 9912,chris.shaw@suirlogistics.example,IE5757298W,30D,TBC,EUR,08/06/2023,2025-05-23,A
+SUI002,Suir Office Supplies Ltd,33 Quay Road,,Galway,H91 TFR7,IE,01 555 3343,finance@suirofficesupplies.example,IE4609989F,30D,25000.00,EUR,27-11-08,11/04/2025,A
+SUI003,Suir Foods Ltd,40 Quay Road,,Dublin,D02 715C,Ireland,01 555 1011,priya.hughes@suirfoods.example,IE5620000D,30 DAYS,5000.00,EUR,17/06/2014,15/05/2025,H
+TAN001,Tanfield Office Supplies & Co,Unit 35,Moor Lane Works,Leeds,LS8 9YB,UK,+44 113 496 0431,accounts@tanfieldofficesupplies.example,,60 DAYS,25000.00,GBP,12-07-22,28/10/2026,A
+TAN002,Tanfield Coatings Ltd.,Unit 8,Moor Lane Works,Bradford,BD4 5ZD,England,01632 960322,sales@tanfieldcoatings.example,GB 073 1180 94,NET30,10000,GBP,29/12/2012,08/07/2026,A
+TAN003,Tanfield Precision & Co,26 Albion Street,,Newcastle upon Tyne,NE3 8TT,UK,01914980163,ALEX.FOX@TANFIELDPRECISION.EXAMPLE,,30 DAYS,1000,GBP,21/07/2011,15/05/2025,A
+TAN004,Tanfield Signs Ltd,153 Kings Road,,Manchester,M19 3JX,England,01614960967,finance@tanfieldsigns.example,,30D,25000,GBP,08/01/2017,13/10/2026,A
+TAN005,Tanfield Signs Group Ltd,140 Commercial Road,,Wakefield,WF17 5RR,UK,(01632) 960580,omar.khan@tanfieldsigns.example,GB715502756,30 DAYS,2500.00,GBP,06-03-15,29/10/2025,A
+TAN006,Tanfield Hydraulics & Co,75 Park Row,,London,SE10 9AS,United Kingdom,+44 20 7946 0993,PURCHASING@TANFIELDHYDRAULICS.EXAMPLE,GB704548637,30 DAYS,2500.00,GBP,2011-12-25,10/10/2025,A
+TAN007,Tanfield Engineering Ltd,223 Canal Wharf,,Bradford,BD19 5AT,United Kingdom,01632960109,finance@tanfieldengineering.example,,14 DAYS,15000.00,GBP,30/06/2011,28/05/2026,A
+TAN008,Tanfield Print,Unit 40,Canal Side Trading Estate,Wakefield,WF16 8XJ,United Kingdom,01632 960142,accounts@tanfieldprint.example,GB382210382,60 DAYS,5000,GBP,24/08/2011,11/02/2025,A
+TAN009,Tanfield Joinery Limited,63 Foundry Lane  ,,Bradford,BD12 8EX,England,01632 960561,finance@tanfieldjoinery.example,GB373176738,NET30,10000,GBP,09/04/2025,01/05/2025,A
+TAN010,Tanfield Textiles Ltd,18 Commercial Road,,London,N29 1PN,UK,020 7946 0453,purchasing@tanfieldtextiles.example,GB140247797,30 DAYS,5000,GBP,12/11/2008,05/12/2024,A
+TAN011,Tanfield Engineering Limited,223 Canal Wharf,,Bradford,BD19 5AT,United Kingdom,01632960109,priya.fox@tanfieldengineering.example,,14 DAYS,15000.00,GBP,2024-08-20,28/05/2026,A
+THO001,Thornbury & Otley Packaging Group Ltd,223 Canal Wharf,,Leeds,LS7 4EU,GB,+44 113 496 0871,omar.walker@thornburyotleypackagin.example,GB298575096,30 DAYS,5000,GBP,11-11-19,27/09/2026,A
+THO002,Thornbury & Millbank Joinery Ltd,73 Victoria Road,,Birmingham,B12 7ZX,England,0121 496 0266,chris.patel@thornburymillbankjoine.example,GB07637,30D,5000,GBP,21/11/2016,09/04/2026,A
+THO003,Thornbury Timber Ltd,11 Bridge Street,,Sheffield,S1 7DW,GB,0114 496 0960,sales@thornburytimber.example,GB573702928,14D,5000,GBP,29/06/2017,2026-05-07,A
+THO004,Thornbury Catering Supplies Limited,Unit 24,Riverside Industrial Estate,Newcastle upon Tyne,NE17 9HL,UK,+44 191 498 0479,sales@thornburycateringsuppl.example,GB096720248,COD,TBC,GBP,03/12/2016,19/06/2025,A
+THO005,Thornbury Office Supplies Ltd.,216 Kings Road,,Bradford,BD17 5UA,GB,01134,finance@thornburyofficesupplie.example,GB599278856,14 DAYS,50000.00,GBP,30/11/2012,29-07-25,A
+THO006,Thornbury Engineering LLP,102 Station Road,,London,SE2 7EA,UK,020 7946 0900,info@thornburyengineering.example,GB238048853,30 DAYS,10000,GBP,16/10/2018,01/06/2025,A
+THO007,Thornbury Plumbing Supplies,202 Canal Wharf,,Glasgow,G23 9NZ,GB,+44 141 496 0830,sales@thornburyplumbingsuppl.example,GB400943680,30D,50000,GBP,22/07/2014,15/12/2024,A
+THO008,Thornbury Hydraulics,12 Wellington Street,,Sheffield,S4 2GL,GB,TBC,purchasing@thornburyhydraulics.example,GB 752 1623 50,NET30,25000,GBP,17/03/2015,01/01/2025,H
+THO009,THORNBURY HYDRAULICS,12 Wellington Street,,"Sutton Coldfield, Birmingham, West Midlands",S4 2GL,GB,TBC,aisha.reid@thornburyhydraulics.example,GB 752 1623 50,NET30,25000,GBP,25/07/2015,01/01/2025,A
+TRA001,Transports de la Loire SARL,16 avenue Victor Hugo,,Toulouse,31000,FR,01 99 00 61 42,sam.moss@transportsdelaloire.example,FR18784894175,60 DAYS,5000.00,EUR,10/06/2016,14/11/2025,A
+TRA002,Transports Picards SAS,70 boulevard Pasteur,,Nice,06000,,04 99 00 87 41,,,30EOM,10000.00,EUR,28/12/2018,24/10/2025,A
+TRA003,Transports Bretons SAS,98 rue de la République,,Bourg-en-Bresse,01000,FR,03 99 00 83 31,info@transportsbretons.example,FR16268689708,30 DAYS,25000.00,EUR,26/12/2019,10/08/2026,A
+TRA004,Transports de Bourgogne SARL,55 rue des Lilas,,Bourg-en-Bresse,01000,France,02 99 00 97 14,sales@transportsdebourgogne.example,FR64973124479,60 DAYS,,EUR,13/07/2017,14/05/2025,A
+TRA005,Transports du Rhône SA,58 rue du Commerce,,Lille,59000,FR,01 99 00 28 44,accounts@transportsdurhne.example,FR18583032836,30EOM,5000,EUR,20-12-19,20/12/2025,H
+TRA006,Transports de l'Atlantique SA,92 rue du Commerce,,Toulouse,31000,,03 99 00 75 53,,FR28913807353,60 DAYS,1000.00,EUR,20/07/2016,12/02/2017,C
+TRA007,Transports  Lyonnais SAS,53 rue des Artisans,,Laon,02000,France,05 99 00 16 48,purchasing@transportslyonnais.example,FR90616064768,30 DAYS,2500,EUR,09/10/2011,30/03/2026,A
+TRA008,Transports de Savoie SA, 68 rue des Artisans,,Paris,75002,France,03 99 00 99 71,finance@transportsdesavoie.example,FR24894165615,30EOM,1000,EUR,24/12/2010,14/10/2026,A
+TRA009,Transports du Nord SAS, 29 boulevard Pasteur,,Bourg-en-Bresse,01000,FR,05 99 00 15 59,sales@transportsdunord.example,FR31981962683,60 DAYS,15000.00,EUR,08/08/2021,26/07/2023,C
+TRA010,Transports de l'Ain SARL,58 avenue Victor Hugo,,Grenoble,38000,FR,05 99 00 81 15,purchasing@transportsdelain.example,FR80222222715,60 DAYS,2500,EUR,03/08/2008,29/01/2026,A
+UND001,Underwood Foods Limited,107 Hope Street,,Wakefield,WF2 3XZ,UK,01632 960120,accounts@underwoodfoods.example,GB244231885,CASH,10000.00,GBP,19/02/2019,24/12/2024,A
+UND002,Underwood Fabrications Group Ltd,93 Foundry Lane,,York,YO1 8WJ,UK,01632 960846,INFO@UNDERWOODFABRICATIONS.EXAMPLE,,COD,10000,GBP,17/01/2008,08/08/2025,A
+UND003,Underwood Plumbing Supplies Ltd,154 Bridge Street,,Manchester,M3,GB,+44 161 496 0093,sales@underwoodplumbingsuppl.example,,30 DAYS,10000,GBP,08/10/2012,27/07/2026,A
+USI001,Usinage de Savoie SA,43 rue du Commerce,,Nice,06000,France,01 99 00 79 83,,,30EOM,25000,EUR,25/06/2017,26/09/2026,A
+USI002,Usinage de Bourgogne SAS,99 boulevard Pasteur,,Nantes,44000,FR,01 99 00 47 82,dan.hall@usinagedebourgogne.example,,30EOM,10000,EUR,04/04/2011,00/00/0000,A
+USI003,Usinage Bretons SARL,108 rue des Artisans,,Nantes,44000,FR,04 99 00 89 86,,FR67496016973,30EOM,25000.00,EUR,26/06/2025,08/09/2026,H
+USI004,Usinage du Nord SA,60 rue des Lilas,,Nice,6000,FR,01 99 00 86 81,accounts@usinagedunord.example,,60 DAYS,50000,EUR,15/06/2024,14/10/2025,A
+USI005,Usinage de l'Atlantique SAS,72 rue des Artisans,,Nantes,44000,France,05 99 00 48 76,accounts@usinagedelatlantique.example,FR42202639027,60 DAYS,1000.00,EUR,05/05/2011,2025-01-01,A
+WES001,Westgate Packaging Ltd,Unit 24,Moor Lane Works,Sheffield,S26 7JN,UK,TBC,finance@westgatepackaging.example,102225142,NET30,15000.00,GBP,2018-04-25,01/05/2025,A
+WES002,Westgate & Calder Joinery Group Ltd,Unit 31,Riverside Industrial Estate,London,SE17 5BR,England,(020) 7946 0815,accounts@westgatecalderjoinery.example,509031575,COD,2500.00,GBP,31/03/2010,23/10/2026,A
+WES003,Weser Metallbau GmbH,Industriestraße 64,,Frankfurt am Main,60311,DE,030 23125 164,accounts@wesermetallbau.example,,30 DAYS,5000.00,EUR,15/01/2014,29/10/2025,A
+WES004,Westgate Electrical LLP,119 Canal Wharf,,Leeds,LS4 7US,UK,0113 496 0575,info@westgateelectrical.example,,30 DAYS,15000,GBP,30-03-10,22/10/2025,H
+WES005,Wesertechnik GmbH,Gartenweg 89,,Berlin,10115,Germany,030 23125 544,omar.khan@wesertechnik.example,,TBA,1000,EUR,04/12/2021,11/02/2025,A
+WES006,Westgate Textiles Group Ltd,90 Canal Wharf,,Wakefield,WF16 2AW,GB,01632960763,purchasing@westgatetextiles.example,115555481,NET30,2500.00,GBP,05/10/2024,2024-10-05,C
+WES007,Westgate & Granite Builders Merchants Group Ltd,Unit  11,Moor Lane Works,Harrogate,HG16 3AF,GB,01632 960183,purchasing@westgategranitebuilder.example,,30 DAYS,1000.00,GBP,25/11/2008,03/06/2025,A
+WES008,Westgate Foods,Unit 21,Riverside Industrial Estate,Sheffield,S12 4YL,GB,0114 496 0469,,864934092,NET30,50000.00,GBP,15/12/2021,28/06/2025,A
+WHA001,Wharfe Catering Supplies Ltd.,65 Canal Wharf,,Sheffield,S8 6AY,United Kingdom,0114 496 0679,accounts@wharfecateringsupplies.example,,30 DAYS,1000.00,GBP,17/12/2009,03/03/2026,A
+WHA002,Wharfe Hydraulics Group Ltd,160 Station Road,,Nottingham,NG4 7DJ,GB,+44 115 496 0973,chris.fox@wharfehydraulics.example,GB743457031,30D,5000,GBP,11/09/2012,31/05/2026,A
+WHA003,Wharfe Joinery Ltd,139 Station Road,,Birmingham,B21 9BW,GB,0121 496 0378,,GB 490 7995 88,30 DAYS,50000.00,GBP,04/08/2018,19/04/2026,A
+WHA004,Wharfe & Ashdown Office Supplies LLP,Unit 20,Riverside Industrial Estate,Birmingham,B11 7ZP,United Kingdom,01214960931,,GB982497172,30 DAYS,15000,GBP,08/09/2024,24/10/2026,A
+WHA005,Wharfe & Granite Logistics & Co,126 Foundry Lane,,Harrogate,HG4 2SH,GB,01632 960039,finance@,583393118,30D,15000.00,GBP,14/11/2018,27/05/2026,A
+WHA006,Wharfe Builders Merchants Ltd,1 Commercial Road,,York,YO15 9JP,UK,01632960111,sales@wharfebuildersmerchant.example,025945466,Net 30,5000,GBP,29/09/2019,01-10-26,A
+WHA007,Wharfe & Ravensworth Textiles Group Ltd,Unit 37,Moor Lane Works,Bristol,BS15 6WN,United Kingdom,01174960799,finance fox@wharferavensworthtexti.example,GB749226804,30 DAYS,5000,GBP,01/01/2020,31-10-26,H
+WHA008,Wharfe & Halton Joinery Ltd,237 Kings Road,,Sheffield,S28 4AD,England,01144960095,finance@wharfehaltonjoinery.example,,NET30,25000,GBP,09/06/2017,28/09/2025,C
+WHA009,Wharfe Builders Merchants Group Ltd,101 Park Row,,London,SE6 1GP,GB,020 7946 0834,alex.khan@wharfebuildersmerchant.example ,,EOM,2500.00,GBP,30/06/2018,11/05/2025,A
+WHA010,Wharfe & Bramley Engineering Ltd,209 Foundry Lane,,Harrogate,HG13 9UA,UK,01632 960917,maria.fox@wharfebramleyengineeri.example.,258323455,30 DAYS,25000,GBP,07/12/2009,01/06/2025,A
+WHI001,Whitcliffe & Holbeck Builders Merchants & Co,61 Commercial Road,,Harrogate,HG11 8WS,GB,01632 960830,INFO@WHITCLIFFEHOLBECKBUILD.EXAMPLE,,NET30,50000.00,GBP,17/08/2011,2026-04-27,A
+WHI002,Whitcliffe Builders Merchants & Co,38 Kings Road  ,,Leeds,LS16 4EY,UK,+44 113 496 0378,lucy.khan@whitcliffebuildersmerc.example,-,EOM,25000.00,GBP,31/01/2016,16-10-26,A
+WHI003,Whitcliffe Precision Ltd,131 Wellington Street,,Sheffield,TBC,UK,0114 496 0011,info@whitcliffeprecision.example,,30 DAYS,25000.00,GBP,22/08/2014,2026-05-24,A
+WHI004,Whitcliffe Engineering Ltd,33 Mill Lane,,Wakefield,WF19 9JN,UK,01632 960533,PRIYA.WALKER@WHITCLIFFEENGINEERING.EXAMPLE,,30 DAYS,1000.00,GBP,04/02/2024,17/12/2024,A
+WHI005,Whitcliffe Office Supplies Ltd,120 Victoria Road,, Harrogate,HG13 9PF,GB,01632960025,accounts@whitcliffeofficesuppli.example,GB398788359,30D,10000,GBP,12/06/2012,02/12/2024,A
+WHI006,Whitcliffe Textiles Ltd,157 Bridge Street,,Manchester,m22 8hz,UK,0161 496 0498,info@whitcliffetextiles.example,GB111720915,30 DAYS,50000,GBP,03/06/2018,17/06/2026,A
+WHI007,Whitcliffe Joinery Ltd.,160 Kings Road,,Glasgow,G3 4EE,GB,01414960466,accounts@whitcliffejoinery.example,,7 DAYS,5000.00,GBP,16/11/2012,16/04/2026,A
+WIC001,Wicklow Packaging Ltd,24 Main Street,,Galway,H91 9K36,IE,01 555 7101,purchasing@wicklowpackaging.example,IE4095613H,30 DAYS,1000.00,EUR,13/03/2015,31/03/2026,A
+WIC002,Wicklow Precision Ltd,43 Mill Street,,Limerick,V94 AYEW,Ireland,01 555 2432,aisha.walker@wicklowprecision.example,IE4028067B,30D,5000,EUR,13/08/2022,27/07/2025,A
+WIC003,Wicklow Timber Ltd,78 Quay Road,,Limerick,V94 H96T,IE,01 555 6153,accounts@wicklowtimber.example,IE7904655D,As agreed,5000,EUR,06/11/2014,24/12/2025,A
+WIC004,Wicklow Textiles Ltd,43 Quay Road,,Cork,T12 VDA6,IE,01 555 2884,info@wicklowtextiles.example,IE8282360F,30 DAYS,5000,EUR,06/12/2016,04/08/2026,C
+WIC005,Wicklow Fabrications Ltd,73 Quay Road,,Limerick,V94 2WKD,IE,01 555 4669,omar.fox@wicklowfabrications.example,IE1196003D,30 DAYS,25000.00,,03/01/2010,08/07/2026,A
+WIC006,Wicklow Logistics Ltd,20 Main Street,,Dublin,D04 E21Y,Ireland,01 555 9203,,IE1850160A,30 DAYS,5000,EUR,2022-03-10,17/06/2023,C
+YEA001,Yeadon & Blackmoor Print LLP,164 Kings Road,,Leeds,LS15 2NA,GB,0113 496 0584,info@yeadonblackmoorprint.example,GB078086145,30D,5000,GBP,18/11/2014,01/01/2026,A
+YEA002,Yeadon Packaging Ltd,56 Bridge Street,,Birmingham,B13 6HB,GB,0121 496 0368,finance@yeadonpackaging.example,GB383121668,NET30,50000,GBP,16/08/2016,04/01/2025,A
+YEA003,Yeadon & Ainsty Foods Ltd,Unit 14,Moor Lane Works,Derby,DE122AY,GB,(01632) 960338,finance@yeadonainstyfoods.example,GB777512208,30 DAYS,5000,GBP,18/12/2022,29/07/2025,A
+YEA004,Yeadon & Ainsty Logistics Ltd,113 Victoria Road,,York,YO7 9YD,GB,01632 960040,dan.lopez@yeadonainstylogistics.example,GB445899588,Net 30,15000,GBP,24/12/2010,26/02/2026,A
+YEA005,Yeadon Joinery Group Ltd,49 Park Row,,Manchester,M2 5RB,GB,0161 496 0022,ACCOUNTS@YEADONJOINERY.EXAMPLE,GB916642419,30 DAYS,15000.00,GBP,10/07/2015,2025-10-16,A
+YEA006,Yeadon Plumbing Supplies Ltd.,221 Hope Street,,Glasgow,G21 9PW,GB,+44 141 496 0515,info@yeadonplumbingsupplies.example,331288861,30D,5000.00,GBP,29/03/2023,17/04/2025,A
+YEA007,Yeadon Coatings Limited,Unit 39,Riverside Industrial Estate,Hull,HU1 4FY,GB,01632 960160,purchasing@yeadoncoatings.example,GB168597308,NET30,50000,GBP,29/10/2013,13/10/2026,A
+YEA008,Yeadon & Calder Builders Merchants Ltd,100 Mill Lane,,Glasgow,G25 7LJ,United Kingdom,01414960220,dan.dixon@yeadoncalderbuildersme.example,GB574046831,14 DAYS,15000.00,GBP,24-08-16,10/01/2025,A

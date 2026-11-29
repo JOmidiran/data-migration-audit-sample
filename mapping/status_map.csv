@@ -1,0 +1,4 @@
+legacy_value,target_code,meaning
+A,,Active: not blocked
+H,Ship,On hold: no new shipments until credit control releases it
+C,All,Closed: no transactions

@@ -1,0 +1,10 @@
+legacy_field,target_field,rule
+TYPE,Document Type,INV loads as Invoice; CRN loads as Credit Memo.
+INV_NO,Document No.,Trim. Must be unique.
+ACCT_REF,Customer No.,Trim and upper-case. Must exist in the customer load file.
+INV_DATE,Document Date,Original invoice date (dd/mm/yyyy and other legacy formats converted to ISO).
+(cut-off date),Posting Date,All opening entries post on the cut-off date so the opening balance matches the legacy ledger at that date.
+DUE_DATE,Due Date,Converted to ISO. Must not be before the document date.
+CURRENCY,Currency Code,GBP is the local currency and loads blank; other currencies load as ISO code.
+OUTSTANDING,Amount,Remaining (open) amount only. Amounts stored as text with thousands separators (1,234.50) are converted to numbers.
+GROSS,(not migrated),Used only to check that the open amount is not larger than the original invoice.

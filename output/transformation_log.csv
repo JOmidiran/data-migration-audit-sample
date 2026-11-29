@@ -1,0 +1,1211 @@
+Record type,Source line,Reference,Legacy field,Target field,Before,After,Rule
+Customer,4,AIN003,POSTCODE,Post Code,ne20 2fn,NE20 2FN,Postcode format
+Customer,4,AIN003,TEL,Phone No.,0191 498 0435,+441914980435,International phone format
+Customer,4,AIN003,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,5,AIN004,TEL,Phone No.,01632 960396,+441632960396,International phone format
+Customer,5,AIN004,EMAIL,E-Mail,purchasing@ainstyilkleytextiles.example.,,E-mail clean-up
+Customer,5,AIN004,TERMS,Payment Terms Code,Net 30,30 DAYS,Payment terms map
+Customer,9,AIN008,TEL,Phone No.,01134960331,+441134960331,International phone format
+Customer,9,AIN008,VAT_NO,VAT Registration No.,none,,VAT format
+Customer,10,AIR001,TEL,Phone No.,+44 1632 960906,+441632960906,International phone format
+Customer,10,AIR001,EMAIL,E-Mail, finance@airevalleyjoinery.example,finance@airevalleyjoinery.example,E-mail clean-up
+Customer,10,AIR001,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,11,AIR002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,11,AIR002,TEL,Phone No.,0121 496 0047,+441214960047,International phone format
+Customer,11,AIR002,VAT_NO,VAT Registration No.,TBC,,VAT format
+Customer,12,AIR003,TEL,Phone No.,0191 498 0209,+441914980209,International phone format
+Customer,12,AIR003,EMAIL,E-Mail,purchasing@airevalleymeanwoodelec.example ,purchasing@airevalleymeanwoodelec.example,E-mail clean-up
+Customer,14,AIR005,TEL,Phone No.,0113 496 0020,+441134960020,International phone format
+Customer,14,AIR005,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,15,AIR006,TEL,Phone No.,020 7946 0506,+442079460506,International phone format
+Customer,16,AIR007,POSTCODE,Post Code,b19 8rd,B19 8RD,Postcode format
+Customer,16,AIR007,TEL,Phone No.,0121 496 0951,+441214960951,International phone format
+Customer,16,AIR007,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,17,AIR008,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,17,AIR008,TEL,Phone No.,0141 496 0478,+441414960478,International phone format
+Customer,18,AIR009,TEL,Phone No.,0113 496 0365,+441134960365,International phone format
+Customer,19,AIR010,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,19,AIR010,TEL,Phone No.,0113 496 0499,+441134960499,International phone format
+Customer,20,ALP001,TEL,Phone No.,030 23125 069,+493023125069,International phone format
+Customer,20,ALP001,CREDIT_LIM,Credit Limit (LCY),15000,12975.00,Converted from EUR at cut-off rate
+Customer,21,ALP002,COUNTRY,Country/Region Code,Germany,DE,Country map
+Customer,21,ALP002,TEL,Phone No.,030 23125 628,+493023125628,International phone format
+Customer,21,ALP002,CREDIT_LIM,Credit Limit (LCY),50000,43250.00,Converted from EUR at cut-off rate
+Customer,23,ALP003,TEL,Phone No.,030 23125 121,+493023125121,International phone format
+Customer,23,ALP003,CREDIT_LIM,Credit Limit (LCY),10000.00,8650.00,Converted from EUR at cut-off rate
+Customer,24,ALP004,POSTCODE,Post Code,1067,01067,Postcode format
+Customer,24,ALP004,TEL,Phone No.,030 23125 365,+493023125365,International phone format
+Customer,24,ALP004,CREDIT_LIM,Credit Limit (LCY),10000,8650.00,Converted from EUR at cut-off rate
+Customer,25,ALP005,CUST_NAME,Name,Alpenwerk GmbH  ,Alpenwerk GmbH,Trim spaces
+Customer,25,ALP005,COUNTRY,Country/Region Code,Germany,DE,Country map
+Customer,25,ALP005,TEL,Phone No.,030 23125 263,+493023125263,International phone format
+Customer,25,ALP005,CREDIT_LIM,Credit Limit (LCY),5000,4325.00,Converted from EUR at cut-off rate
+Customer,26,ALP006,COUNTRY,Country/Region Code,Germany,DE,Country map
+Customer,26,ALP006,TEL,Phone No.,030 23125 988,+493023125988,International phone format
+Customer,26,ALP006,CREDIT_LIM,Credit Limit (LCY),25000,21625.00,Converted from EUR at cut-off rate
+Customer,27,ASH001,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,27,ASH001,TEL,Phone No.,0113 496 0703,+441134960703,International phone format
+Customer,27,ASH001,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,28,ASH002,TEL,Phone No.,n/a,,International phone format
+Customer,29,ASH003,TOWN,City,London  ,London,Trim spaces
+Customer,29,ASH003,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,29,ASH003,TEL,Phone No.,0,,International phone format
+Customer,29,ASH003,VAT_NO,VAT Registration No.,GB78371,,VAT format
+Customer,31,ASH005,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,31,ASH005,TEL,Phone No.,01134,,International phone format
+Customer,32,ASH006,TEL,Phone No.,0114 496 0696,+441144960696,International phone format
+Customer,32,ASH006,VAT_NO,VAT Registration No.,GB 346 0435 71,GB346043571,VAT format
+Customer,32,ASH006,CREDIT_LIM,Credit Limit (LCY),25000.00,21625.00,Converted from EUR at cut-off rate
+Customer,33,ASH007,TEL,Phone No.,020 7946 0442,+442079460442,International phone format
+Customer,34,ASH008,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,34,ASH008,TEL,Phone No.,+44 121 496 0022,+441214960022,International phone format
+Customer,34,ASH008,VAT_NO,VAT Registration No.,GB 939 3784 69,GB939378469,VAT format
+Customer,35,ASH009,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,35,ASH009,TEL,Phone No.,01632 960661,+441632960661,International phone format
+Customer,35,ASH009,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,36,ASH010,TEL,Phone No.,0117 496 0917,+441174960917,International phone format
+Customer,36,ASH010,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,37,ASH011,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,37,ASH011,TEL,Phone No.,01632 960920,+441632960920,International phone format
+Customer,37,ASH011,VAT_NO,VAT Registration No.,GB 607 1680 51,GB607168051,VAT format
+Customer,37,ASH011,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,38,ATE001,TEL,Phone No.,04 99 00 94 35,+33499009435,International phone format
+Customer,38,ATE001,CREDIT_LIM,Credit Limit (LCY),25000.00,21625.00,Converted from EUR at cut-off rate
+Customer,39,ATE002,TEL,Phone No.,04 99 00 97 79,+33499009779,International phone format
+Customer,39,ATE002,CREDIT_LIM,Credit Limit (LCY),2500.00,2162.50,Converted from EUR at cut-off rate
+Customer,39,ATE002,CURRENCY,Currency Code,,EUR,Currency from country
+Customer,40,ATE003,POSTCODE,Post Code,1000,01000,Postcode format
+Customer,40,ATE003,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,40,ATE003,TEL,Phone No.,01 99 00 16 61,+33199001661,International phone format
+Customer,40,ATE003,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,41,ATE004,TEL,Phone No.,03 99 00 59 98,+33399005998,International phone format
+Customer,41,ATE004,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,42,ATE005,TEL,Phone No.,02 99 00 70 38,+33299007038,International phone format
+Customer,42,ATE005,CREDIT_LIM,Credit Limit (LCY),1000,865.00,Converted from EUR at cut-off rate
+Customer,43,ATE006,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,43,ATE006,TEL,Phone No.,01 99 00 79 85,+33199007985,International phone format
+Customer,43,ATE006,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,43,ATE006,CREDIT_LIM,Credit Limit (LCY),1000,865.00,Converted from EUR at cut-off rate
+Customer,44,ATE007,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,44,ATE007,TEL,Phone No.,05 99 00 33 63,+33599003363,International phone format
+Customer,44,ATE007,CREDIT_LIM,Credit Limit (LCY),5000,4325.00,Converted from EUR at cut-off rate
+Customer,46,BAR001,TEL,Phone No.,01 555 8411,+35315558411,International phone format
+Customer,46,BAR001,CREDIT_LIM,Credit Limit (LCY),5000,4325.00,Converted from EUR at cut-off rate
+Customer,47,BEC001,POSTCODE,Post Code,bs20 9hn,BS20 9HN,Postcode format
+Customer,47,BEC001,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,47,BEC001,TEL,Phone No.,0117 496 0282,+441174960282,International phone format
+Customer,47,BEC001,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,48,BEC002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,48,BEC002,TEL,Phone No.,0161 496 0881,+441614960881,International phone format
+Customer,48,BEC002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,49,BEC003,TEL,Phone No.,0191 498 0624,+441914980624,International phone format
+Customer,50,BEC004,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,50,BEC004,TEL,Phone No.,(0121) 496 0504,+441214960504,International phone format
+Customer,50,BEC004,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,51,BLA001,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,51,BLA001,TEL,Phone No.,(0113) 496 0096,+441134960096,International phone format
+Customer,51,BLA001,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,52,BLA002,ADDR1,Address, Unit 11,Unit 11,Trim spaces
+Customer,52,BLA002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,52,BLA002,TEL,Phone No.,01632 960182,+441632960182,International phone format
+Customer,52,BLA002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,54,BLA004,TEL,Phone No.,01174960451,+441174960451,International phone format
+Customer,54,BLA004,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,55,BLA005,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,55,BLA005,TEL,Phone No.,0161 496 0641,+441614960641,International phone format
+Customer,55,BLA005,EMAIL,E-Mail,info@@blackmoorsigns.example,,E-mail clean-up
+Customer,56,BLA006,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,56,BLA006,TEL,Phone No.,0191 498 0036,+441914980036,International phone format
+Customer,58,BLA008,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,58,BLA008,TEL,Phone No.,01632960959,+441632960959,International phone format
+Customer,58,BLA008,EMAIL,E-Mail,PURCHASING@BLACKMOORCATERINGSUPPL.EXAMPLE,purchasing@blackmoorcateringsuppl.example,E-mail clean-up
+Customer,58,BLA008,VAT_NO,VAT Registration No.,GB 914 0004 83,GB914000483,VAT format
+Customer,59,BOY001,TEL,Phone No.,01 555 7026,+35315557026,International phone format
+Customer,59,BOY001,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,59,BOY001,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,60,BOY002,TEL,Phone No.,01 555 2544,+35315552544,International phone format
+Customer,60,BOY002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,60,BOY002,CREDIT_LIM,Credit Limit (LCY),50000.00,43250.00,Converted from EUR at cut-off rate
+Customer,61,BRA001,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,61,BRA001,TEL,Phone No.,+44 115 496 0194,+441154960194,International phone format
+Customer,62,BRA002,POSTCODE,Post Code,TBC,,Postcode format
+Customer,62,BRA002,TEL,Phone No.,01632960436,+441632960436,International phone format
+Customer,64,BRA004,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,64,BRA004,TEL,Phone No.,+44 20 7946 0728,+442079460728,International phone format
+Customer,65,BRA005,TEL,Phone No.,+44 113 496 0583,+441134960583,International phone format
+Customer,65,BRA005,EMAIL,E-Mail,elena.khan@,,E-mail clean-up
+Customer,66,BRO001,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,66,BRO001,TEL,Phone No.,0191 498 0639,+441914980639,International phone format
+Customer,67,BRO002,POSTCODE,Post Code,BD1  8HX,BD1 8HX,Postcode format
+Customer,67,BRO002,TEL,Phone No.,(01632) 960193,+441632960193,International phone format
+Customer,68,BRO003,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,68,BRO003,TEL,Phone No.,0115 496 0124,+441154960124,International phone format
+Customer,69,BRO004,CUST_NAME,Name, Brook & Larkfield Plumbing Supplies & Co,Brook & Larkfield Plumbing Supplies & Co,Trim spaces
+Customer,69,BRO004,TEL,Phone No.,01632 960317,+441632960317,International phone format
+Customer,69,BRO004,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,70,BUR001,COUNTRY,Country/Region Code,Ireland,IE,Country map
+Customer,70,BUR001,TEL,Phone No.,01 555 3757,+35315553757,International phone format
+Customer,70,BUR001,CREDIT_LIM,Credit Limit (LCY),5000,4325.00,Converted from EUR at cut-off rate
+Customer,71,CAL001,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,71,CAL001,TEL,Phone No.,0121 496 0488,+441214960488,International phone format
+Customer,72,CAL002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,72,CAL002,TEL,Phone No.,01632 960883,+441632960883,International phone format
+Customer,72,CAL002,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,73,CAL003,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,73,CAL003,TEL,Phone No.,01632960582,+441632960582,International phone format
+Customer,74,CAL004,TOWN,City,Manchester  ,Manchester,Trim spaces
+Customer,74,CAL004,TEL,Phone No.,0,,International phone format
+Customer,75,CAL005,TEL,Phone No.,(0117) 496 0119,+441174960119,International phone format
+Customer,76,CAL006,COUNTRY,Country/Region Code,U.K.,GB,Country map
+Customer,76,CAL006,TEL,Phone No.,01632 960653,+441632960653,International phone format
+Customer,76,CAL006,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,79,CAR003,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,79,CAR003,TEL,Phone No.,0141 496 0739,+441414960739,International phone format
+Customer,80,CAR004,POSTCODE,Post Code,s17 1ee,S17 1EE,Postcode format
+Customer,80,CAR004,TEL,Phone No.,01144960054,+441144960054,International phone format
+Customer,81,CAR005,TEL,Phone No.,0117 496 0392,+441174960392,International phone format
+Customer,83,CAR007,TEL,Phone No.,0115 496 0082,+441154960082,International phone format
+Customer,83,CAR007,VAT_NO,VAT Registration No.,GB 928 1111 46,GB928111146,VAT format
+Customer,85,CAS001,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,85,CAS001,TEL,Phone No.,01632 960413,+441632960413,International phone format
+Customer,86,CAS002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,86,CAS002,TEL,Phone No.,01134960513,+441134960513,International phone format
+Customer,86,CAS002,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,87,CAS003,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,87,CAS003,TEL,Phone No.,01632 960025,+441632960025,International phone format
+Customer,88,CAS004,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,88,CAS004,TEL,Phone No.,0113 496 0432,+441134960432,International phone format
+Customer,88,CAS004,EMAIL,E-Mail,accounts.castlefordelectrical.example,,E-mail clean-up
+Customer,89,CAS005,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,89,CAS005,TEL,Phone No.,+44 1632 960916,+441632960916,International phone format
+Customer,90,CAS006,POSTCODE,Post Code,wf18 2qs,WF18 2QS,Postcode format
+Customer,90,CAS006,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,90,CAS006,TEL,Phone No.,+44 1632 960681,+441632960681,International phone format
+Customer,91,CAS007,POSTCODE,Post Code,BD9  4ZX,BD9 4ZX,Postcode format
+Customer,91,CAS007,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,91,CAS007,TEL,Phone No.,01632 960498,+441632960498,International phone format
+Customer,93,COB002,TEL,Phone No.,+44 1632 960903,+441632960903,International phone format
+Customer,93,COB002,VAT_NO,VAT Registration No.,GB 783 2201 44,GB783220144,VAT format
+Customer,93,COB002,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,94,COB003,POSTCODE,Post Code,LS9  1PR,LS9 1PR,Postcode format
+Customer,94,COB003,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,94,COB003,TEL,Phone No.,01134960284,+441134960284,International phone format
+Customer,95,COB004,ADDR1,Address, Unit 18,Unit 18,Trim spaces
+Customer,95,COB004,TEL,Phone No.,+44 117 496 0235,+441174960235,International phone format
+Customer,95,COB004,VAT_NO,VAT Registration No.,GB21550,,VAT format
+Customer,98,COB007,TEL,Phone No.,01632 960337,+441632960337,International phone format
+Customer,99,COB008,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,99,COB008,TEL,Phone No.,01632 960992,+441632960992,International phone format
+Customer,99,COB008,EMAIL,E-Mail, accounts@cobaltsigns.example,accounts@cobaltsigns.example,E-mail clean-up
+Customer,102,COB011,TEL,Phone No.,01144960832,+441144960832,International phone format
+Customer,106,COP003,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,106,COP003,TEL,Phone No.,020 7946 0163,+442079460163,International phone format
+Customer,106,COP003,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,107,COP004,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,107,COP004,TEL,Phone No.,01214960329,+441214960329,International phone format
+Customer,107,COP004,EMAIL,E-Mail,INFO@COPPERBECKOFFICESUPPLI.EXAMPLE,info@copperbeckofficesuppli.example,E-mail clean-up
+Customer,108,COP005,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,108,COP005,TEL,Phone No.,0113 496 0789,+441134960789,International phone format
+Customer,108,COP005,EMAIL,E-Mail, accounts@copperbeckbrookhydraul.example,accounts@copperbeckbrookhydraul.example,E-mail clean-up
+Customer,108,COP005,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,109,COP006,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,109,COP006,TEL,Phone No.,(01632) 960235,+441632960235,International phone format
+Customer,109,COP006,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,110,COP007,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,110,COP007,TEL,Phone No.,01632 960574,+441632960574,International phone format
+Customer,112,COP009,TEL,Phone No.,0115 496 0313,+441154960313,International phone format
+Customer,113,COP010,TEL,Phone No.,01632960014,+441632960014,International phone format
+Customer,113,COP010,EMAIL,E-Mail, finance@copperbeckprint.example,finance@copperbeckprint.example,E-mail clean-up
+Customer,114,COR001,COUNTRY,Country/Region Code,Eire,IE,Country map
+Customer,114,COR001,TEL,Phone No.,01 555 1308,+35315551308,International phone format
+Customer,114,COR001,CREDIT_LIM,Credit Limit (LCY),1000,865.00,Converted from EUR at cut-off rate
+Customer,115,DEN001,TEL,Phone No.,01632 960432,+441632960432,International phone format
+Customer,115,DEN001,TERMS,Payment Terms Code,14D,14 DAYS,Payment terms map
+Customer,116,DEN002,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,116,DEN002,TEL,Phone No.,0191 498 0815,+441914980815,International phone format
+Customer,117,DEN003,POSTCODE,Post Code,DE15  3QP,DE15 3QP,Postcode format
+Customer,117,DEN003,TEL,Phone No.,01632 960522,+441632960522,International phone format
+Customer,117,DEN003,TERMS,Payment Terms Code,14D,14 DAYS,Payment terms map
+Customer,118,DEN004,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,118,DEN004,TEL,Phone No.,0,,International phone format
+Customer,120,DEN006,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,120,DEN006,TEL,Phone No.,0114 496 0619,+441144960619,International phone format
+Customer,120,DEN006,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,121,DEN007,TEL,Phone No.,01632 960703,+441632960703,International phone format
+Customer,121,DEN007,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,124,DIS001,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,124,DIS001,TEL,Phone No.,03 99 00 70 76,+33399007076,International phone format
+Customer,124,DIS001,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,125,DIS002,POSTCODE,Post Code,2000,02000,Postcode format
+Customer,125,DIS002,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,125,DIS002,TEL,Phone No.,03 99 00 57 54,+33399005754,International phone format
+Customer,125,DIS002,CREDIT_LIM,Credit Limit (LCY),50000,43250.00,Converted from EUR at cut-off rate
+Customer,126,DIS003,TEL,Phone No.,01 99 00 28 11,+33199002811,International phone format
+Customer,126,DIS003,CREDIT_LIM,Credit Limit (LCY),25000,21625.00,Converted from EUR at cut-off rate
+Customer,127,DIS004,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,127,DIS004,TEL,Phone No.,03 99 00 35 81,+33399003581,International phone format
+Customer,127,DIS004,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,127,DIS004,CREDIT_LIM,Credit Limit (LCY),5000,4325.00,Converted from EUR at cut-off rate
+Customer,128,EAS001,CUST_NAME,Name,Eastburn  Builders Merchants,Eastburn Builders Merchants,Trim spaces
+Customer,128,EAS001,TEL,Phone No.,+44 113 496 0513,+441134960513,International phone format
+Customer,129,EAS002,TEL,Phone No.,0114 496 0073,+441144960073,International phone format
+Customer,129,EAS002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,133,EAS006,TEL,Phone No.,(020) 7946 0924,+442079460924,International phone format
+Customer,134,EAS007,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,134,EAS007,TEL,Phone No.,+44 113 496 0032,+441134960032,International phone format
+Customer,134,EAS007,EMAIL,E-Mail,lucy.shaw@eastburnelectrical.example.,,E-mail clean-up
+Customer,136,ELB001,COUNTRY,Country/Region Code,Deutschland,DE,Country map
+Customer,136,ELB001,TEL,Phone No.,030 23125 680,+493023125680,International phone format
+Customer,136,ELB001,CREDIT_LIM,Credit Limit (LCY),TBC,0.00,Converted from EUR at cut-off rate
+Customer,137,ELB002,TEL,Phone No.,030 23125 958,+493023125958,International phone format
+Customer,137,ELB002,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,138,ELM001,CUST_NAME,Name,Elmfield Fasteners Ltd.  ,Elmfield Fasteners Ltd.,Trim spaces
+Customer,138,ELM001,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,138,ELM001,TEL,Phone No.,01632960018,+441632960018,International phone format
+Customer,138,ELM001,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,139,ELM002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,139,ELM002,TEL,Phone No.,+44 1632 960210,+441632960210,International phone format
+Customer,140,ELM003,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,140,ELM003,TEL,Phone No.,+44 1632 960584,+441632960584,International phone format
+Customer,140,ELM003,VAT_NO,VAT Registration No.,087563136,GB087563136,VAT format
+Customer,142,ELM005,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,142,ELM005,TEL,Phone No.,01632960607,+441632960607,International phone format
+Customer,143,ELM006,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,143,ELM006,TEL,Phone No.,0161 496 0274,+441614960274,International phone format
+Customer,143,ELM006,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,144,ELM007,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,144,ELM007,TEL,Phone No.,01632 960140,+441632960140,International phone format
+Customer,144,ELM007,VAT_NO,VAT Registration No.,-,,VAT format
+Customer,144,ELM007,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,145,ELM008,CUST_NAME,Name, Elmfield Foods,Elmfield Foods,Trim spaces
+Customer,145,ELM008,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,145,ELM008,TEL,Phone No.,020 7946 0954,+442079460954,International phone format
+Customer,146,EMB001,TEL,Phone No.,04 99 00 99 44,+33499009944,International phone format
+Customer,146,EMB001,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,146,EMB001,CURRENCY,Currency Code,,EUR,Currency from country
+Customer,147,EMB002,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,147,EMB002,TEL,Phone No.,01 99 00 57 72,+33199005772,International phone format
+Customer,147,EMB002,CREDIT_LIM,Credit Limit (LCY),2500.00,2162.50,Converted from EUR at cut-off rate
+Customer,148,EMB003,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,148,EMB003,TEL,Phone No.,02 99 00 77 74,+33299007774,International phone format
+Customer,148,EMB003,CREDIT_LIM,Credit Limit (LCY),15000,12975.00,Converted from EUR at cut-off rate
+Customer,150,FER001,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,150,FER001,TEL,Phone No.,0161 496 0114,+441614960114,International phone format
+Customer,150,FER001,EMAIL,E-Mail,purchasing@@fernsideengineering.example,,E-mail clean-up
+Customer,150,FER001,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,151,FER002,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,151,FER002,TEL,Phone No.,(01632) 960140,+441632960140,International phone format
+Customer,152,FER003,TEL,Phone No.,01632960460,+441632960460,International phone format
+Customer,154,FER005,TEL,Phone No.,0141 496 0318,+441414960318,International phone format
+Customer,155,FER006,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,155,FER006,TEL,Phone No.,0117 496 0991,+441174960991,International phone format
+Customer,155,FER006,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,157,FIN001,TEL,Phone No.,01632 960688,+441632960688,International phone format
+Customer,157,FIN001,EMAIL,E-Mail, info@finchplumbingsupplies.example,info@finchplumbingsupplies.example,E-mail clean-up
+Customer,157,FIN001,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,158,FIN002,TEL,Phone No.,01632960155,+441632960155,International phone format
+Customer,158,FIN002,TERMS,Payment Terms Code,14D,14 DAYS,Payment terms map
+Customer,160,FIN004,CUST_NAME,Name, Finch Catering Supplies Ltd,Finch Catering Supplies Ltd,Trim spaces
+Customer,160,FIN004,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,160,FIN004,TEL,Phone No.,02079460894,+442079460894,International phone format
+Customer,161,FIN005,TEL,Phone No.,(01632) 960292,+441632960292,International phone format
+Customer,162,FIN006,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,162,FIN006,TEL,Phone No.,0161 496 0133,+441614960133,International phone format
+Customer,163,FIN007,POSTCODE,Post Code,LS152GW,LS15 2GW,Postcode format
+Customer,163,FIN007,TEL,Phone No.,0113 496 0363,+441134960363,International phone format
+Customer,163,FIN007,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,164,FIN008,TEL,Phone No.,0114 496 0135,+441144960135,International phone format
+Customer,164,FIN008,EMAIL,E-Mail,SALES@FINCHMARSDENPRINT.EXAMPLE,sales@finchmarsdenprint.example,E-mail clean-up
+Customer,165,FIN009,TEL,Phone No.,+44 113 496 0345,+441134960345,International phone format
+Customer,165,FIN009,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,166,FIN010,POSTCODE,Post Code,SE203PH,SE20 3PH,Postcode format
+Customer,166,FIN010,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,166,FIN010,TEL,Phone No.,020 7946 0295,+442079460295,International phone format
+Customer,166,FIN010,VAT_NO,VAT Registration No.,N/A,,VAT format
+Customer,167,FIN011,COUNTRY,Country/Region Code,U.K.,GB,Country map
+Customer,167,FIN011,TEL,Phone No.,01632 960526,+441632960526,International phone format
+Customer,167,FIN011,TERMS,Payment Terms Code,14D,14 DAYS,Payment terms map
+Customer,168,FON001,TEL,Phone No.,05 99 00 56 68,+33599005668,International phone format
+Customer,168,FON001,CREDIT_LIM,Credit Limit (LCY),25000,21625.00,Converted from EUR at cut-off rate
+Customer,169,FON002,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,169,FON002,TEL,Phone No.,03 99 00 18 30,+33399001830,International phone format
+Customer,169,FON002,CREDIT_LIM,Credit Limit (LCY),10000.00,8650.00,Converted from EUR at cut-off rate
+Customer,170,FON003,TEL,Phone No.,02 99 00 43 33,+33299004333,International phone format
+Customer,170,FON003,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,170,FON003,CREDIT_LIM,Credit Limit (LCY),15000.00,12975.00,Converted from EUR at cut-off rate
+Customer,171,FON004,TEL,Phone No.,01 99 00 78 24,+33199007824,International phone format
+Customer,171,FON004,CREDIT_LIM,Credit Limit (LCY),2500.00,2162.50,Converted from EUR at cut-off rate
+Customer,173,GAR001,TEL,Phone No.,01632 960346,+441632960346,International phone format
+Customer,174,GAR002,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,174,GAR002,TEL,Phone No.,01632 960906,+441632960906,International phone format
+Customer,175,GAR003,TEL,Phone No.,+44 115 496 0498,+441154960498,International phone format
+Customer,175,GAR003,EMAIL,E-Mail,n/a,,E-mail clean-up
+Customer,175,GAR003,VAT_NO,VAT Registration No.,GB42610,,VAT format
+Customer,176,GAR004,TEL,Phone No.,01414960686,+441414960686,International phone format
+Customer,176,GAR004,VAT_NO,VAT Registration No.,GB 636 2704 43,GB636270443,VAT format
+Customer,176,GAR004,CREDIT_LIM,Credit Limit (LCY),,0.00,Numeric credit limit
+Customer,178,GAR006,TEL,Phone No.,01632 960190,+441632960190,International phone format
+Customer,178,GAR006,VAT_NO,VAT Registration No.,GB 469 0442 34,GB469044234,VAT format
+Customer,179,GAR007,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,179,GAR007,TEL,Phone No.,+44 114 496 0631,+441144960631,International phone format
+Customer,179,GAR007,VAT_NO,VAT Registration No.,591228533,GB591228533,VAT format
+Customer,179,GAR007,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,179,GAR007,CREDIT_LIM,Credit Limit (LCY),,0.00,Numeric credit limit
+Customer,182,GIL002,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,182,GIL002,TEL,Phone No.,+44 191 498 0410,+441914980410,International phone format
+Customer,183,GIL003,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,183,GIL003,TEL,Phone No.,0141 496 0089,+441414960089,International phone format
+Customer,183,GIL003,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,184,GIL004,POSTCODE,Post Code,S8  9SB,S8 9SB,Postcode format
+Customer,184,GIL004,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,184,GIL004,TEL,Phone No.,(0114) 496 0165,+441144960165,International phone format
+Customer,184,GIL004,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,185,GRA001,COUNTRY,Country/Region Code,U.K.,GB,Country map
+Customer,185,GRA001,TEL,Phone No.,01632960227,+441632960227,International phone format
+Customer,186,GRA002,TEL,Phone No.,0161 496 0461,+441614960461,International phone format
+Customer,187,GRA003,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,187,GRA003,TEL,Phone No.,+44 141 496 0723,+441414960723,International phone format
+Customer,188,GRA004,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,188,GRA004,TEL,Phone No.,01632960989,+441632960989,International phone format
+Customer,188,GRA004,VAT_NO,VAT Registration No.,595668178,GB595668178,VAT format
+Customer,190,GRA006,TEL,Phone No.,01134960941,+441134960941,International phone format
+Customer,190,GRA006,VAT_NO,VAT Registration No.,GB 599 8483 48,GB599848348,VAT format
+Customer,190,GRA006,TERMS,Payment Terms Code,Net 30,30 DAYS,Payment terms map
+Customer,192,GRA008,TEL,Phone No.,01614960074,+441614960074,International phone format
+Customer,192,GRA008,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,194,GRA010,TEL,Phone No.,01134960523,+441134960523,International phone format
+Customer,194,GRA010,VAT_NO,VAT Registration No.,GB38449,,VAT format
+Customer,195,GRE001,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,195,GRE001,TEL,Phone No.,020 7946 0346,+442079460346,International phone format
+Customer,195,GRE001,EMAIL,E-Mail,sam.moss.greystoneplastics.example,,E-mail clean-up
+Customer,196,GRE002,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,196,GRE002,TEL,Phone No.,0161 496 0211,+441614960211,International phone format
+Customer,196,GRE002,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,197,GRE003,TEL,Phone No.,020 7946 0413,+442079460413,International phone format
+Customer,197,GRE003,VAT_NO,VAT Registration No.,GB 515 1599 47,GB515159947,VAT format
+Customer,198,GRE004,ADDR1,Address,30  Albion Street,30 Albion Street,Trim spaces
+Customer,198,GRE004,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,198,GRE004,TEL,Phone No.,0113 496 0128,+441134960128,International phone format
+Customer,198,GRE004,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,199,GRE005,TEL,Phone No.,+44 161 496 0950,+441614960950,International phone format
+Customer,200,GRE006,TEL,Phone No.,020 7946 0576,+442079460576,International phone format
+Customer,201,HAL001,TEL,Phone No.,02079460399,+442079460399,International phone format
+Customer,204,HAL003,TEL,Phone No.,+44 1632 960585,+441632960585,International phone format
+Customer,206,HAL005,CUST_NAME,Name, Halton Signs Group Ltd,Halton Signs Group Ltd,Trim spaces
+Customer,206,HAL005,TEL,Phone No.,01632 960167,+441632960167,International phone format
+Customer,207,HAL006,CUST_NAME,Name,Halton & Pennine Fabrications Group Ltd  ,Halton & Pennine Fabrications Group Ltd,Trim spaces
+Customer,207,HAL006,TEL,Phone No.,0,,International phone format
+Customer,207,HAL006,VAT_NO,VAT Registration No.,GB 898 6206 66,GB898620666,VAT format
+Customer,207,HAL006,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,208,HAL007,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,208,HAL007,TEL,Phone No.,020 7946 0060,+442079460060,International phone format
+Customer,208,HAL007,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,209,HAL008,TEL,Phone No.,0161 496 0533,+441614960533,International phone format
+Customer,210,HAL009,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,210,HAL009,TEL,Phone No.,01632 960402,+441632960402,International phone format
+Customer,211,HAL010,TEL,Phone No.,01632 960676,+441632960676,International phone format
+Customer,211,HAL010,CREDIT_LIM,Credit Limit (LCY),TBC,0.00,Numeric credit limit
+Customer,214,HAL013,POSTCODE,Post Code,S10  7DQ,S10 7DQ,Postcode format
+Customer,214,HAL013,TEL,Phone No.,+44 114 496 0577,+441144960577,International phone format
+Customer,214,HAL013,VAT_NO,VAT Registration No.,N/A,,VAT format
+Customer,215,HAL014,TEL,Phone No.,0141 496 0818,+441414960818,International phone format
+Customer,215,HAL014,VAT_NO,VAT Registration No.,676546295,GB676546295,VAT format
+Customer,216,HAL015,POSTCODE,Post Code,NG15  5PB,NG15 5PB,Postcode format
+Customer,216,HAL015,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,216,HAL015,TEL,Phone No.,01154960959,+441154960959,International phone format
+Customer,217,HAN001,COUNTRY,Country/Region Code,Germany,DE,Country map
+Customer,217,HAN001,TEL,Phone No.,030 23125 563,+493023125563,International phone format
+Customer,217,HAN001,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,218,HAN002,COUNTRY,Country/Region Code,Germany,DE,Country map
+Customer,218,HAN002,TEL,Phone No.,030 23125 126,+493023125126,International phone format
+Customer,218,HAN002,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,220,HAN004,COUNTRY,Country/Region Code,Germany,DE,Country map
+Customer,220,HAN004,TEL,Phone No.,030 23125 918,+493023125918,International phone format
+Customer,220,HAN004,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,221,HAR001,TEL,Phone No.,030 23125 081,+493023125081,International phone format
+Customer,221,HAR001,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,222,HAR002,POSTCODE,Post Code,1067,01067,Postcode format
+Customer,222,HAR002,COUNTRY,Country/Region Code,Germany,DE,Country map
+Customer,222,HAR002,TEL,Phone No.,030 23125 385,+493023125385,International phone format
+Customer,222,HAR002,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,223,HAR003,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,223,HAR003,TEL,Phone No.,0121 496 0728,+441214960728,International phone format
+Customer,224,HAR004,TEL,Phone No.,0121 496 0545,+441214960545,International phone format
+Customer,224,HAR004,EMAIL,E-Mail,finance@harrowpackaging.example ,finance@harrowpackaging.example,E-mail clean-up
+Customer,225,HAR005,TEL,Phone No.,030 23125 378,+493023125378,International phone format
+Customer,225,HAR005,CREDIT_LIM,Credit Limit (LCY),50000,43250.00,Converted from EUR at cut-off rate
+Customer,225,HAR005,CURRENCY,Currency Code,,EUR,Currency from country
+Customer,226,HAR006,TEL,Phone No.,0114 496 0020,+441144960020,International phone format
+Customer,226,HAR006,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,227,HAR007,TEL,Phone No.,030 23125 746,+493023125746,International phone format
+Customer,227,HAR007,CREDIT_LIM,Credit Limit (LCY),10000.00,8650.00,Converted from EUR at cut-off rate
+Customer,229,HAR009,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,229,HAR009,TEL,Phone No.,01632 960084,+441632960084,International phone format
+Customer,230,HAR010,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,230,HAR010,TEL,Phone No.,+44 113 496 0012,+441134960012,International phone format
+Customer,230,HAR010,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,230,HAR010,CREDIT_LIM,Credit Limit (LCY),,0.00,Numeric credit limit
+Customer,231,HAR011,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,231,HAR011,TEL,Phone No.,01614960387,+441614960387,International phone format
+Customer,231,HAR011,TERMS,Payment Terms Code,14D,14 DAYS,Payment terms map
+Customer,233,HAR013,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,233,HAR013,TEL,Phone No.,TBC,,International phone format
+Customer,233,HAR013,VAT_NO,VAT Registration No.,none,,VAT format
+Customer,233,HAR013,TERMS,Payment Terms Code,CASH,COD,Payment terms map
+Customer,234,HAR014,CUST_NAME,Name, Hartley & Carlton Fabrications Group Ltd,Hartley & Carlton Fabrications Group Ltd,Trim spaces
+Customer,234,HAR014,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,234,HAR014,TEL,Phone No.,TBC,,International phone format
+Customer,235,HAR015,TEL,Phone No.,0191 498 0772,+441914980772,International phone format
+Customer,236,HAR016,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,236,HAR016,TEL,Phone No.,01214960985,+441214960985,International phone format
+Customer,236,HAR016,EMAIL,E-Mail,finance.hartleypackaging.example,,E-mail clean-up
+Customer,237,HAR017,TEL,Phone No.,01134960293,+441134960293,International phone format
+Customer,239,HAW001,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,239,HAW001,TEL,Phone No.,n/a,,International phone format
+Customer,240,HAW002,TEL,Phone No.,0121 496 0953,+441214960953,International phone format
+Customer,240,HAW002,VAT_NO,VAT Registration No.,GB41956,,VAT format
+Customer,241,HAW003,POSTCODE,Post Code,N22  8NF,N22 8NF,Postcode format
+Customer,241,HAW003,TEL,Phone No.,+44 20 7946 0396,+442079460396,International phone format
+Customer,241,HAW003,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,242,HAW004,ADDR1,Address,Unit  6,Unit 6,Trim spaces
+Customer,242,HAW004,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,242,HAW004,TEL,Phone No.,01632 960419,+441632960419,International phone format
+Customer,243,HAW005,TEL,Phone No.,01134,,International phone format
+Customer,245,HAW007,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,245,HAW007,TEL,Phone No.,01134,,International phone format
+Customer,246,HAW008,TEL,Phone No.,(0121) 496 0844,+441214960844,International phone format
+Customer,246,HAW008,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,246,HAW008,CREDIT_LIM,Credit Limit (LCY),,0.00,Numeric credit limit
+Customer,248,HAW010,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,248,HAW010,TEL,Phone No.,0114 496 0846,+441144960846,International phone format
+Customer,248,HAW010,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,249,HOL001,ADDR1,Address,Unit 15  ,Unit 15,Trim spaces
+Customer,249,HOL001,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,249,HOL001,TEL,Phone No.,0161 496 0775,+441614960775,International phone format
+Customer,250,HOL002,TEL,Phone No.,01632 960108,+441632960108,International phone format
+Customer,251,HOL003,COUNTRY,Country/Region Code,U.K.,GB,Country map
+Customer,251,HOL003,TEL,Phone No.,+44 121 496 0473,+441214960473,International phone format
+Customer,251,HOL003,EMAIL,E-Mail,INFO@HOLBECKPRECISION.EXAMPLE,info@holbeckprecision.example,E-mail clean-up
+Customer,251,HOL003,VAT_NO,VAT Registration No.,GB 070 3277 87,GB070327787,VAT format
+Customer,251,HOL003,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,252,HOL004,TEL,Phone No.,01632 960818,+441632960818,International phone format
+Customer,253,HOL005,TEL,Phone No.,01144960545,+441144960545,International phone format
+Customer,255,HOL007,POSTCODE,Post Code,NG17  3FJ,NG17 3FJ,Postcode format
+Customer,255,HOL007,TEL,Phone No.,01134,,International phone format
+Customer,256,HOL008,POSTCODE,Post Code,n24 3zr,N24 3ZR,Postcode format
+Customer,256,HOL008,TEL,Phone No.,(020) 7946 0664,+442079460664,International phone format
+Customer,256,HOL008,VAT_NO,VAT Registration No.,877808072,GB877808072,VAT format
+Customer,256,HOL008,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,258,HOL009,TEL,Phone No.,0113 496 0773,+441134960773,International phone format
+Customer,258,HOL009,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,258,HOL009,CREDIT_LIM,Credit Limit (LCY),10000.00,8650.00,Converted from EUR at cut-off rate
+Customer,259,ILK001,TEL,Phone No.,01632 960016,+441632960016,International phone format
+Customer,259,ILK001,EMAIL,E-Mail,finance@ilkleypackaging.example ,finance@ilkleypackaging.example,E-mail clean-up
+Customer,260,ILK002,ADDR1,Address,19 Commercial Road  ,19 Commercial Road,Trim spaces
+Customer,260,ILK002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,260,ILK002,TEL,Phone No.,01632 960707,+441632960707,International phone format
+Customer,261,ILK003,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,261,ILK003,TEL,Phone No.,01614960490,+441614960490,International phone format
+Customer,262,ILK004,POSTCODE,Post Code,G52GD,G5 2GD,Postcode format
+Customer,262,ILK004,TEL,Phone No.,(0141) 496 0973,+441414960973,International phone format
+Customer,263,ILK005,CUST_NAME,Name, Ilkley & Hawksworth Timber Group Ltd,Ilkley & Hawksworth Timber Group Ltd,Trim spaces
+Customer,263,ILK005,TEL,Phone No.,(0115) 496 0250,+441154960250,International phone format
+Customer,264,ILK006,TEL,Phone No.,01632 960937,+441632960937,International phone format
+Customer,264,ILK006,TERMS,Payment Terms Code,Net 30,30 DAYS,Payment terms map
+Customer,265,ILK007,TEL,Phone No.,+44 114 496 0759,+441144960759,International phone format
+Customer,266,ILK008,TEL,Phone No.,01134960282,+441134960282,International phone format
+Customer,266,ILK008,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,267,IMP001,TEL,Phone No.,01 99 00 11 87,+33199001187,International phone format
+Customer,267,IMP001,CREDIT_LIM,Credit Limit (LCY),,0.00,Converted from EUR at cut-off rate
+Customer,268,IMP002,TEL,Phone No.,01 99 00 89 39,+33199008939,International phone format
+Customer,268,IMP002,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,268,IMP002,CREDIT_LIM,Credit Limit (LCY),15000.00,12975.00,Converted from EUR at cut-off rate
+Customer,269,IMP003,TEL,Phone No.,01 99 00 17 45,+33199001745,International phone format
+Customer,269,IMP003,CREDIT_LIM,Credit Limit (LCY),15000.00,12975.00,Converted from EUR at cut-off rate
+Customer,269,IMP003,CURRENCY,Currency Code,,EUR,Currency from country
+Customer,270,IMP004,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,270,IMP004,TEL,Phone No.,02 99 00 76 98,+33299007698,International phone format
+Customer,270,IMP004,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,270,IMP004,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,271,IMP005,POSTCODE,Post Code,1000,01000,Postcode format
+Customer,271,IMP005,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,271,IMP005,TEL,Phone No.,05 99 00 98 22,+33599009822,International phone format
+Customer,271,IMP005,CREDIT_LIM,Credit Limit (LCY),25000.00,21625.00,Converted from EUR at cut-off rate
+Customer,272,IMP006,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,272,IMP006,TEL,Phone No.,05 99 00 13 85,+33599001385,International phone format
+Customer,272,IMP006,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,272,IMP006,CREDIT_LIM,Credit Limit (LCY),10000,8650.00,Converted from EUR at cut-off rate
+Customer,273,IMP007,TEL,Phone No.,04 99 00 58 78,+33499005878,International phone format
+Customer,273,IMP007,CREDIT_LIM,Credit Limit (LCY),5000,4325.00,Converted from EUR at cut-off rate
+Customer,274,IMP008,POSTCODE,Post Code,1000,01000,Postcode format
+Customer,274,IMP008,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,274,IMP008,TEL,Phone No.,02 99 00 19 72,+33299001972,International phone format
+Customer,274,IMP008,CREDIT_LIM,Credit Limit (LCY),50000.00,43250.00,Converted from EUR at cut-off rate
+Customer,275,ISA001,COUNTRY,Country/Region Code,Germany,DE,Country map
+Customer,275,ISA001,TEL,Phone No.,030 23125 316,+493023125316,International phone format
+Customer,275,ISA001,CREDIT_LIM,Credit Limit (LCY),10000.00,8650.00,Converted from EUR at cut-off rate
+Customer,276,ISA002,COUNTRY,Country/Region Code,Germany,DE,Country map
+Customer,276,ISA002,TEL,Phone No.,030 23125 548,+493023125548,International phone format
+Customer,276,ISA002,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,279,KES001,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,279,KES001,TEL,Phone No.,0113 496 0844,+441134960844,International phone format
+Customer,279,KES001,VAT_NO,VAT Registration No.,319548338,GB319548338,VAT format
+Customer,280,KES002,TEL,Phone No.,0113 496 0507,+441134960507,International phone format
+Customer,281,KES003,POSTCODE,Post Code,TBC,,Postcode format
+Customer,281,KES003,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,281,KES003,TEL,Phone No.,01214960354,+441214960354,International phone format
+Customer,281,KES003,VAT_NO,VAT Registration No.,none,,VAT format
+Customer,281,KES003,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,282,KES004,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,282,KES004,TEL,Phone No.,02079460577,+442079460577,International phone format
+Customer,282,KES004,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,283,KES005,TEL,Phone No.,02079460166,+442079460166,International phone format
+Customer,284,KES006,TEL,Phone No.,0191 498 0026,+441914980026,International phone format
+Customer,284,KES006,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,285,KES007,TEL,Phone No.,0113 496 0291,+441134960291,International phone format
+Customer,285,KES007,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,286,KES008,POSTCODE,Post Code,se17 4sl,SE17 4SL,Postcode format
+Customer,286,KES008,TEL,Phone No.,(020) 7946 0372,+442079460372,International phone format
+Customer,287,KES009,TEL,Phone No.,0161 496 0328,+441614960328,International phone format
+Customer,287,KES009,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,288,KIR001,POSTCODE,Post Code,B23  4UU,B23 4UU,Postcode format
+Customer,288,KIR001,TEL,Phone No.,0121 496 0143,+441214960143,International phone format
+Customer,288,KIR001,TERMS,Payment Terms Code,14D,14 DAYS,Payment terms map
+Customer,289,KIR002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,289,KIR002,TEL,Phone No.,TBC,,International phone format
+Customer,290,KIR003,TEL,Phone No.,+44 1632 960086,+441632960086,International phone format
+Customer,291,KIR004,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,291,KIR004,TEL,Phone No.,0117 496 0119,+441174960119,International phone format
+Customer,291,KIR004,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,292,KIR005,TEL,Phone No.,0114 496 0190,+441144960190,International phone format
+Customer,294,KIR007,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,294,KIR007,TEL,Phone No.,020 7946 0190,+442079460190,International phone format
+Customer,299,KIR011,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,299,KIR011,TEL,Phone No.,0113 496 0778,+441134960778,International phone format
+Customer,300,LAR001,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,300,LAR001,TEL,Phone No.,0115 496 0540,+441154960540,International phone format
+Customer,300,LAR001,VAT_NO,VAT Registration No.,N/A,,VAT format
+Customer,302,LAR003,TEL,Phone No.,01632 960584,+441632960584,International phone format
+Customer,302,LAR003,CREDIT_LIM,Credit Limit (LCY),1000,865.00,Converted from EUR at cut-off rate
+Customer,303,LAR004,POSTCODE,Post Code,G30  8LT,G30 8LT,Postcode format
+Customer,303,LAR004,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,303,LAR004,TEL,Phone No.,+44 141 496 0959,+441414960959,International phone format
+Customer,304,LAR005,TEL,Phone No.,01632 960479,+441632960479,International phone format
+Customer,304,LAR005,EMAIL,E-Mail,purchasing.larkfieldplastics.example,,E-mail clean-up
+Customer,305,LAR006,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,305,LAR006,TEL,Phone No.,+44 113 496 0448,+441134960448,International phone format
+Customer,305,LAR006,EMAIL,E-Mail, sales@larkfieldfabrications.example,sales@larkfieldfabrications.example,E-mail clean-up
+Customer,306,LAR007,TEL,Phone No.,(01632) 960344,+441632960344,International phone format
+Customer,306,LAR007,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,308,LAR009,TEL,Phone No.,01632960840,+441632960840,International phone format
+Customer,308,LAR009,VAT_NO,VAT Registration No.,GB41628,,VAT format
+Customer,309,LAR010,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,309,LAR010,TEL,Phone No.,0141 496 0539,+441414960539,International phone format
+Customer,309,LAR010,VAT_NO,VAT Registration No.,N/A,,VAT format
+Customer,310,LAR011,TEL,Phone No.,01632 960890,+441632960890,International phone format
+Customer,311,LAR012,TEL,Phone No.,(0115) 496 0833,+441154960833,International phone format
+Customer,311,LAR012,TERMS,Payment Terms Code,CASH,COD,Payment terms map
+Customer,312,LAR013,TEL,Phone No.,+44 113 496 0042,+441134960042,International phone format
+Customer,313,LAR014,TEL,Phone No.,+44 113 496 0032,+441134960032,International phone format
+Customer,314,LAR015,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,314,LAR015,TEL,Phone No.,01632 960585,+441632960585,International phone format
+Customer,314,LAR015,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,314,LAR015,CREDIT_LIM,Credit Limit (LCY),,0.00,Numeric credit limit
+Customer,318,LEC001,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,318,LEC001,TEL,Phone No.,02 99 00 91 76,+33299009176,International phone format
+Customer,318,LEC001,CREDIT_LIM,Credit Limit (LCY),10000,8650.00,Converted from EUR at cut-off rate
+Customer,319,LEC002,TEL,Phone No.,01 99 00 73 12,+33199007312,International phone format
+Customer,319,LEC002,CREDIT_LIM,Credit Limit (LCY),TBC,0.00,Converted from EUR at cut-off rate
+Customer,321,LEC004,TEL,Phone No.,05 99 00 91 10,+33599009110,International phone format
+Customer,321,LEC004,CREDIT_LIM,Credit Limit (LCY),15000,12975.00,Converted from EUR at cut-off rate
+Customer,322,LEC005,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,322,LEC005,TEL,Phone No.,05 99 00 17 17,+33599001717,International phone format
+Customer,322,LEC005,CREDIT_LIM,Credit Limit (LCY),50000.00,43250.00,Converted from EUR at cut-off rate
+Customer,323,LEC006,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,323,LEC006,TEL,Phone No.,05 99 00 78 31,+33599007831,International phone format
+Customer,323,LEC006,CREDIT_LIM,Credit Limit (LCY),10000,8650.00,Converted from EUR at cut-off rate
+Customer,324,LEC007,TEL,Phone No.,03 99 00 87 94,+33399008794,International phone format
+Customer,324,LEC007,CREDIT_LIM,Credit Limit (LCY),,0.00,Converted from EUR at cut-off rate
+Customer,325,LEE001,TOWN,City, Galway,Galway,Trim spaces
+Customer,325,LEE001,COUNTRY,Country/Region Code,Ireland,IE,Country map
+Customer,325,LEE001,TEL,Phone No.,01 555 8279,+35315558279,International phone format
+Customer,325,LEE001,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,326,LEE002,TEL,Phone No.,01 555 2447,+35315552447,International phone format
+Customer,326,LEE002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,326,LEE002,CREDIT_LIM,Credit Limit (LCY),10000.00,8650.00,Converted from EUR at cut-off rate
+Customer,327,LEE003,TEL,Phone No.,01 555 5539,+35315555539,International phone format
+Customer,327,LEE003,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,327,LEE003,CREDIT_LIM,Credit Limit (LCY),5000,4325.00,Converted from EUR at cut-off rate
+Customer,328,LEE004,TEL,Phone No.,01 555 3301,+35315553301,International phone format
+Customer,328,LEE004,CREDIT_LIM,Credit Limit (LCY),10000.00,8650.00,Converted from EUR at cut-off rate
+Customer,328,LEE004,CURRENCY,Currency Code,,EUR,Currency from country
+Customer,329,LIN001,POSTCODE,Post Code,NE178XY,NE17 8XY,Postcode format
+Customer,329,LIN001,TEL,Phone No.,01914980885,+441914980885,International phone format
+Customer,330,LIN002,CUST_NAME,Name,Linden  Hydraulics Ltd,Linden Hydraulics Ltd,Trim spaces
+Customer,330,LIN002,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,330,LIN002,TEL,Phone No.,0115 496 0672,+441154960672,International phone format
+Customer,330,LIN002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,331,LIN003,TEL,Phone No.,01134,,International phone format
+Customer,331,LIN003,CREDIT_LIM,Credit Limit (LCY),TBC,0.00,Numeric credit limit
+Customer,332,LIN004,TOWN,City, London,London,Trim spaces
+Customer,332,LIN004,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,332,LIN004,TEL,Phone No.,020 7946 0672,+442079460672,International phone format
+Customer,332,LIN004,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,333,LIN005,TEL,Phone No.,01632 960766,+441632960766,International phone format
+Customer,334,LIN006,TOWN,City,Wakefield  ,Wakefield,Trim spaces
+Customer,334,LIN006,TEL,Phone No.,0,,International phone format
+Customer,334,LIN006,VAT_NO,VAT Registration No.,GB 466 2459 25,GB466245925,VAT format
+Customer,336,LIN008,TEL,Phone No.,01632 960369,+441632960369,International phone format
+Customer,336,LIN008,VAT_NO,VAT Registration No.,TBC,,VAT format
+Customer,336,LIN008,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,338,MAI001,COUNTRY,Country/Region Code,Germany,DE,Country map
+Customer,338,MAI001,TEL,Phone No.,030 23125 026,+493023125026,International phone format
+Customer,338,MAI001,CREDIT_LIM,Credit Limit (LCY),50000,43250.00,Converted from EUR at cut-off rate
+Customer,340,MAR001,POSTCODE,Post Code,ls14 3qs,LS14 3QS,Postcode format
+Customer,340,MAR001,TEL,Phone No.,0113 496 0237,+441134960237,International phone format
+Customer,340,MAR001,VAT_NO,VAT Registration No.,-,,VAT format
+Customer,341,MAR002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,341,MAR002,TEL,Phone No.,0191 498 0336,+441914980336,International phone format
+Customer,341,MAR002,TERMS,Payment Terms Code,Net 30,30 DAYS,Payment terms map
+Customer,342,MAR003,TEL,Phone No.,01134,,International phone format
+Customer,342,MAR003,CREDIT_LIM,Credit Limit (LCY),,0.00,Numeric credit limit
+Customer,343,MAR004,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,343,MAR004,TEL,Phone No.,0114 496 0461,+441144960461,International phone format
+Customer,344,MAR005,TEL,Phone No.,01914980193,+441914980193,International phone format
+Customer,345,MAR006,POSTCODE,Post Code,de1 6sr,DE1 6SR,Postcode format
+Customer,345,MAR006,TEL,Phone No.,+44 1632 960344,+441632960344,International phone format
+Customer,345,MAR006,CREDIT_LIM,Credit Limit (LCY),15000,12975.00,Converted from EUR at cut-off rate
+Customer,347,MAR008,CUST_NAME,Name,Marsden Logistics Ltd  ,Marsden Logistics Ltd,Trim spaces
+Customer,347,MAR008,TEL,Phone No.,0117 496 0791,+441174960791,International phone format
+Customer,348,MAR009,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,348,MAR009,TEL,Phone No.,0121 496 0764,+441214960764,International phone format
+Customer,348,MAR009,EMAIL,E-Mail,sam.khan@,,E-mail clean-up
+Customer,348,MAR009,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,349,MAR010,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,349,MAR010,TEL,Phone No.,01632960681,+441632960681,International phone format
+Customer,350,MAR011,COUNTRY,Country/Region Code,U.K.,GB,Country map
+Customer,350,MAR011,TEL,Phone No.,01632 960243,+441632960243,International phone format
+Customer,350,MAR011,TERMS,Payment Terms Code,14D,14 DAYS,Payment terms map
+Customer,351,MEA001,TEL,Phone No.,01632 960080,+441632960080,International phone format
+Customer,351,MEA001,CREDIT_LIM,Credit Limit (LCY),,0.00,Numeric credit limit
+Customer,353,MEA003,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,353,MEA003,TEL,Phone No.,(01632) 960765,+441632960765,International phone format
+Customer,354,MEA004,TEL,Phone No.,01174960291,+441174960291,International phone format
+Customer,355,MEA005,TEL,Phone No.,0113 496 0615,+441134960615,International phone format
+Customer,355,MEA005,TERMS,Payment Terms Code,CASH,COD,Payment terms map
+Customer,356,MEA006,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,356,MEA006,TEL,Phone No.,0115 496 0916,+441154960916,International phone format
+Customer,356,MEA006,TERMS,Payment Terms Code,Net 30,30 DAYS,Payment terms map
+Customer,357,MEA007,TEL,Phone No.,01632 960991,+441632960991,International phone format
+Customer,357,MEA007,VAT_NO,VAT Registration No.,GB 528 9333 20,GB528933320,VAT format
+Customer,358,MEA008,COUNTRY,Country/Region Code,U.K.,GB,Country map
+Customer,358,MEA008,TEL,Phone No.,01632 960092,+441632960092,International phone format
+Customer,358,MEA008,EMAIL,E-Mail,INFO@MEANWOODMILLBANKFABRIC.EXAMPLE,info@meanwoodmillbankfabric.example,E-mail clean-up
+Customer,359,MEA009,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,359,MEA009,TEL,Phone No.,(0117) 496 0721,+441174960721,International phone format
+Customer,360,MEN001,CUST_NAME,Name, Menuiserie de l'Ain SA,Menuiserie de l'Ain SA,Trim spaces
+Customer,360,MEN001,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,360,MEN001,TEL,Phone No.,05 99 00 78 27,+33599007827,International phone format
+Customer,360,MEN001,CREDIT_LIM,Credit Limit (LCY),25000,21625.00,Converted from EUR at cut-off rate
+Customer,362,MEN003,TEL,Phone No.,04 99 00 31 71,+33499003171,International phone format
+Customer,362,MEN003,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,362,MEN003,CREDIT_LIM,Credit Limit (LCY),2500,2162.50,Converted from EUR at cut-off rate
+Customer,363,MEN004,TEL,Phone No.,02 99 00 25 51,+33299002551,International phone format
+Customer,363,MEN004,CREDIT_LIM,Credit Limit (LCY),2500.00,2162.50,Converted from EUR at cut-off rate
+Customer,364,MEN005,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,364,MEN005,TEL,Phone No.,02 99 00 43 79,+33299004379,International phone format
+Customer,364,MEN005,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,366,MIL001,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,366,MIL001,TEL,Phone No.,020 7946 0513,+442079460513,International phone format
+Customer,367,MIL002,TEL,Phone No.,0121 496 0223,+441214960223,International phone format
+Customer,368,MIL003,CUST_NAME,Name,Millbank  Textiles Ltd,Millbank Textiles Ltd,Trim spaces
+Customer,368,MIL003,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,368,MIL003,TEL,Phone No.,TBC,,International phone format
+Customer,369,MIL004,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,369,MIL004,TEL,Phone No.,n/a,,International phone format
+Customer,369,MIL004,VAT_NO,VAT Registration No.,GB 723 6038 51,GB723603851,VAT format
+Customer,370,MIL005,TEL,Phone No.,+44 121 496 0335,+441214960335,International phone format
+Customer,370,MIL005,VAT_NO,VAT Registration No.,GB 839 2335 14,GB839233514,VAT format
+Customer,370,MIL005,TERMS,Payment Terms Code,14D,14 DAYS,Payment terms map
+Customer,371,MIL006,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,371,MIL006,TEL,Phone No.,01632960952,+441632960952,International phone format
+Customer,371,MIL006,EMAIL,E-Mail,sales@millbankplastics.example ,sales@millbankplastics.example,E-mail clean-up
+Customer,371,MIL006,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,372,MTA001,POSTCODE,Post Code,2000,02000,Postcode format
+Customer,372,MTA001,TEL,Phone No.,04 99 00 61 28,+33499006128,International phone format
+Customer,372,MTA001,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,372,MTA001,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,373,MTA002,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,373,MTA002,TEL,Phone No.,02 99 00 65 59,+33299006559,International phone format
+Customer,373,MTA002,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,374,MTA003,TEL,Phone No.,01 99 00 65 17,+33199006517,International phone format
+Customer,374,MTA003,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,374,MTA003,CREDIT_LIM,Credit Limit (LCY),10000,8650.00,Converted from EUR at cut-off rate
+Customer,375,MTA004,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,375,MTA004,TEL,Phone No.,01 99 00 88 11,+33199008811,International phone format
+Customer,375,MTA004,CREDIT_LIM,Credit Limit (LCY),50000,43250.00,Converted from EUR at cut-off rate
+Customer,377,MTA006,POSTCODE,Post Code,2000,02000,Postcode format
+Customer,377,MTA006,TEL,Phone No.,02 99 00 38 40,+33299003840,International phone format
+Customer,377,MTA006,CREDIT_LIM,Credit Limit (LCY),10000,8650.00,Converted from EUR at cut-off rate
+Customer,378,MTA007,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,378,MTA007,TEL,Phone No.,01 99 00 36 61,+33199003661,International phone format
+Customer,378,MTA007,CREDIT_LIM,Credit Limit (LCY),50000.00,43250.00,Converted from EUR at cut-off rate
+Customer,380,NOR001,POSTCODE,Post Code,S27  2EX,S27 2EX,Postcode format
+Customer,380,NOR001,COUNTRY,Country/Region Code,U.K.,GB,Country map
+Customer,380,NOR001,TEL,Phone No.,0114 496 0061,+441144960061,International phone format
+Customer,381,NOR002,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,381,NOR002,TEL,Phone No.,0115 496 0511,+441154960511,International phone format
+Customer,382,NOR003,TEL,Phone No.,030 23125 101,+493023125101,International phone format
+Customer,382,NOR003,CREDIT_LIM,Credit Limit (LCY),15000.00,12975.00,Converted from EUR at cut-off rate
+Customer,383,NOR004,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,383,NOR004,TEL,Phone No.,01134960327,+441134960327,International phone format
+Customer,383,NOR004,EMAIL,E-Mail,finance@,,E-mail clean-up
+Customer,383,NOR004,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,384,NOR005,ADDR1,Address, Unit 6,Unit 6,Trim spaces
+Customer,384,NOR005,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,384,NOR005,TEL,Phone No.,0113 496 0683,+441134960683,International phone format
+Customer,385,NOR006,COUNTRY,Country/Region Code,Germany,DE,Country map
+Customer,385,NOR006,TEL,Phone No.,030 23125 246,+493023125246,International phone format
+Customer,385,NOR006,CREDIT_LIM,Credit Limit (LCY),25000,21625.00,Converted from EUR at cut-off rate
+Customer,385,NOR006,CURRENCY,Currency Code,,EUR,Currency from country
+Customer,387,NOR008,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,387,NOR008,TEL,Phone No.,01632960337,+441632960337,International phone format
+Customer,387,NOR008,VAT_NO,VAT Registration No.,GB80411,,VAT format
+Customer,388,NOR009,TEL,Phone No.,020 7946 0785,+442079460785,International phone format
+Customer,388,NOR009,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,389,NOR010,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,389,NOR010,TEL,Phone No.,+44 1632 960212,+441632960212,International phone format
+Customer,390,OAK001,TEL,Phone No.,0115 496 0296,+441154960296,International phone format
+Customer,390,OAK001,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,391,OAK002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,391,OAK002,TEL,Phone No.,01914980953,+441914980953,International phone format
+Customer,391,OAK002,VAT_NO,VAT Registration No.,GB 773 2701 31,GB773270131,VAT format
+Customer,391,OAK002,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,392,OAK003,TEL,Phone No.,01632 960519,+441632960519,International phone format
+Customer,392,OAK003,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,394,OAK004,CUST_NAME,Name,Oakhurst  Catering Supplies Limited,Oakhurst Catering Supplies Limited,Trim spaces
+Customer,394,OAK004,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,394,OAK004,TEL,Phone No.,020 7946 0326,+442079460326,International phone format
+Customer,395,OAK005,TEL,Phone No.,01632960553,+441632960553,International phone format
+Customer,395,OAK005,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,396,OAK006,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,396,OAK006,TEL,Phone No.,01632 960860,+441632960860,International phone format
+Customer,396,OAK006,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,397,OAK007,CUST_NAME,Name,Oakhurst & Ridings Plastics Ltd  ,Oakhurst & Ridings Plastics Ltd,Trim spaces
+Customer,397,OAK007,TEL,Phone No.,0114 496 0797,+441144960797,International phone format
+Customer,397,OAK007,TERMS,Payment Terms Code,14D,14 DAYS,Payment terms map
+Customer,398,OAK008,TEL,Phone No.,020 7946 0148,+442079460148,International phone format
+Customer,400,OAK010,COUNTRY,Country/Region Code,U.K.,GB,Country map
+Customer,400,OAK010,TEL,Phone No.,(01632) 960136,+441632960136,International phone format
+Customer,400,OAK010,EMAIL,E-Mail,purchasing.oakhurstpackaging.example,,E-mail clean-up
+Customer,400,OAK010,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,401,OAK011,TEL,Phone No.,0117 496 0619,+441174960619,International phone format
+Customer,401,OAK011,VAT_NO,VAT Registration No.,813995792,GB813995792,VAT format
+Customer,402,OAK012,TEL,Phone No.,0141 496 0176,+441414960176,International phone format
+Customer,402,OAK012,VAT_NO,VAT Registration No.,GB75147,,VAT format
+Customer,402,OAK012,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,403,OAK013,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,403,OAK013,TEL,Phone No.,01144960570,+441144960570,International phone format
+Customer,403,OAK013,TERMS,Payment Terms Code,Net 30,30 DAYS,Payment terms map
+Customer,404,OTL001,TEL,Phone No.,0,,International phone format
+Customer,404,OTL001,TERMS,Payment Terms Code,CASH,COD,Payment terms map
+Customer,405,OTL002,TEL,Phone No.,(020) 7946 0368,+442079460368,International phone format
+Customer,405,OTL002,EMAIL,E-Mail,finance@otleyfasteners.example.,,E-mail clean-up
+Customer,406,OTL003,POSTCODE,Post Code,ng6 5es,NG6 5ES,Postcode format
+Customer,406,OTL003,TEL,Phone No.,+44 115 496 0178,+441154960178,International phone format
+Customer,407,OTL004,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,407,OTL004,TEL,Phone No.,0113 496 0364,+441134960364,International phone format
+Customer,407,OTL004,VAT_NO,VAT Registration No.,none,,VAT format
+Customer,407,OTL004,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,408,OTL005,TEL,Phone No.,01632 960414,+441632960414,International phone format
+Customer,408,OTL005,VAT_NO,VAT Registration No.,GB 179 3750 25,GB179375025,VAT format
+Customer,409,OTL006,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,409,OTL006,TEL,Phone No.,(01632) 960399,+441632960399,International phone format
+Customer,409,OTL006,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,409,OTL006,CREDIT_LIM,Credit Limit (LCY),,0.00,Numeric credit limit
+Customer,410,OTL007,TEL,Phone No.,0113 496 0609,+441134960609,International phone format
+Customer,410,OTL007,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,411,OTL008,ADDR1,Address, Unit 26,Unit 26,Trim spaces
+Customer,411,OTL008,TEL,Phone No.,01632 960054,+441632960054,International phone format
+Customer,412,OTL009,TEL,Phone No.,+44 113 496 0929,+441134960929,International phone format
+Customer,412,OTL009,EMAIL,E-Mail, sales@otleysaltairehydraulic.example,sales@otleysaltairehydraulic.example,E-mail clean-up
+Customer,414,OTL011,POSTCODE,Post Code,M201HS,M20 1HS,Postcode format
+Customer,414,OTL011,TEL,Phone No.,(0161) 496 0025,+441614960025,International phone format
+Customer,414,OTL011,VAT_NO,VAT Registration No.,085104875,GB085104875,VAT format
+Customer,415,OTL012,TEL,Phone No.,0113 496 0909,+441134960909,International phone format
+Customer,415,OTL012,EMAIL,E-Mail,LUCY.DIXON@OTLEYCATERINGSUPPLIES.EXAMPLE,lucy.dixon@otleycateringsupplies.example,E-mail clean-up
+Customer,416,PEN001,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,416,PEN001,TEL,Phone No.,01174960349,+441174960349,International phone format
+Customer,416,PEN001,VAT_NO,VAT Registration No.,-,,VAT format
+Customer,417,PEN002,TEL,Phone No.,+44 1632 960220,+441632960220,International phone format
+Customer,417,PEN002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,418,PEN003,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,418,PEN003,TEL,Phone No.,01214960489,+441214960489,International phone format
+Customer,418,PEN003,TERMS,Payment Terms Code,14D,14 DAYS,Payment terms map
+Customer,420,PEN005,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,420,PEN005,TEL,Phone No.,01214960209,+441214960209,International phone format
+Customer,421,PEN006,TEL,Phone No.,01134960940,+441134960940,International phone format
+Customer,421,PEN006,VAT_NO,VAT Registration No.,GB58523,,VAT format
+Customer,421,PEN006,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,422,PEN007,POSTCODE,Post Code,YO158XE,YO15 8XE,Postcode format
+Customer,422,PEN007,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,422,PEN007,TEL,Phone No.,01632 960650,+441632960650,International phone format
+Customer,423,PIC001,TEL,Phone No.,020 7946 0595,+442079460595,International phone format
+Customer,425,PIC003,TEL,Phone No.,01614960431,+441614960431,International phone format
+Customer,426,PIC004,TEL,Phone No.,0191 498 0286,+441914980286,International phone format
+Customer,426,PIC004,VAT_NO,VAT Registration No.,258323455,GB258323455,VAT format
+Customer,427,PIC005,POSTCODE,Post Code,BD121LD,BD12 1LD,Postcode format
+Customer,427,PIC005,TEL,Phone No.,01632960373,+441632960373,International phone format
+Customer,428,PIC006,TEL,Phone No.,0141 496 0734,+441414960734,International phone format
+Customer,429,PIC007,TEL,Phone No.,0161 496 0429,+441614960429,International phone format
+Customer,430,PIC008,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,430,PIC008,TEL,Phone No.,01614960789,+441614960789,International phone format
+Customer,430,PIC008,VAT_NO,VAT Registration No.,976341786,GB976341786,VAT format
+Customer,430,PIC008,CREDIT_LIM,Credit Limit (LCY),,0.00,Numeric credit limit
+Customer,431,PIC009,TEL,Phone No.,0161 496 0367,+441614960367,International phone format
+Customer,431,PIC009,EMAIL,E-Mail,SALES@PICKERINGPRECISION.EXAMPLE,sales@pickeringprecision.example,E-mail clean-up
+Customer,431,PIC009,VAT_NO,VAT Registration No.,TBC,,VAT format
+Customer,432,PIC010,TEL,Phone No.,01914980071,+441914980071,International phone format
+Customer,432,PIC010,EMAIL,E-Mail,FINANCE@PICKERINGHALTONFASTENE.EXAMPLE,finance@pickeringhaltonfastene.example,E-mail clean-up
+Customer,433,PLA001,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,433,PLA001,TEL,Phone No.,02 99 00 20 95,+33299002095,International phone format
+Customer,433,PLA001,CREDIT_LIM,Credit Limit (LCY),2500,2162.50,Converted from EUR at cut-off rate
+Customer,434,PLA002,TEL,Phone No.,02 99 00 78 72,+33299007872,International phone format
+Customer,434,PLA002,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,434,PLA002,CREDIT_LIM,Credit Limit (LCY),10000.00,8650.00,Converted from EUR at cut-off rate
+Customer,436,PLA004,POSTCODE,Post Code,6000,06000,Postcode format
+Customer,436,PLA004,TEL,Phone No.,04 99 00 12 89,+33499001289,International phone format
+Customer,436,PLA004,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,437,PLA005,POSTCODE,Post Code,2000,02000,Postcode format
+Customer,437,PLA005,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,437,PLA005,TEL,Phone No.,02 99 00 64 41,+33299006441,International phone format
+Customer,437,PLA005,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,437,PLA005,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,440,QUI003,TEL,Phone No.,02 99 00 35 57,+33299003557,International phone format
+Customer,440,QUI003,CREDIT_LIM,Credit Limit (LCY),5000,4325.00,Converted from EUR at cut-off rate
+Customer,441,QUI004,TEL,Phone No.,01 99 00 72 41,+33199007241,International phone format
+Customer,441,QUI004,CREDIT_LIM,Credit Limit (LCY),15000.00,12975.00,Converted from EUR at cut-off rate
+Customer,442,QUI005,POSTCODE,Post Code,2000,02000,Postcode format
+Customer,442,QUI005,TEL,Phone No.,02 99 00 38 75,+33299003875,International phone format
+Customer,442,QUI005,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,443,QUI006,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,443,QUI006,TEL,Phone No.,02 99 00 50 54,+33299005054,International phone format
+Customer,443,QUI006,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,443,QUI006,CREDIT_LIM,Credit Limit (LCY),25000,21625.00,Converted from EUR at cut-off rate
+Customer,444,RAV001,TEL,Phone No.,0113 496 0756,+441134960756,International phone format
+Customer,444,RAV001,VAT_NO,VAT Registration No.,GB 530 5922 62,GB530592262,VAT format
+Customer,444,RAV001,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,445,RAV002,TEL,Phone No.,01632960852,+441632960852,International phone format
+Customer,445,RAV002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,446,RAV003,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,446,RAV003,TEL,Phone No.,020 7946 0424,+442079460424,International phone format
+Customer,446,RAV003,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,447,RAV004,CUST_NAME,Name,Ravensworth Print Ltd  ,Ravensworth Print Ltd,Trim spaces
+Customer,447,RAV004,TEL,Phone No.,0117 496 0116,+441174960116,International phone format
+Customer,447,RAV004,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,448,RAV005,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,448,RAV005,TEL,Phone No.,01144960750,+441144960750,International phone format
+Customer,448,RAV005,VAT_NO,VAT Registration No.,080049095,GB080049095,VAT format
+Customer,448,RAV005,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,449,RAV006,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,449,RAV006,TEL,Phone No.,01144960916,+441144960916,International phone format
+Customer,450,RHE001,COUNTRY,Country/Region Code,Deutschland,DE,Country map
+Customer,450,RHE001,TEL,Phone No.,030 23125 086,+493023125086,International phone format
+Customer,450,RHE001,CREDIT_LIM,Credit Limit (LCY),15000.00,12975.00,Converted from EUR at cut-off rate
+Customer,451,RHE002,TEL,Phone No.,030 23125 322,+493023125322,International phone format
+Customer,451,RHE002,CREDIT_LIM,Credit Limit (LCY),5000,4325.00,Converted from EUR at cut-off rate
+Customer,452,RID001,POSTCODE,Post Code,TBC,,Postcode format
+Customer,452,RID001,TEL,Phone No.,01632 960146,+441632960146,International phone format
+Customer,452,RID001,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,453,RID002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,453,RID002,TEL,Phone No.,01632 960123,+441632960123,International phone format
+Customer,453,RID002,VAT_NO,VAT Registration No.,GB 660 6702 42,GB660670242,VAT format
+Customer,453,RID002,CREDIT_LIM,Credit Limit (LCY),,0.00,Numeric credit limit
+Customer,454,RID003,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,454,RID003,TEL,Phone No.,01414960717,+441414960717,International phone format
+Customer,454,RID003,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,455,RID004,ADDR1,Address,50  Station Road,50 Station Road,Trim spaces
+Customer,455,RID004,TEL,Phone No.,0141 496 0937,+441414960937,International phone format
+Customer,455,RID004,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,457,RID006,POSTCODE,Post Code,b22 4zs,B22 4ZS,Postcode format
+Customer,457,RID006,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,457,RID006,TEL,Phone No.,0121 496 0131,+441214960131,International phone format
+Customer,458,RID007,TEL,Phone No.,n/a,,International phone format
+Customer,458,RID007,EMAIL,E-Mail,purchasing@ridingsnorthfieldsigns.example.,,E-mail clean-up
+Customer,459,ROW001,TEL,Phone No.,0191 498 0299,+441914980299,International phone format
+Customer,459,ROW001,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,460,ROW002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,460,ROW002,TEL,Phone No.,0114 496 0246,+441144960246,International phone format
+Customer,461,ROW003,TEL,Phone No.,0121 496 0829,+441214960829,International phone format
+Customer,464,ROW006,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,464,ROW006,TEL,Phone No.,0191 498 0922,+441914980922,International phone format
+Customer,465,ROW007,TEL,Phone No.,+44 141 496 0628,+441414960628,International phone format
+Customer,466,ROW008,TEL,Phone No.,(01632) 960399,+441632960399,International phone format
+Customer,466,ROW008,VAT_NO,VAT Registration No.,131233325,GB131233325,VAT format
+Customer,466,ROW008,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,467,ROW009,TEL,Phone No.,01632960729,+441632960729,International phone format
+Customer,469,ROW011,TEL,Phone No.,+44 113 496 0602,+441134960602,International phone format
+Customer,469,ROW011,EMAIL,E-Mail,n/a,,E-mail clean-up
+Customer,469,ROW011,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,469,ROW011,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,471,ROW013,ADDR1,Address, 171 Canal Wharf,171 Canal Wharf,Trim spaces
+Customer,471,ROW013,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,471,ROW013,TEL,Phone No.,01134,,International phone format
+Customer,471,ROW013,TERMS,Payment Terms Code,CASH,COD,Payment terms map
+Customer,473,SAL001,TEL,Phone No.,02079460212,+442079460212,International phone format
+Customer,473,SAL001,VAT_NO,VAT Registration No.,GB 796 3573 74,GB796357374,VAT format
+Customer,474,SAL002,TEL,Phone No.,01134960700,+441134960700,International phone format
+Customer,474,SAL002,TERMS,Payment Terms Code,14D,14 DAYS,Payment terms map
+Customer,475,SAL003,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,475,SAL003,TEL,Phone No.,0113 496 0316,+441134960316,International phone format
+Customer,476,SAL004,TEL,Phone No.,01632 960475,+441632960475,International phone format
+Customer,477,SAL005,TEL,Phone No.,01632960681,+441632960681,International phone format
+Customer,477,SAL005,EMAIL,E-Mail, finance@saltaireprecision.example,finance@saltaireprecision.example,E-mail clean-up
+Customer,477,SAL005,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,478,SAL006,COUNTRY,Country/Region Code,U.K.,GB,Country map
+Customer,478,SAL006,TEL,Phone No.,02079460411,+442079460411,International phone format
+Customer,478,SAL006,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,480,SAL008,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,480,SAL008,TEL,Phone No.,01632 960655,+441632960655,International phone format
+Customer,482,SAL010,TEL,Phone No.,020 7946 0829,+442079460829,International phone format
+Customer,482,SAL010,VAT_NO,VAT Registration No.,GB 026 6985 44,GB026698544,VAT format
+Customer,482,SAL010,CREDIT_LIM,Credit Limit (LCY),50000.00,43250.00,Converted from EUR at cut-off rate
+Customer,483,SAL011,TEL,Phone No.,01632 960137,+441632960137,International phone format
+Customer,483,SAL011,EMAIL,E-Mail,alex.patel@@saltaireofficesupplies.example,,E-mail clean-up
+Customer,484,SAL012,TEL,Phone No.,020 7946 0205,+442079460205,International phone format
+Customer,484,SAL012,TERMS,Payment Terms Code,14D,14 DAYS,Payment terms map
+Customer,485,SAN001,TEL,Phone No.,(01632) 960601,+441632960601,International phone format
+Customer,485,SAN001,VAT_NO,VAT Registration No.,GB 021 0314 54,GB021031454,VAT format
+Customer,485,SAN001,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,486,SAN002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,486,SAN002,TEL,Phone No.,01632 960406,+441632960406,International phone format
+Customer,488,SAN004,TEL,Phone No.,0141 496 0993,+441414960993,International phone format
+Customer,490,SHA002,COUNTRY,Country/Region Code,Ireland,IE,Country map
+Customer,490,SHA002,TEL,Phone No.,01 555 7570,+35315557570,International phone format
+Customer,490,SHA002,EMAIL,E-Mail,aisha.hughes martin@shannonfasteners.example,,E-mail clean-up
+Customer,490,SHA002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,490,SHA002,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,491,SKE001,POSTCODE,Post Code,NG13HZ,NG1 3HZ,Postcode format
+Customer,491,SKE001,TEL,Phone No.,01154960690,+441154960690,International phone format
+Customer,491,SKE001,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,492,SKE002,POSTCODE,Post Code,TBC,,Postcode format
+Customer,492,SKE002,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,492,SKE002,TEL,Phone No.,020 7946 0934,+442079460934,International phone format
+Customer,492,SKE002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,493,SKE003,CUST_NAME,Name, Skelton Plastics LLP,Skelton Plastics LLP,Trim spaces
+Customer,493,SKE003,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,493,SKE003,TEL,Phone No.,(0161) 496 0191,+441614960191,International phone format
+Customer,494,SKE004,TEL,Phone No.,01632 960106,+441632960106,International phone format
+Customer,494,SKE004,CREDIT_LIM,Credit Limit (LCY),,0.00,Numeric credit limit
+Customer,495,SKE005,CUST_NAME,Name,Skelton & Kirkgate Hydraulics Limited  ,Skelton & Kirkgate Hydraulics Limited,Trim spaces
+Customer,495,SKE005,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,495,SKE005,TEL,Phone No.,(01632) 960041,+441632960041,International phone format
+Customer,495,SKE005,VAT_NO,VAT Registration No.,806730047,GB806730047,VAT format
+Customer,495,SKE005,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,496,SKE006,TEL,Phone No.,020 7946 0947,+442079460947,International phone format
+Customer,496,SKE006,EMAIL,E-Mail, accounts@skeltonsigns.example,accounts@skeltonsigns.example,E-mail clean-up
+Customer,497,SKE007,TEL,Phone No.,01632960571,+441632960571,International phone format
+Customer,497,SKE007,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,498,SKE008,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,498,SKE008,TEL,Phone No.,0191 498 0669,+441914980669,International phone format
+Customer,499,SLA001,COUNTRY,Country/Region Code,Ireland,IE,Country map
+Customer,499,SLA001,TEL,Phone No.,01 555 3995,+35315553995,International phone format
+Customer,499,SLA001,CREDIT_LIM,Credit Limit (LCY),2500,2162.50,Converted from EUR at cut-off rate
+Customer,500,SPR001,TEL,Phone No.,030 23125 477,+493023125477,International phone format
+Customer,500,SPR001,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,501,SPR002,COUNTRY,Country/Region Code,Germany,DE,Country map
+Customer,501,SPR002,TEL,Phone No.,030 23125 161,+493023125161,International phone format
+Customer,501,SPR002,CREDIT_LIM,Credit Limit (LCY),2500.00,2162.50,Converted from EUR at cut-off rate
+Customer,502,SPR003,COUNTRY,Country/Region Code,Germany,DE,Country map
+Customer,502,SPR003,TEL,Phone No.,030 23125 529,+493023125529,International phone format
+Customer,502,SPR003,CREDIT_LIM,Credit Limit (LCY),5000,4325.00,Converted from EUR at cut-off rate
+Customer,504,SUI001,TEL,Phone No.,01 555 9912,+35315559912,International phone format
+Customer,504,SUI001,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,504,SUI001,CREDIT_LIM,Credit Limit (LCY),TBC,0.00,Converted from EUR at cut-off rate
+Customer,505,SUI002,TEL,Phone No.,01 555 3343,+35315553343,International phone format
+Customer,505,SUI002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,505,SUI002,CREDIT_LIM,Credit Limit (LCY),25000.00,21625.00,Converted from EUR at cut-off rate
+Customer,506,SUI003,COUNTRY,Country/Region Code,Ireland,IE,Country map
+Customer,506,SUI003,TEL,Phone No.,01 555 1011,+35315551011,International phone format
+Customer,506,SUI003,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,507,TAN001,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,507,TAN001,TEL,Phone No.,+44 113 496 0431,+441134960431,International phone format
+Customer,508,TAN002,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,508,TAN002,TEL,Phone No.,01632 960322,+441632960322,International phone format
+Customer,508,TAN002,VAT_NO,VAT Registration No.,GB 073 1180 94,GB073118094,VAT format
+Customer,508,TAN002,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,509,TAN003,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,509,TAN003,TEL,Phone No.,01914980163,+441914980163,International phone format
+Customer,509,TAN003,EMAIL,E-Mail,ALEX.FOX@TANFIELDPRECISION.EXAMPLE,alex.fox@tanfieldprecision.example,E-mail clean-up
+Customer,510,TAN004,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,510,TAN004,TEL,Phone No.,01614960967,+441614960967,International phone format
+Customer,510,TAN004,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,511,TAN005,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,511,TAN005,TEL,Phone No.,(01632) 960580,+441632960580,International phone format
+Customer,512,TAN006,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,512,TAN006,TEL,Phone No.,+44 20 7946 0993,+442079460993,International phone format
+Customer,512,TAN006,EMAIL,E-Mail,PURCHASING@TANFIELDHYDRAULICS.EXAMPLE,purchasing@tanfieldhydraulics.example,E-mail clean-up
+Customer,514,TAN008,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,514,TAN008,TEL,Phone No.,01632 960142,+441632960142,International phone format
+Customer,515,TAN009,ADDR1,Address,63 Foundry Lane  ,63 Foundry Lane,Trim spaces
+Customer,515,TAN009,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,515,TAN009,TEL,Phone No.,01632 960561,+441632960561,International phone format
+Customer,515,TAN009,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,516,TAN010,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,516,TAN010,TEL,Phone No.,020 7946 0453,+442079460453,International phone format
+Customer,518,THO001,TEL,Phone No.,+44 113 496 0871,+441134960871,International phone format
+Customer,519,THO002,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,519,THO002,TEL,Phone No.,0121 496 0266,+441214960266,International phone format
+Customer,519,THO002,VAT_NO,VAT Registration No.,GB07637,,VAT format
+Customer,519,THO002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,520,THO003,TEL,Phone No.,0114 496 0960,+441144960960,International phone format
+Customer,520,THO003,TERMS,Payment Terms Code,14D,14 DAYS,Payment terms map
+Customer,521,THO004,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,521,THO004,TEL,Phone No.,+44 191 498 0479,+441914980479,International phone format
+Customer,521,THO004,CREDIT_LIM,Credit Limit (LCY),TBC,0.00,Numeric credit limit
+Customer,522,THO005,TEL,Phone No.,01134,,International phone format
+Customer,523,THO006,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,523,THO006,TEL,Phone No.,020 7946 0900,+442079460900,International phone format
+Customer,524,THO007,TEL,Phone No.,+44 141 496 0830,+441414960830,International phone format
+Customer,524,THO007,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,527,TRA001,TEL,Phone No.,01 99 00 61 42,+33199006142,International phone format
+Customer,527,TRA001,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,529,TRA003,TEL,Phone No.,03 99 00 83 31,+33399008331,International phone format
+Customer,529,TRA003,CREDIT_LIM,Credit Limit (LCY),25000.00,21625.00,Converted from EUR at cut-off rate
+Customer,530,TRA004,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,530,TRA004,TEL,Phone No.,02 99 00 97 14,+33299009714,International phone format
+Customer,530,TRA004,CREDIT_LIM,Credit Limit (LCY),,0.00,Converted from EUR at cut-off rate
+Customer,531,TRA005,TEL,Phone No.,01 99 00 28 44,+33199002844,International phone format
+Customer,531,TRA005,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,531,TRA005,CREDIT_LIM,Credit Limit (LCY),5000,4325.00,Converted from EUR at cut-off rate
+Customer,533,TRA007,CUST_NAME,Name,Transports  Lyonnais SAS,Transports Lyonnais SAS,Trim spaces
+Customer,533,TRA007,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,533,TRA007,TEL,Phone No.,05 99 00 16 48,+33599001648,International phone format
+Customer,533,TRA007,CREDIT_LIM,Credit Limit (LCY),2500,2162.50,Converted from EUR at cut-off rate
+Customer,534,TRA008,ADDR1,Address, 68 rue des Artisans,68 rue des Artisans,Trim spaces
+Customer,534,TRA008,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,534,TRA008,TEL,Phone No.,03 99 00 99 71,+33399009971,International phone format
+Customer,534,TRA008,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,534,TRA008,CREDIT_LIM,Credit Limit (LCY),1000,865.00,Converted from EUR at cut-off rate
+Customer,536,TRA010,TEL,Phone No.,05 99 00 81 15,+33599008115,International phone format
+Customer,536,TRA010,CREDIT_LIM,Credit Limit (LCY),2500,2162.50,Converted from EUR at cut-off rate
+Customer,537,UND001,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,537,UND001,TEL,Phone No.,01632 960120,+441632960120,International phone format
+Customer,537,UND001,TERMS,Payment Terms Code,CASH,COD,Payment terms map
+Customer,538,UND002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,538,UND002,TEL,Phone No.,01632 960846,+441632960846,International phone format
+Customer,538,UND002,EMAIL,E-Mail,INFO@UNDERWOODFABRICATIONS.EXAMPLE,info@underwoodfabrications.example,E-mail clean-up
+Customer,539,UND003,TEL,Phone No.,+44 161 496 0093,+441614960093,International phone format
+Customer,540,USI001,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,540,USI001,TEL,Phone No.,01 99 00 79 83,+33199007983,International phone format
+Customer,540,USI001,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,540,USI001,CREDIT_LIM,Credit Limit (LCY),25000,21625.00,Converted from EUR at cut-off rate
+Customer,541,USI002,TEL,Phone No.,01 99 00 47 82,+33199004782,International phone format
+Customer,541,USI002,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,541,USI002,CREDIT_LIM,Credit Limit (LCY),10000,8650.00,Converted from EUR at cut-off rate
+Customer,542,USI003,TEL,Phone No.,04 99 00 89 86,+33499008986,International phone format
+Customer,542,USI003,TERMS,Payment Terms Code,30EOM,30 EOM,Payment terms map
+Customer,542,USI003,CREDIT_LIM,Credit Limit (LCY),25000.00,21625.00,Converted from EUR at cut-off rate
+Customer,543,USI004,POSTCODE,Post Code,6000,06000,Postcode format
+Customer,543,USI004,TEL,Phone No.,01 99 00 86 81,+33199008681,International phone format
+Customer,543,USI004,CREDIT_LIM,Credit Limit (LCY),50000,43250.00,Converted from EUR at cut-off rate
+Customer,544,USI005,COUNTRY,Country/Region Code,France,FR,Country map
+Customer,544,USI005,TEL,Phone No.,05 99 00 48 76,+33599004876,International phone format
+Customer,544,USI005,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,545,WES001,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,545,WES001,TEL,Phone No.,TBC,,International phone format
+Customer,545,WES001,VAT_NO,VAT Registration No.,102225142,GB102225142,VAT format
+Customer,545,WES001,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,546,WES002,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,546,WES002,TEL,Phone No.,(020) 7946 0815,+442079460815,International phone format
+Customer,546,WES002,VAT_NO,VAT Registration No.,509031575,GB509031575,VAT format
+Customer,547,WES003,TEL,Phone No.,030 23125 164,+493023125164,International phone format
+Customer,547,WES003,CREDIT_LIM,Credit Limit (LCY),5000.00,4325.00,Converted from EUR at cut-off rate
+Customer,548,WES004,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,548,WES004,TEL,Phone No.,0113 496 0575,+441134960575,International phone format
+Customer,550,WES006,TEL,Phone No.,01632960763,+441632960763,International phone format
+Customer,550,WES006,VAT_NO,VAT Registration No.,115555481,GB115555481,VAT format
+Customer,550,WES006,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,551,WES007,ADDR1,Address,Unit  11,Unit 11,Trim spaces
+Customer,551,WES007,TEL,Phone No.,01632 960183,+441632960183,International phone format
+Customer,552,WES008,TEL,Phone No.,0114 496 0469,+441144960469,International phone format
+Customer,552,WES008,VAT_NO,VAT Registration No.,864934092,GB864934092,VAT format
+Customer,552,WES008,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,553,WHA001,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,553,WHA001,TEL,Phone No.,0114 496 0679,+441144960679,International phone format
+Customer,554,WHA002,TEL,Phone No.,+44 115 496 0973,+441154960973,International phone format
+Customer,554,WHA002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,555,WHA003,TEL,Phone No.,0121 496 0378,+441214960378,International phone format
+Customer,555,WHA003,VAT_NO,VAT Registration No.,GB 490 7995 88,GB490799588,VAT format
+Customer,556,WHA004,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,556,WHA004,TEL,Phone No.,01214960931,+441214960931,International phone format
+Customer,557,WHA005,TEL,Phone No.,01632 960039,+441632960039,International phone format
+Customer,557,WHA005,EMAIL,E-Mail,finance@,,E-mail clean-up
+Customer,557,WHA005,VAT_NO,VAT Registration No.,583393118,GB583393118,VAT format
+Customer,557,WHA005,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,558,WHA006,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,558,WHA006,TEL,Phone No.,01632960111,+441632960111,International phone format
+Customer,558,WHA006,VAT_NO,VAT Registration No.,025945466,GB025945466,VAT format
+Customer,558,WHA006,TERMS,Payment Terms Code,Net 30,30 DAYS,Payment terms map
+Customer,559,WHA007,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,559,WHA007,TEL,Phone No.,01174960799,+441174960799,International phone format
+Customer,559,WHA007,EMAIL,E-Mail,finance fox@wharferavensworthtexti.example,,E-mail clean-up
+Customer,560,WHA008,COUNTRY,Country/Region Code,England,GB,Country map
+Customer,560,WHA008,TEL,Phone No.,01144960095,+441144960095,International phone format
+Customer,560,WHA008,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,561,WHA009,TEL,Phone No.,020 7946 0834,+442079460834,International phone format
+Customer,561,WHA009,EMAIL,E-Mail,alex.khan@wharfebuildersmerchant.example ,alex.khan@wharfebuildersmerchant.example,E-mail clean-up
+Customer,562,WHA010,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,562,WHA010,TEL,Phone No.,01632 960917,+441632960917,International phone format
+Customer,562,WHA010,EMAIL,E-Mail,maria.fox@wharfebramleyengineeri.example.,,E-mail clean-up
+Customer,562,WHA010,VAT_NO,VAT Registration No.,258323455,GB258323455,VAT format
+Customer,563,WHI001,TEL,Phone No.,01632 960830,+441632960830,International phone format
+Customer,563,WHI001,EMAIL,E-Mail,INFO@WHITCLIFFEHOLBECKBUILD.EXAMPLE,info@whitcliffeholbeckbuild.example,E-mail clean-up
+Customer,563,WHI001,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,564,WHI002,ADDR1,Address,38 Kings Road  ,38 Kings Road,Trim spaces
+Customer,564,WHI002,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,564,WHI002,TEL,Phone No.,+44 113 496 0378,+441134960378,International phone format
+Customer,564,WHI002,VAT_NO,VAT Registration No.,-,,VAT format
+Customer,565,WHI003,POSTCODE,Post Code,TBC,,Postcode format
+Customer,565,WHI003,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,565,WHI003,TEL,Phone No.,0114 496 0011,+441144960011,International phone format
+Customer,566,WHI004,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,566,WHI004,TEL,Phone No.,01632 960533,+441632960533,International phone format
+Customer,566,WHI004,EMAIL,E-Mail,PRIYA.WALKER@WHITCLIFFEENGINEERING.EXAMPLE,priya.walker@whitcliffeengineering.example,E-mail clean-up
+Customer,567,WHI005,TOWN,City, Harrogate,Harrogate,Trim spaces
+Customer,567,WHI005,TEL,Phone No.,01632960025,+441632960025,International phone format
+Customer,567,WHI005,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,568,WHI006,POSTCODE,Post Code,m22 8hz,M22 8HZ,Postcode format
+Customer,568,WHI006,COUNTRY,Country/Region Code,UK,GB,Country map
+Customer,568,WHI006,TEL,Phone No.,0161 496 0498,+441614960498,International phone format
+Customer,569,WHI007,TEL,Phone No.,01414960466,+441414960466,International phone format
+Customer,570,WIC001,TEL,Phone No.,01 555 7101,+35315557101,International phone format
+Customer,570,WIC001,CREDIT_LIM,Credit Limit (LCY),1000.00,865.00,Converted from EUR at cut-off rate
+Customer,571,WIC002,COUNTRY,Country/Region Code,Ireland,IE,Country map
+Customer,571,WIC002,TEL,Phone No.,01 555 2432,+35315552432,International phone format
+Customer,571,WIC002,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,571,WIC002,CREDIT_LIM,Credit Limit (LCY),5000,4325.00,Converted from EUR at cut-off rate
+Customer,574,WIC005,TEL,Phone No.,01 555 4669,+35315554669,International phone format
+Customer,574,WIC005,CREDIT_LIM,Credit Limit (LCY),25000.00,21625.00,Converted from EUR at cut-off rate
+Customer,574,WIC005,CURRENCY,Currency Code,,EUR,Currency from country
+Customer,576,YEA001,TEL,Phone No.,0113 496 0584,+441134960584,International phone format
+Customer,576,YEA001,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,577,YEA002,TEL,Phone No.,0121 496 0368,+441214960368,International phone format
+Customer,577,YEA002,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,578,YEA003,POSTCODE,Post Code,DE122AY,DE12 2AY,Postcode format
+Customer,578,YEA003,TEL,Phone No.,(01632) 960338,+441632960338,International phone format
+Customer,579,YEA004,TEL,Phone No.,01632 960040,+441632960040,International phone format
+Customer,579,YEA004,TERMS,Payment Terms Code,Net 30,30 DAYS,Payment terms map
+Customer,580,YEA005,TEL,Phone No.,0161 496 0022,+441614960022,International phone format
+Customer,580,YEA005,EMAIL,E-Mail,ACCOUNTS@YEADONJOINERY.EXAMPLE,accounts@yeadonjoinery.example,E-mail clean-up
+Customer,581,YEA006,TEL,Phone No.,+44 141 496 0515,+441414960515,International phone format
+Customer,581,YEA006,VAT_NO,VAT Registration No.,331288861,GB331288861,VAT format
+Customer,581,YEA006,TERMS,Payment Terms Code,30D,30 DAYS,Payment terms map
+Customer,582,YEA007,TEL,Phone No.,01632 960160,+441632960160,International phone format
+Customer,582,YEA007,TERMS,Payment Terms Code,NET30,30 DAYS,Payment terms map
+Customer,583,YEA008,COUNTRY,Country/Region Code,United Kingdom,GB,Country map
+Customer,583,YEA008,TEL,Phone No.,01414960220,+441414960220,International phone format
+Open item,53,SI104249,OUTSTANDING,Amount,"1,469.49",1469.49,Text amount to number
+Open item,197,SI104384,OUTSTANDING,Amount,"1,486.21",1486.21,Text amount to number
+Open item,719,SI104855,OUTSTANDING,Amount,"5,181.34",5181.34,Text amount to number
+Open item,834,SI104964,OUTSTANDING,Amount,"1,027.25",1027.25,Text amount to number

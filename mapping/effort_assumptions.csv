@@ -1,0 +1,16 @@
+check,minutes_per_record,basis
+C02,15,Look up both accounts and renumber one
+C03,5,Find the name from an invoice or the VAT number
+C04,10,Confirm the surviving account with credit control
+C05,2,Confirm from the postcode
+C15,3,Choose a target code
+C17,2,Confirm the limit
+C26,10,Decide to reopen or clear the balance
+C29,3,Shorten the value
+I02,10,Trace both documents
+I03,15,Trace the missing customer or write off
+I04,5,Look up the document
+I05,3,Confirm the due date
+I06,10,Check the posting
+I07,10,Check allocation of cash or credit
+I12,5,Look up the document
